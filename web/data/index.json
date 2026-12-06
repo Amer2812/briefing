@@ -1,0 +1,22 @@
+{
+  "updated_at_riyadh": "06 Dec 2026, 22:49 AST",
+  "updated_at_utc": "2026-12-06 19:49 UTC",
+  "total_editions": 1,
+  "editions": [
+    {
+      "edition_id": "2026-12-06-1949-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "06 Dec 2026, 22:49 AST",
+      "generated_at_utc": "2026-12-06 19:49 UTC",
+      "executive_summary": "Regional security escalation spikes following a Houthi drone strike on Riyadh's landmark Faisaliah Tower, compounding maritime disruption risks after Iran's IRGC claims hits on tankers in the Strait of Hormuz. Meanwhile, global cross-asset markets digest structural shifts including the launch of 23/5 equity trading on Wall Street and a sharp crypto surge led by Bitcoin at $46,360.",
+      "top_headline": "Houthi Drone Strike Hits Riyadh Landmark Faisaliah Tower",
+      "risk_score": 68,
+      "regime_label": "Geopolitical Stress & Volatility",
+      "critical_alerts": 2,
+      "bullish_markets": 3,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-06-1949-evening.json"
+    }
+  ]
+}

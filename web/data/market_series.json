@@ -1,0 +1,216 @@
+{
+  "updated_at_utc": "2026-12-06 19:49 UTC",
+  "updated_at_riyadh": "06 Dec 2026, 22:49 AST",
+  "symbols": {
+    "DXY": {
+      "symbol": "DXY",
+      "name": "US Dollar Index (DXY)",
+      "category": "USD",
+      "currency": "pts",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 104.945,
+          "change_pct": -0.09
+        }
+      ]
+    },
+    "EUR/USD": {
+      "symbol": "EUR/USD",
+      "name": "EUR/USD",
+      "category": "USD",
+      "currency": "USD",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 1.0815,
+          "change_pct": -0.1016
+        }
+      ]
+    },
+    "USD/SAR": {
+      "symbol": "USD/SAR",
+      "name": "USD/SAR",
+      "category": "USD",
+      "currency": "SAR",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 3.753,
+          "change_pct": null
+        }
+      ]
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "category": "Global Stocks",
+      "currency": "pts",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 7297.07,
+          "change_pct": -1.47
+        }
+      ]
+    },
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "Nasdaq Composite",
+      "category": "Global Stocks",
+      "currency": "pts",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 24186.779,
+          "change_pct": -2.37
+        }
+      ]
+    },
+    "^FTSE": {
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "category": "Global Stocks",
+      "currency": "pts",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 10976.26,
+          "change_pct": 0.46
+        }
+      ]
+    },
+    "^N225": {
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "category": "Global Stocks",
+      "currency": "pts",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 59944.73,
+          "change_pct": -2.7
+        }
+      ]
+    },
+    "KSA": {
+      "symbol": "KSA",
+      "name": "iShares MSCI Saudi ETF",
+      "category": "Saudi Stocks",
+      "currency": "USD",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 35.67,
+          "change_pct": -0.31
+        }
+      ]
+    },
+    "BTC-USD": {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin (BTC)",
+      "category": "Crypto",
+      "currency": "USD",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 46360.0,
+          "change_pct": 8.1991
+        }
+      ]
+    },
+    "ETH-USD": {
+      "symbol": "ETH-USD",
+      "name": "Ethereum (ETH)",
+      "category": "Crypto",
+      "currency": "USD",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 1442.27,
+          "change_pct": 10.6687
+        }
+      ]
+    },
+    "SOL-USD": {
+      "symbol": "SOL-USD",
+      "name": "Solana (SOL)",
+      "category": "Crypto",
+      "currency": "USD",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 61.64,
+          "change_pct": 10.789
+        }
+      ]
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "Gold Futures (COMEX)",
+      "category": "Gold",
+      "currency": "USD/oz",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 3783.3,
+          "change_pct": null
+        }
+      ]
+    },
+    "BZ=F": {
+      "symbol": "BZ=F",
+      "name": "Brent Crude",
+      "category": "Oil",
+      "currency": "USD/bbl",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 91.63,
+          "change_pct": null
+        }
+      ]
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI Crude",
+      "category": "Oil",
+      "currency": "USD/bbl",
+      "points": [
+        {
+          "edition_id": "2026-12-06-1949-evening",
+          "riyadh": "06 Dec 2026, 22:49 AST",
+          "utc": "2026-12-06 19:49 UTC",
+          "price": 83.15,
+          "change_pct": null
+        }
+      ]
+    }
+  }
+}
