@@ -67,14 +67,18 @@ REGIONAL_FEEDS: tuple[FeedSource, ...] = (
         max_items=8,
     ),
     FeedSource(
-        name="Arab News (Saudi)",
-        url="https://www.arabnews.com/cat/1/rss.xml",
+        name="Google News (Saudi Business & Tadawul)",
+        url=(
+            "https://news.google.com/rss/search?"
+            "q=(site:arabnews.com+OR+site:zawya.com+OR+site:argaam.com)+AND+(Saudi+OR+Tadawul+OR+Aramco+OR+GCC)+when:2d"
+            "&hl=en-US&gl=SA&ceid=SA:en"
+        ),
         region="regional",
         max_items=8,
     ),
     FeedSource(
-        name="Arab News (Business)",
-        url="https://www.arabnews.com/cat/4/rss.xml",
+        name="Al Jazeera",
+        url="https://www.aljazeera.com/xml/rss/all.xml",
         region="regional",
         max_items=8,
     ),
