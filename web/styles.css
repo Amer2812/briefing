@@ -1649,6 +1649,104 @@ kbd {
   }
 }
 
+/* Language Toggle Button */
+.lang-btn {
+  font-family: "IBM Plex Sans Arabic", var(--font-sans);
+  font-weight: 700;
+  color: var(--accent-editorial);
+  border-color: var(--accent-editorial);
+  background-color: var(--accent-editorial-soft);
+}
+
+.lang-btn:hover {
+  background-color: var(--accent-editorial);
+  color: #ffffff;
+  border-color: var(--accent-editorial);
+}
+
+/* Full Arabic (RTL) Typography & Direction Support */
+[dir="rtl"] {
+  --font-serif: "IBM Plex Sans Arabic", "Newsreader", Georgia, serif;
+  --font-sans: "IBM Plex Sans Arabic", "Plus Jakarta Sans", -apple-system, sans-serif;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-sans);
+  letter-spacing: 0;
+}
+
+[dir="rtl"] .kicker,
+[dir="rtl"] .brand-sub,
+[dir="rtl"] .sub-label,
+[dir="rtl"] .ticker-cat,
+[dir="rtl"] .pulse-tile-title,
+[dir="rtl"] .urgency-tag,
+[dir="rtl"] .direction-pill,
+[dir="rtl"] .impact-tag,
+[dir="rtl"] .takeaway-kicker {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+[dir="rtl"] .hero-title,
+[dir="rtl"] .section-title,
+[dir="rtl"] .article-headline,
+[dir="rtl"] .brand-name {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+[dir="rtl"] .ticker-item,
+[dir="rtl"] .archive-item {
+  text-align: right;
+}
+
+[dir="rtl"] .ticker-val-row,
+[dir="rtl"] .mono-meta,
+[dir="rtl"] .outlook-bench,
+[dir="rtl"] .trend-latest-price {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+[dir="rtl"] .control-select {
+  padding: 7px 10px 7px 28px;
+  background-position: 9px 50%, 14px 50%;
+}
+
+[dir="rtl"] .search-icon {
+  left: auto;
+  right: 10px;
+}
+
+[dir="rtl"] .search-input {
+  padding: 7px 31px 7px 10px;
+}
+
+[dir="rtl"] .delta-list,
+[dir="rtl"] .key-points-box ul {
+  padding-left: 0;
+  padding-right: 18px;
+}
+
+[dir="rtl"] .conviction-bars {
+  margin-left: 0;
+  margin-right: 6px;
+}
+
+[dir="rtl"] .pins-drawer {
+  right: auto;
+  left: 0;
+  border-left: none;
+  border-right: 1px solid var(--border-hairline);
+  box-shadow: 12px 0 36px rgba(15, 19, 25, 0.18);
+}
+
+[dir="rtl"] .toast {
+  right: auto;
+  left: 22px;
+}
+
 /* Print / PDF Stylesheet */
 @media print {
   .masthead,

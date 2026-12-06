@@ -1,12 +1,227 @@
-/* Riyadh Intel Desk — Zero-dependency interactive web platform client */
+/* Riyadh Intel Desk — Zero-dependency bilingual (EN / AR RTL) web platform client */
 (() => {
   "use strict";
 
   const DATA_ROOT = "./data";
   const STORAGE_THEME = "riyadh_intel_theme_v1";
   const STORAGE_PINS = "riyadh_intel_pins_v1";
+  const STORAGE_LANG = "riyadh_intel_lang_v1";
+
+  const I18N = {
+    en: {
+      pageTitle: "Riyadh Intel Desk — Saudi, GCC & Global Markets Dashboard",
+      brandName: "Riyadh Intel Desk",
+      brandSub: "Saudi · GCC · Global Markets",
+      langToggle: "العربية",
+      savedBtn: "Saved",
+      copyBtn: "Copy",
+      searchPlaceholder: "Search alerts, markets, wire ( / )",
+      navOverview: "Overview & Risk",
+      navAlerts: "Top 5 Alerts",
+      navArticles: "Deep Dives",
+      navMarkets: "Markets & Trends",
+      navTakeaways: "Analyst Risks & Catalysts",
+      navWire: "Live Wire",
+      whatChangedTitle: "What Changed Since Last Briefing",
+      saudiPulseTitle: "Saudi Arabia & GCC Strategic Pulse",
+      pulseOil: "Oil & Fiscal Signal",
+      pulseSar: "SAR & SAMA Liquidity",
+      pulseTadawul: "Tadawul Flow Bias",
+      riskRadarKicker: "AI RISK RADAR",
+      riskComposite: "COMPOSITE RISK",
+      alertsKicker: "PRIORITY DISPATCH",
+      alertsTitle: "Top 5 Urgent News Alerts",
+      filterAll: "All",
+      filterCritical: "Critical",
+      filterHigh: "High",
+      filterElevated: "Elevated",
+      articlesKicker: "IN-DEPTH ANALYSIS",
+      articlesTitle: "Regional & Global Intelligence Articles",
+      viewSplit: "Side by Side",
+      viewRegional: "Article 1: Saudi/GCC/ME",
+      viewGlobal: "Article 2: Global",
+      marketsKicker: "CROSS-ASSET DESK",
+      marketsTitle: "Market Outlook & Multi-Run Trend Tracker",
+      filterAllMarkets: "All (6)",
+      dirBullish: "Bullish",
+      dirNeutral: "Neutral",
+      dirBearish: "Bearish",
+      trendSubLabel: "Rolling Snapshot Trajectory",
+      takeawaysKicker: "SECOND-ORDER SYNTHESIS",
+      takeawaysTitle: "Independent Analyst Takeaways & Hidden Risks",
+      catalystsKicker: "LOOKAHEAD · 24–72H",
+      catalystsTitle: "Upcoming Catalyst Calendar",
+      archiveTitle: "Recent Briefing Archive",
+      wireKicker: "SOURCE INTELLIGENCE",
+      wireTitle: "Live News Wire Explorer",
+      wireRegional: "Saudi / GCC / ME",
+      wireGlobal: "Global Wire",
+      footerSchedule: "Schedule: 08:00 · 14:00 · 20:00 Asia/Riyadh (AST) · Zero-Dependency Python 3.12 Automation",
+      shortcutSearch: "Search",
+      shortcutTheme: "Theme",
+      shortcutClear: "Clear",
+      drawerKicker: "PERSONAL BRIEF",
+      drawerTitle: "Saved Items",
+      drawerCopy: "Copy Saved Notes",
+      drawerClear: "Clear All",
+      latestEdition: "Latest Edition",
+      saveAction: "Save",
+      savedAction: "Saved",
+      removeAction: "Remove",
+      strategicImpact: "Strategic Impact:",
+      sourceLabel: "Source:",
+      sourcesLabel: "Sources:",
+      keyDevs: "Key Developments",
+      minRead: "min read",
+      convictionLabel: "Conviction:",
+      driverLabel: "Main driver:",
+      levelsLabel: "Key levels:",
+      watchLabel: "Watch next:",
+      analystNote: "Analyst Note",
+      hiddenRisk: "Hidden Risk:",
+      openSource: "Open source",
+      engineLabel: "Synthesis Engine:",
+      editionIdLabel: "Edition ID:",
+      groundingLabel: "Verified Grounding Sources:",
+      emptyAlerts: "No alerts match the current filter or search query.",
+      emptyMarkets: "No market outlooks match the current filter.",
+      emptyTakeaways: "No analyst takeaways in this edition.",
+      emptyCatalysts: "No scheduled catalysts listed for this edition.",
+      emptyArchive: "Archive builds automatically across scheduled runs.",
+      emptyWire: "No raw wire headlines match your search.",
+      emptyPins: "Click <strong>Save</strong> on any urgent alert or analyst takeaway to pin it here.",
+      toastSaved: "Saved to your personal brief",
+      toastRemoved: "Removed from saved items",
+      toastCopiedBrief: "Copied Markdown briefing to clipboard",
+      toastCopiedSaved: "Copied saved items",
+      toastCleared: "Cleared saved items",
+      toastClipboardErr: "Clipboard unavailable in this browser context",
+      nextPrefix: "Next",
+      astSuffix: "AST",
+      urgencyMap: { CRITICAL: "CRITICAL", HIGH: "HIGH", ELEVATED: "ELEVATED" },
+      directionMap: { Bullish: "Bullish", Bearish: "Bearish", Neutral: "Neutral" },
+      levelMap: { High: "High", Medium: "Medium", Low: "Low", Moderate: "Moderate", Elevated: "Elevated" },
+      catMap: {
+        USD: "USD",
+        "Global Stocks": "Global Stocks",
+        "Saudi Stocks": "Saudi Stocks",
+        Crypto: "Crypto",
+        Gold: "Gold",
+        Oil: "Oil",
+      },
+      article1Kicker: "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
+      article2Kicker: "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
+      noArNotice: "Arabic translation is not available for this older archived edition; showing English.",
+    },
+    ar: {
+      pageTitle: "مكتب الرياض الاستخباراتي — لوحة السعودية والخليج والأسواق العالمية",
+      brandName: "مكتب الرياض الاستخباراتي",
+      brandSub: "السعودية · الخليج · الأسواق العالمية",
+      langToggle: "EN",
+      savedBtn: "المحفوظات",
+      copyBtn: "نسخ",
+      searchPlaceholder: "ابحث في التنبيهات والأسواق والأخبار ( / )",
+      navOverview: "الملخص والمخاطر",
+      navAlerts: "أهم 5 تنبيهات",
+      navArticles: "التحليلات المعمقة",
+      navMarkets: "الأسواق والاتجاهات",
+      navTakeaways: "رؤى المحللين والمحفزات",
+      navWire: "شريط الأخبار المباشر",
+      whatChangedTitle: "ما الذي تغيّر منذ النشرة السابقة",
+      saudiPulseTitle: "نبض السعودية والخليج الاستراتيجي",
+      pulseOil: "إشارة النفط والمالية العامة",
+      pulseSar: "الريال وسيولة ساما",
+      pulseTadawul: "توجه تدفقات تداول",
+      riskRadarKicker: "رادار المخاطر بالذكاء الاصطناعي",
+      riskComposite: "مؤشر المخاطر",
+      alertsKicker: "إشعارات عاجلة",
+      alertsTitle: "أهم 5 تنبيهات إخبارية عاجلة",
+      filterAll: "الكل",
+      filterCritical: "حرج",
+      filterHigh: "مرتفع",
+      filterElevated: "متصاعد",
+      articlesKicker: "تحليل معمّق",
+      articlesTitle: "التقارير السياسية والاقتصادية الإقليمية والعالمية",
+      viewSplit: "عرض مزدوج",
+      viewRegional: "التقرير 1: السعودية والخليج",
+      viewGlobal: "التقرير 2: الشأن العالمي",
+      marketsKicker: "مكتب الأصول المتعددة",
+      marketsTitle: "توقعات الأسواق ومتتبع المسار التاريخي",
+      filterAllMarkets: "الكل (6)",
+      dirBullish: "صاعد",
+      dirNeutral: "محايد",
+      dirBearish: "هابط",
+      trendSubLabel: "المسار التاريخي عبر النشرات",
+      takeawaysKicker: "قراءة تحليلية مستقلة",
+      takeawaysTitle: "استنتاجات المحللين والمخاطر الخفية",
+      catalystsKicker: "الأجندة القادمة · 24–72 ساعة",
+      catalystsTitle: "تقويم المحفزات المرتقبة",
+      archiveTitle: "أرشيف النشرات السابقة",
+      wireKicker: "مصادر الأخبار الحية",
+      wireTitle: "مستكشف شريط الأخبار المباشر",
+      wireRegional: "السعودية والخليج والشرق الأوسط",
+      wireGlobal: "الأخبار العالمية",
+      footerSchedule: "جدول التحديث: 08:00 · 14:00 · 20:00 بتوقيت الرياض · أتمتة Python 3.12 بدون اعتماديات",
+      shortcutSearch: "بحث",
+      shortcutTheme: "المظهر",
+      shortcutClear: "إغلاق",
+      drawerKicker: "موجزك الشخصي",
+      drawerTitle: "العناصر المحفوظة",
+      drawerCopy: "نسخ المحفوظات",
+      drawerClear: "مسح الكل",
+      latestEdition: "أحدث نشرة",
+      saveAction: "حفظ",
+      savedAction: "محفوظ",
+      removeAction: "حذف",
+      strategicImpact: "الأثر الاستراتيجي:",
+      sourceLabel: "المصدر:",
+      sourcesLabel: "المصادر:",
+      keyDevs: "أبرز التطورات",
+      minRead: "دقائق قراءة",
+      convictionLabel: "درجة القناعة:",
+      driverLabel: "المحرك الرئيسي:",
+      levelsLabel: "المستويات المحورية:",
+      watchLabel: "ما يجب مراقبته:",
+      analystNote: "ملاحظة تحليلية",
+      hiddenRisk: "الخطر الخفي:",
+      openSource: "فتح المصدر",
+      engineLabel: "محرك التحليل:",
+      editionIdLabel: "رمز النشرة:",
+      groundingLabel: "مصادر التحقق الموثقة:",
+      emptyAlerts: "لا توجد تنبيهات مطابقة للتصفية أو البحث الحالي.",
+      emptyMarkets: "لا توجد توقعات أسواق مطابقة للتصفية الحالية.",
+      emptyTakeaways: "لا توجد استنتاجات تحليلية في هذه النشرة.",
+      emptyCatalysts: "لا توجد محفزات مجدولة في هذه النشرة.",
+      emptyArchive: "يتراكم الأرشيف تلقائياً مع كل نشرة مجدولة.",
+      emptyWire: "لا توجد عناوين أخبار مطابقة لبحثك.",
+      emptyPins: "اضغط على <strong>حفظ</strong> في أي تنبيه عاجل أو ملاحظة تحليلية لتثبيتها هنا.",
+      toastSaved: "تم الحفظ في موجزك الشخصي",
+      toastRemoved: "تمت الإزالة من المحفوظات",
+      toastCopiedBrief: "تم نسخ النشرة بصيغة Markdown",
+      toastCopiedSaved: "تم نسخ العناصر المحفوظة",
+      toastCleared: "تم مسح جميع المحفوظات",
+      toastClipboardErr: "الحافظة غير متاحة في هذا المتصفح",
+      nextPrefix: "القادمة",
+      astSuffix: "توقيت الرياض",
+      urgencyMap: { CRITICAL: "حرج", HIGH: "مرتفع", ELEVATED: "متصاعد" },
+      directionMap: { Bullish: "صاعد", Bearish: "هابط", Neutral: "محايد" },
+      levelMap: { High: "مرتفع", Medium: "متوسط", Low: "منخفض", Moderate: "متوسط", Elevated: "مرتفع" },
+      catMap: {
+        USD: "الدولار الأمريكي",
+        "Global Stocks": "الأسهم العالمية",
+        "Saudi Stocks": "الأسهم السعودية",
+        Crypto: "العملات الرقمية",
+        Gold: "الذهب",
+        Oil: "النفط",
+      },
+      article1Kicker: "التقرير 1 · السعودية والخليج والشرق الأوسط",
+      article2Kicker: "التقرير 2 · السياسة والاقتصاد العالمي",
+      noArNotice: "الترجمة العربية غير متوفرة لهذه النشرة المؤرشفة القديمة؛ يتم عرض النسخة الإنجليزية.",
+    },
+  };
 
   const state = {
+    lang: "en",
     report: null,
     index: null,
     series: null,
@@ -21,6 +236,27 @@
   };
 
   const $ = (id) => document.getElementById(id);
+  const t = (key) => (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
+
+  function activeReport() {
+    const base = state.report;
+    if (!base) return null;
+    if (state.lang === "ar" && base.ar && typeof base.ar === "object") {
+      return {
+        ...base,
+        ...base.ar,
+        edition_id: base.edition_id,
+        generated_at_riyadh: base.generated_at_riyadh,
+        generated_at_utc: base.generated_at_utc,
+        provider_used: base.provider_used,
+        grounding_sources: base.grounding_sources,
+        raw_market_quotes: base.raw_market_quotes,
+        raw_regional_news: base.raw_regional_news,
+        raw_global_news: base.raw_global_news,
+      };
+    }
+    return base;
+  }
 
   function escapeHtml(value) {
     return String(value ?? "")
@@ -63,10 +299,10 @@
   function togglePin(entry) {
     if (isPinned(entry.key)) {
       state.pins = state.pins.filter((item) => item.key !== entry.key);
-      showToast("Removed from saved items");
+      showToast(t("toastRemoved"));
     } else {
       state.pins = [entry, ...state.pins].slice(0, 50);
-      showToast("Saved to your personal brief");
+      showToast(t("toastSaved"));
     }
     savePins();
     renderAlerts();
@@ -110,6 +346,56 @@
     applyTheme(preferred === "dark" ? "dark" : "light");
   }
 
+  function applyLanguage(lang) {
+    state.lang = lang === "ar" ? "ar" : "en";
+    document.documentElement.lang = state.lang;
+    document.documentElement.dir = state.lang === "ar" ? "rtl" : "ltr";
+    document.title = t("pageTitle");
+
+    try {
+      localStorage.setItem(STORAGE_LANG, state.lang);
+    } catch {
+      // Ignore storage errors.
+    }
+
+    const langBtn = $("lang-toggle");
+    if (langBtn) langBtn.textContent = t("langToggle");
+
+    const searchInput = $("global-search");
+    if (searchInput) searchInput.placeholder = t("searchPlaceholder");
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (key) el.textContent = t(key);
+    });
+
+    updateRiyadhClock();
+    if (state.report) {
+      if (state.lang === "ar" && !state.report.ar) {
+        showBanner(t("noArNotice"));
+      } else {
+        showBanner("");
+      }
+      renderAll();
+    }
+  }
+
+  function initLanguage() {
+    const params = new URLSearchParams(window.location.search);
+    const paramLang = (params.get("lang") || "").toLowerCase();
+    if (paramLang === "ar" || paramLang === "en") {
+      applyLanguage(paramLang);
+      return;
+    }
+    let saved = "en";
+    try {
+      saved = localStorage.getItem(STORAGE_LANG) || "en";
+    } catch {
+      saved = "en";
+    }
+    applyLanguage(saved === "ar" ? "ar" : "en");
+  }
+
   /* Live Riyadh Clock & Next Scheduled Edition Countdown (08:00, 14:00, 20:00 AST) */
   function updateRiyadhClock() {
     const now = new Date();
@@ -122,10 +408,9 @@
     });
     const clockEl = $("riyadh-clock");
     if (clockEl) {
-      clockEl.textContent = `${astFormatter.format(now)} AST`;
+      clockEl.textContent = `${astFormatter.format(now)} ${t("astSuffix")}`;
     }
 
-    // Asia/Riyadh is fixed UTC+3 (no DST).
     const astMs = now.getTime() + 3 * 3600 * 1000;
     const astDate = new Date(astMs);
     const curMinutes = astDate.getUTCHours() * 60 + astDate.getUTCMinutes();
@@ -148,7 +433,7 @@
     const mins = nextMins % 60;
     const cdEl = $("next-run-countdown");
     if (cdEl) {
-      cdEl.textContent = `Next (${nextLabel} AST): ${hrs}h ${String(mins).padStart(2, "0")}m`;
+      cdEl.textContent = `${t("nextPrefix")} (${nextLabel}): ${hrs}h ${String(mins).padStart(2, "0")}m`;
     }
   }
 
@@ -207,15 +492,30 @@
     return String(text || "").toLowerCase().includes(q);
   }
 
+  function labelCategory(cat) {
+    return t("catMap")[cat] || cat;
+  }
+
+  function labelUrgency(u) {
+    const key = String(u || "ELEVATED").toUpperCase();
+    return t("urgencyMap")[key] || key;
+  }
+
+  function labelDirection(d) {
+    return t("directionMap")[d] || d;
+  }
+
+  function labelLevel(l) {
+    return t("levelMap")[l] || l;
+  }
+
   /* Renderers */
   function renderTickerStrip() {
     const container = $("market-ticker-strip");
-    if (!container || !state.report) return;
-    const quotes = Array.isArray(state.report.raw_market_quotes)
-      ? state.report.raw_market_quotes
-      : [];
+    const r = activeReport();
+    if (!container || !r) return;
+    const quotes = Array.isArray(r.raw_market_quotes) ? r.raw_market_quotes : [];
 
-    // Pick 1 headline quote per category for a clean 6-column executive bar.
     const picked = [];
     const seen = new Set();
     for (const q of quotes) {
@@ -226,7 +526,7 @@
     }
 
     if (!picked.length) {
-      container.innerHTML = `<div class="skeleton-line">Market snapshot pending next run.</div>`;
+      container.innerHTML = `<div class="skeleton-line">--</div>`;
       return;
     }
 
@@ -235,7 +535,7 @@
       .map(
         (q) => `
       <button type="button" class="ticker-item" data-jump-symbol="${escapeHtml(q.symbol)}">
-        <span class="ticker-cat">${escapeHtml(q.category)}</span>
+        <span class="ticker-cat">${escapeHtml(labelCategory(q.category))}</span>
         <span class="ticker-name">${escapeHtml(q.name)}</span>
         <span class="ticker-val-row">
           <span class="ticker-price">${escapeHtml(formatPrice(q.price))}</span>
@@ -258,15 +558,18 @@
   }
 
   function renderHeroAndRisk() {
-    const r = state.report;
+    const r = activeReport();
     if (!r) return;
 
-    $("edition-kicker").textContent = `${(r.edition || "Briefing").toUpperCase()} · ASIA/RIYADH`;
+    const editionName = r.edition || "Intelligence Briefing";
+    $("edition-kicker").textContent =
+      state.lang === "ar"
+        ? `${editionName} · توقيت الرياض`
+        : `${editionName.toUpperCase()} · ASIA/RIYADH`;
     $("edition-timestamps").textContent = `${r.generated_at_riyadh || ""} | ${r.generated_at_utc || ""}`;
-    $("edition-title").textContent = `${r.edition || "Intelligence Briefing"}`;
+    $("edition-title").textContent = editionName;
     $("executive-summary").textContent = r.executive_summary || "";
 
-    // What Changed panel
     const deltaPanel = $("what-changed-panel");
     const deltaList = $("what-changed-list");
     const changes = Array.isArray(r.what_changed) ? r.what_changed.filter(Boolean) : [];
@@ -277,7 +580,6 @@
       deltaPanel.hidden = true;
     }
 
-    // Saudi & GCC Strategic Pulse
     const pulsePanel = $("saudi-pulse-panel");
     const pulseGrid = $("saudi-pulse-grid");
     const pulseNote = $("saudi-pulse-note");
@@ -285,16 +587,16 @@
     if (pulse && pulsePanel && pulseGrid) {
       pulsePanel.hidden = false;
       const tiles = [
-        { title: "Oil & Fiscal Signal", body: pulse.oil_fiscal_signal },
-        { title: "SAR & SAMA Liquidity", body: pulse.sar_liquidity_tone },
-        { title: "Tadawul Flow Bias", body: pulse.tadawul_flow_bias },
+        { title: t("pulseOil"), body: pulse.oil_fiscal_signal },
+        { title: t("pulseSar"), body: pulse.sar_liquidity_tone },
+        { title: t("pulseTadawul"), body: pulse.tadawul_flow_bias },
       ];
       pulseGrid.innerHTML = tiles
         .map(
-          (t) => `
+          (tile) => `
         <div class="pulse-tile">
-          <div class="pulse-tile-title">${escapeHtml(t.title)}</div>
-          <div class="pulse-tile-body">${escapeHtml(t.body || "—")}</div>
+          <div class="pulse-tile-title">${escapeHtml(tile.title)}</div>
+          <div class="pulse-tile-body">${escapeHtml(tile.body || "—")}</div>
         </div>`
         )
         .join("");
@@ -304,16 +606,13 @@
       pulsePanel.hidden = true;
     }
 
-    // AI Risk Radar
     const radar = r.risk_radar;
     const score = radar && typeof radar.overall_score === "number" ? radar.overall_score : 50;
     const color = riskColor(score);
     $("risk-regime-label").textContent = radar?.regime_label || "Macro Watch";
     $("risk-score-badge").textContent = `${score} / 100`;
-    $("risk-summary").textContent =
-      radar?.summary || "Composite score synthesizing regional geopolitics, rates, and energy volatility.";
+    $("risk-summary").textContent = radar?.summary || "";
 
-    // Clean semi-circular SVG gauge
     const radius = 64;
     const circumference = Math.PI * radius;
     const dashOffset = circumference * (1 - Math.max(0, Math.min(100, score)) / 100);
@@ -323,7 +622,7 @@
         <path d="M 24 86 A 64 64 0 0 1 152 86" fill="none" stroke="${color}" stroke-width="12" stroke-linecap="round"
           stroke-dasharray="${circumference.toFixed(1)}" stroke-dashoffset="${dashOffset.toFixed(1)}"/>
         <text x="88" y="72" text-anchor="middle" fill="var(--ink-primary)" font-family="var(--font-mono)" font-size="28" font-weight="700">${score}</text>
-        <text x="88" y="92" text-anchor="middle" fill="var(--ink-muted)" font-family="var(--font-sans)" font-size="10.5" font-weight="700" letter-spacing="1.2">COMPOSITE RISK</text>
+        <text x="88" y="92" text-anchor="middle" fill="var(--ink-muted)" font-family="var(--font-sans)" font-size="10.5" font-weight="700">${escapeHtml(t("riskComposite"))}</text>
       </svg>`;
 
     const dims = Array.isArray(radar?.dimensions) ? radar.dimensions : [];
@@ -335,7 +634,7 @@
         <div class="risk-dim-row">
           <div class="risk-dim-top">
             <span class="risk-dim-label">${escapeHtml(d.label)}</span>
-            <span class="risk-dim-val">${dScore} · ${escapeHtml(d.status || "")}</span>
+            <span class="risk-dim-val">${dScore} · ${escapeHtml(labelLevel(d.status || ""))}</span>
           </div>
           <div class="risk-bar-track">
             <div class="risk-bar-fill" style="width:${dScore}%;background-color:${dColor};"></div>
@@ -348,8 +647,9 @@
 
   function renderAlerts() {
     const container = $("urgent-alerts-container");
-    if (!container || !state.report) return;
-    const allAlerts = Array.isArray(state.report.urgent_alerts) ? state.report.urgent_alerts : [];
+    const r = activeReport();
+    if (!container || !r) return;
+    const allAlerts = Array.isArray(r.urgent_alerts) ? r.urgent_alerts : [];
 
     const filtered = allAlerts.filter((a) => {
       if (state.alertFilter !== "ALL" && String(a.urgency).toUpperCase() !== state.alertFilter) {
@@ -359,13 +659,13 @@
     });
 
     if (!filtered.length) {
-      container.innerHTML = `<div class="sheet empty-state">No alerts match the current filter or search query.</div>`;
+      container.innerHTML = `<div class="sheet empty-state">${escapeHtml(t("emptyAlerts"))}</div>`;
       return;
     }
 
     container.innerHTML = filtered
       .map((a) => {
-        const pinKey = `alert:${state.report.edition_id}:${a.rank}`;
+        const pinKey = `alert:${r.edition_id}:${a.rank}`;
         const pinned = isPinned(pinKey);
         const href = safeUrl(a.source_url);
         const srcHtml = href
@@ -380,16 +680,16 @@
           <div>
             <div class="alert-top-row">
               <div class="alert-badges">
-                <span class="urgency-tag urgency-${escapeHtml(urgency)}">${escapeHtml(urgency)}</span>
+                <span class="urgency-tag urgency-${escapeHtml(urgency)}">${escapeHtml(labelUrgency(urgency))}</span>
               </div>
               <button type="button" class="pin-btn ${pinned ? "pinned" : ""}" data-pin-alert="${escapeHtml(a.rank)}">
-                ${pinned ? "Saved" : "Save"}
+                ${escapeHtml(pinned ? t("savedAction") : t("saveAction"))}
               </button>
             </div>
             <h3 class="alert-headline">${escapeHtml(a.headline)}</h3>
             <p class="alert-summary">${escapeHtml(a.summary)}</p>
-            ${a.impact ? `<div class="alert-impact"><strong>Strategic Impact:</strong> ${escapeHtml(a.impact)}</div>` : ""}
-            <div class="alert-source">Source: ${srcHtml}</div>
+            ${a.impact ? `<div class="alert-impact"><strong>${escapeHtml(t("strategicImpact"))}</strong> ${escapeHtml(a.impact)}</div>` : ""}
+            <div class="alert-source">${escapeHtml(t("sourceLabel"))} ${srcHtml}</div>
           </div>
         </article>`;
       })
@@ -401,11 +701,11 @@
         const alert = allAlerts.find((item) => item.rank === rank);
         if (!alert) return;
         togglePin({
-          key: `alert:${state.report.edition_id}:${alert.rank}`,
-          type: `Alert #${alert.rank} (${alert.urgency})`,
+          key: `alert:${r.edition_id}:${alert.rank}`,
+          type: `#${alert.rank} (${labelUrgency(alert.urgency)})`,
           title: alert.headline,
-          body: `${alert.summary} ${alert.impact ? "Impact: " + alert.impact : ""}`.trim(),
-          edition: state.report.generated_at_riyadh,
+          body: `${alert.summary} ${alert.impact ? t("strategicImpact") + " " + alert.impact : ""}`.trim(),
+          edition: r.generated_at_riyadh,
           url: safeUrl(alert.source_url),
         });
       });
@@ -414,7 +714,7 @@
 
   function estimateReadMins(article) {
     const words = (article?.paragraphs || []).join(" ").trim().split(/\s+/).filter(Boolean).length;
-    return Math.max(1, Math.round(words / 180));
+    return Math.max(1, Math.round(words / 160));
   }
 
   function renderArticleCard(article, kickerLabel) {
@@ -425,13 +725,13 @@
       .join("");
     const points = Array.isArray(article.key_points) && article.key_points.length
       ? `<div class="key-points-box">
-          <div class="sub-label">Key Developments</div>
+          <div class="sub-label">${escapeHtml(t("keyDevs"))}</div>
           <ul>${article.key_points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join("")}</ul>
         </div>`
       : "";
     const sources = Array.isArray(article.sources) && article.sources.length
       ? `<div class="article-sources">
-          <span>Sources:</span>
+          <span>${escapeHtml(t("sourcesLabel"))}</span>
           ${article.sources
             .map((s) => {
               const href = safeUrl(s.url);
@@ -446,8 +746,8 @@
     return `
       <article class="sheet article-sheet">
         <div class="article-meta-row">
-          <span class="kicker">${escapeHtml(kickerLabel || article.section_label || "ARTICLE")}</span>
-          <span class="mono-meta">${readMins} min read</span>
+          <span class="kicker">${escapeHtml(kickerLabel || article.section_label || "")}</span>
+          <span class="mono-meta">${readMins} ${escapeHtml(t("minRead"))}</span>
         </div>
         <h3 class="article-headline">${escapeHtml(article.headline)}</h3>
         ${article.subheadline ? `<p class="article-sub">${escapeHtml(article.subheadline)}</p>` : ""}
@@ -459,26 +759,17 @@
 
   function renderArticles() {
     const container = $("articles-container");
-    if (!container || !state.report) return;
+    const r = activeReport();
+    if (!container || !r) return;
 
     container.classList.toggle("single-col", state.articleView !== "split");
 
     const parts = [];
     if (state.articleView === "split" || state.articleView === "regional") {
-      parts.push(
-        renderArticleCard(
-          state.report.regional_article,
-          "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST"
-        )
-      );
+      parts.push(renderArticleCard(r.regional_article, t("article1Kicker")));
     }
     if (state.articleView === "split" || state.articleView === "global") {
-      parts.push(
-        renderArticleCard(
-          state.report.global_article,
-          "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY"
-        )
-      );
+      parts.push(renderArticleCard(r.global_article, t("article2Kicker")));
     }
     container.innerHTML = parts.join("");
   }
@@ -498,11 +789,11 @@
     const symbolKeys = Object.keys(symbolsObj);
 
     if (!symbolKeys.length) {
-      nameEl.textContent = "Market History Initializing";
+      nameEl.textContent = "--";
       priceEl.textContent = "";
       deltaEl.textContent = "";
       chipsEl.innerHTML = "";
-      chartBox.innerHTML = `<div class="empty-state">Historical snapshots accumulate automatically on every 8 AM / 2 PM / 8 PM AST run.</div>`;
+      chartBox.innerHTML = `<div class="empty-state">${escapeHtml(t("emptyArchive"))}</div>`;
       footEl.textContent = "";
       return;
     }
@@ -539,10 +830,15 @@
     let deltaBasis = "1D/24h";
     if (points.length >= 2 && first?.price > 0 && latest?.price > 0) {
       seriesChangePct = ((latest.price - first.price) / first.price) * 100;
-      deltaBasis = `across ${points.length} runs`;
+      deltaBasis = state.lang === "ar" ? `${points.length} نشرات` : `${points.length} runs`;
     }
 
-    deltaEl.textContent = seriesChangePct !== null ? `${formatPct(seriesChangePct)} (${deltaBasis})` : "Live baseline";
+    deltaEl.textContent =
+      seriesChangePct !== null
+        ? `${formatPct(seriesChangePct)} (${deltaBasis})`
+        : state.lang === "ar"
+          ? "نقطة أساس حية"
+          : "Live baseline";
     deltaEl.className = `trend-delta-pill ${
       seriesChangePct > 0.005 ? "dir-Bullish" : seriesChangePct < -0.005 ? "dir-Bearish" : "dir-Neutral"
     }`;
@@ -554,14 +850,18 @@
 
     if (points.length === 1) {
       const p = points[0];
+      const msg =
+        state.lang === "ar"
+          ? `تم تسجيل نقطة الأساس (${p.riyadh}) — يُرسم خط الاتجاه تلقائياً بعد نشرتين`
+          : `Baseline captured (${p.riyadh}) — trend line plots automatically after 2+ editions`;
       chartBox.innerHTML = `
         <svg class="trend-svg" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none">
           <line x1="${padX}" y1="${height / 2}" x2="${width - padX}" y2="${height / 2}" stroke="var(--border-strong)" stroke-dasharray="4 4" stroke-width="1.5"/>
           <circle cx="${width / 2}" cy="${height / 2}" r="6" fill="var(--accent-editorial)"/>
           <text x="${width / 2}" y="${height / 2 - 14}" text-anchor="middle" fill="var(--ink-primary)" font-family="var(--font-mono)" font-size="13" font-weight="700">${escapeHtml(formatPrice(p.price))} ${escapeHtml(entry.currency || "")}</text>
-          <text x="${width / 2}" y="${height / 2 + 24}" text-anchor="middle" fill="var(--ink-muted)" font-family="var(--font-sans)" font-size="12">Baseline captured (${escapeHtml(p.riyadh)}) — trend line plots automatically after 2+ editions</text>
+          <text x="${width / 2}" y="${height / 2 + 24}" text-anchor="middle" fill="var(--ink-muted)" font-family="var(--font-sans)" font-size="12">${escapeHtml(msg)}</text>
         </svg>`;
-      footEl.textContent = `Category: ${entry.category} · 1 snapshot recorded so far.`;
+      footEl.textContent = `${labelCategory(entry.category)} · ${points.length}`;
       return;
     }
 
@@ -620,21 +920,22 @@
       });
     });
 
-    footEl.textContent = `Category: ${entry.category} · ${points.length} snapshots (${first.riyadh} → ${latest.riyadh})`;
+    footEl.textContent = `${labelCategory(entry.category)} · ${points.length} (${first.riyadh} → ${latest.riyadh})`;
   }
 
   function renderMarketOutlook() {
     const container = $("market-outlook-container");
-    if (!container || !state.report) return;
+    const r = activeReport();
+    if (!container || !r) return;
 
-    const items = Array.isArray(state.report.market_outlook) ? state.report.market_outlook : [];
+    const items = Array.isArray(r.market_outlook) ? r.market_outlook : [];
     const filtered = items.filter((m) => {
       if (state.marketFilter !== "ALL" && m.direction !== state.marketFilter) return false;
       return matchesSearch(`${m.asset_class} ${m.benchmark} ${m.main_driver} ${m.watch_next} ${m.key_levels || ""}`);
     });
 
     if (!filtered.length) {
-      container.innerHTML = `<div class="sheet empty-state" style="grid-column:1/-1;">No market outlooks match the current filter.</div>`;
+      container.innerHTML = `<div class="sheet empty-state" style="grid-column:1/-1;">${escapeHtml(t("emptyMarkets"))}</div>`;
       return;
     }
 
@@ -649,16 +950,16 @@
         <article class="outlook-card">
           <div class="outlook-head">
             <h3 class="outlook-asset">${escapeHtml(m.asset_class)}</h3>
-            <span class="direction-pill dir-${escapeHtml(m.direction)}">${escapeHtml(m.direction)}</span>
+            <span class="direction-pill dir-${escapeHtml(m.direction)}">${escapeHtml(labelDirection(m.direction))}</span>
           </div>
           <div class="outlook-bench">${escapeHtml(m.benchmark)}</div>
           <div class="conviction-row">
-            <span>Conviction: <strong>${escapeHtml(m.conviction || "Medium")}</strong><span class="conviction-bars" aria-hidden="true">${bars}</span></span>
+            <span>${escapeHtml(t("convictionLabel"))} <strong>${escapeHtml(labelLevel(m.conviction || "Medium"))}</strong><span class="conviction-bars" aria-hidden="true">${bars}</span></span>
             <span class="mono-meta">${escapeHtml(m.time_horizon || "24-72h")}</span>
           </div>
-          <div class="outlook-field"><strong>Main driver:</strong> ${escapeHtml(m.main_driver)}</div>
-          ${m.key_levels ? `<div class="outlook-field"><strong>Key levels:</strong> ${escapeHtml(m.key_levels)}</div>` : ""}
-          <div class="outlook-field"><strong>Watch next:</strong> ${escapeHtml(m.watch_next)}</div>
+          <div class="outlook-field"><strong>${escapeHtml(t("driverLabel"))}</strong> ${escapeHtml(m.main_driver)}</div>
+          ${m.key_levels ? `<div class="outlook-field"><strong>${escapeHtml(t("levelsLabel"))}</strong> ${escapeHtml(m.key_levels)}</div>` : ""}
+          <div class="outlook-field"><strong>${escapeHtml(t("watchLabel"))}</strong> ${escapeHtml(m.watch_next)}</div>
         </article>`;
       })
       .join("");
@@ -666,28 +967,29 @@
 
   function renderTakeaways() {
     const container = $("takeaways-container");
-    if (!container || !state.report) return;
-    const list = Array.isArray(state.report.analyst_takeaways) ? state.report.analyst_takeaways : [];
+    const r = activeReport();
+    if (!container || !r) return;
+    const list = Array.isArray(r.analyst_takeaways) ? r.analyst_takeaways : [];
     if (!list.length) {
-      container.innerHTML = `<div class="sheet empty-state">No analyst takeaways in this edition.</div>`;
+      container.innerHTML = `<div class="sheet empty-state">${escapeHtml(t("emptyTakeaways"))}</div>`;
       return;
     }
 
     container.innerHTML = list
-      .map((t, idx) => {
-        const key = `takeaway:${state.report.edition_id}:${idx + 1}`;
+      .map((item, idx) => {
+        const key = `takeaway:${r.edition_id}:${idx + 1}`;
         const pinned = isPinned(key);
         return `
         <article class="takeaway-card">
           <div class="takeaway-head">
-            <span class="takeaway-kicker">Analyst Note #${idx + 1}</span>
+            <span class="takeaway-kicker">${escapeHtml(t("analystNote"))} #${idx + 1}</span>
             <button type="button" class="pin-btn ${pinned ? "pinned" : ""}" data-pin-takeaway="${idx}">
-              ${pinned ? "Saved" : "Save"}
+              ${escapeHtml(pinned ? t("savedAction") : t("saveAction"))}
             </button>
           </div>
-          <h3 class="takeaway-title">${escapeHtml(t.title)}</h3>
-          <p class="takeaway-analysis">${escapeHtml(t.analysis)}</p>
-          <div class="takeaway-risk"><strong>Hidden Risk:</strong> ${escapeHtml(t.hidden_risk)}</div>
+          <h3 class="takeaway-title">${escapeHtml(item.title)}</h3>
+          <p class="takeaway-analysis">${escapeHtml(item.analysis)}</p>
+          <div class="takeaway-risk"><strong>${escapeHtml(t("hiddenRisk"))}</strong> ${escapeHtml(item.hidden_risk)}</div>
         </article>`;
       })
       .join("");
@@ -695,14 +997,14 @@
     container.querySelectorAll("[data-pin-takeaway]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const idx = Number(btn.getAttribute("data-pin-takeaway"));
-        const t = list[idx];
-        if (!t) return;
+        const item = list[idx];
+        if (!item) return;
         togglePin({
-          key: `takeaway:${state.report.edition_id}:${idx + 1}`,
-          type: `Analyst Takeaway #${idx + 1}`,
-          title: t.title,
-          body: `${t.analysis} Hidden Risk: ${t.hidden_risk}`,
-          edition: state.report.generated_at_riyadh,
+          key: `takeaway:${r.edition_id}:${idx + 1}`,
+          type: `${t("analystNote")} #${idx + 1}`,
+          title: item.title,
+          body: `${item.analysis} ${t("hiddenRisk")} ${item.hidden_risk}`,
+          edition: r.generated_at_riyadh,
           url: "",
         });
       });
@@ -711,13 +1013,12 @@
 
   function renderCatalystsAndArchive() {
     const catEl = $("catalysts-container");
-    const catalysts = Array.isArray(state.report?.upcoming_catalysts)
-      ? state.report.upcoming_catalysts
-      : [];
+    const r = activeReport();
+    const catalysts = Array.isArray(r?.upcoming_catalysts) ? r.upcoming_catalysts : [];
 
     if (catEl) {
       if (!catalysts.length) {
-        catEl.innerHTML = `<div class="empty-state">No scheduled catalysts listed for this edition.</div>`;
+        catEl.innerHTML = `<div class="empty-state">${escapeHtml(t("emptyCatalysts"))}</div>`;
       } else {
         catEl.innerHTML = catalysts
           .map(
@@ -728,7 +1029,7 @@
               <div class="catalyst-event">${escapeHtml(c.event)}</div>
               <div class="catalyst-focus">${escapeHtml(c.focus)}</div>
             </div>
-            <span class="impact-tag impact-${escapeHtml(c.impact || "Medium")}">${escapeHtml(c.impact || "Medium")}</span>
+            <span class="impact-tag impact-${escapeHtml(c.impact || "Medium")}">${escapeHtml(labelLevel(c.impact || "Medium"))}</span>
           </div>`
           )
           .join("");
@@ -740,7 +1041,7 @@
     const editions = Array.isArray(state.index?.editions) ? state.index.editions : [];
 
     if (selector) {
-      const opts = [`<option value="latest">Latest Edition</option>`];
+      const opts = [`<option value="latest">${escapeHtml(t("latestEdition"))}</option>`];
       for (const ed of editions) {
         const selected = ed.edition_id === state.selectedEditionId ? "selected" : "";
         opts.push(
@@ -752,7 +1053,7 @@
 
     if (archiveEl) {
       if (!editions.length) {
-        archiveEl.innerHTML = `<div class="empty-state">Archive builds automatically across scheduled runs.</div>`;
+        archiveEl.innerHTML = `<div class="empty-state">${escapeHtml(t("emptyArchive"))}</div>`;
       } else {
         archiveEl.innerHTML = editions
           .slice(0, 6)
@@ -781,22 +1082,23 @@
 
   function renderWire() {
     const container = $("wire-list");
-    if (!container || !state.report) return;
+    const r = activeReport();
+    if (!container || !r) return;
 
-    const regional = Array.isArray(state.report.raw_regional_news) ? state.report.raw_regional_news : [];
-    const globalNews = Array.isArray(state.report.raw_global_news) ? state.report.raw_global_news : [];
+    const regional = Array.isArray(r.raw_regional_news) ? r.raw_regional_news : [];
+    const globalNews = Array.isArray(r.raw_global_news) ? r.raw_global_news : [];
 
     const regTab = $("wire-tab-regional");
     const globTab = $("wire-tab-global");
-    if (regTab) regTab.textContent = `Saudi / GCC / ME (${regional.length})`;
-    if (globTab) globTab.textContent = `Global Wire (${globalNews.length})`;
+    if (regTab) regTab.textContent = `${t("wireRegional")} (${regional.length})`;
+    if (globTab) globTab.textContent = `${t("wireGlobal")} (${globalNews.length})`;
 
     const items = (state.wireTab === "regional" ? regional : globalNews).filter((n) =>
       matchesSearch(`${n.title} ${n.source} ${n.summary}`)
     );
 
     if (!items.length) {
-      container.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">No raw wire headlines match your search.</div>`;
+      container.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">${escapeHtml(t("emptyWire"))}</div>`;
       return;
     }
 
@@ -819,17 +1121,16 @@
   }
 
   function renderFooter() {
-    if (!state.report) return;
-    $("footer-engine").textContent = `Synthesis Engine: ${state.report.provider_used || "Gemini"} · Edition ID: ${state.report.edition_id || "latest"}`;
+    const r = activeReport();
+    if (!r) return;
+    $("footer-engine").textContent = `${t("engineLabel")} ${r.provider_used || "Gemini"} · ${t("editionIdLabel")} ${r.edition_id || "latest"}`;
 
     const groundEl = $("footer-grounding");
-    const sources = Array.isArray(state.report.grounding_sources)
-      ? state.report.grounding_sources
-      : [];
+    const sources = Array.isArray(r.grounding_sources) ? r.grounding_sources : [];
     if (groundEl && sources.length) {
       groundEl.hidden = false;
       groundEl.innerHTML =
-        "<strong>Verified Grounding Sources:</strong> " +
+        `<strong>${escapeHtml(t("groundingLabel"))}</strong> ` +
         sources
           .map((s) => {
             const href = safeUrl(s.url);
@@ -851,7 +1152,7 @@
     if (!listEl) return;
 
     if (!state.pins.length) {
-      listEl.innerHTML = `<div class="empty-state">Click <strong>Save</strong> on any urgent alert or analyst takeaway to pin it here.</div>`;
+      listEl.innerHTML = `<div class="empty-state">${t("emptyPins")}</div>`;
       return;
     }
 
@@ -861,11 +1162,11 @@
       <div class="pinned-entry">
         <div class="pinned-entry-top">
           <span class="mono-meta">${escapeHtml(p.type)} · ${escapeHtml(p.edition || "")}</span>
-          <button type="button" class="pin-btn" data-unpin="${escapeHtml(p.key)}">Remove</button>
+          <button type="button" class="pin-btn" data-unpin="${escapeHtml(p.key)}">${escapeHtml(t("removeAction"))}</button>
         </div>
         <h4 class="pinned-entry-title">${escapeHtml(p.title)}</h4>
         <p class="pinned-entry-body">${escapeHtml(p.body)}</p>
-        ${p.url ? `<div style="margin-top:6px;"><a class="source-link" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">Open source &nearr;</a></div>` : ""}
+        ${p.url ? `<div style="margin-top:6px;"><a class="source-link" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("openSource"))} &nearr;</a></div>` : ""}
       </div>`
       )
       .join("");
@@ -898,25 +1199,24 @@
   function buildMarkdownExport(r) {
     if (!r) return "";
     const lines = [
-      `# Riyadh Intel Desk — ${r.edition}`,
+      `# ${t("brandName")} — ${r.edition}`,
       `_${r.generated_at_riyadh} | ${r.generated_at_utc}_`,
       "",
-      `## Executive Overview`,
       r.executive_summary || "",
       "",
-      `## Top 5 Urgent News Alerts`,
+      `## ${t("alertsTitle")}`,
       ...(r.urgent_alerts || []).map(
-        (a) => `${a.rank}. **[${a.urgency}] ${a.headline}** — ${a.summary} _(${a.source_name})_`
+        (a) => `${a.rank}. **[${labelUrgency(a.urgency)}] ${a.headline}** — ${a.summary} _(${a.source_name})_`
       ),
       "",
-      `## Market Outlook`,
+      `## ${t("marketsTitle")}`,
       ...(r.market_outlook || []).map(
-        (m) => `- **${m.asset_class} (${m.direction}, ${m.conviction || "Medium"} conviction):** ${m.benchmark} — ${m.main_driver} Watch next: ${m.watch_next}`
+        (m) => `- **${m.asset_class} (${labelDirection(m.direction)}):** ${m.benchmark} — ${m.main_driver} ${t("watchLabel")} ${m.watch_next}`
       ),
       "",
-      `## Independent Analyst Takeaways & Hidden Risks`,
+      `## ${t("takeawaysTitle")}`,
       ...(r.analyst_takeaways || []).map(
-        (t, i) => `${i + 1}. **${t.title}** — ${t.analysis} **Hidden Risk:** ${t.hidden_risk}`
+        (item, i) => `${i + 1}. **${item.title}** — ${item.analysis} **${t("hiddenRisk")}** ${item.hidden_risk}`
       ),
     ];
     return lines.join("\n");
@@ -933,12 +1233,12 @@
         const relPath = entry?.path || `history/${editionId}.json`;
         state.report = await fetchJson(`${DATA_ROOT}/${relPath}`);
       }
-      renderAll();
-      if (editionId !== "latest") {
-        showToast(`Loaded archived edition: ${state.report.generated_at_riyadh}`);
+      if (state.lang === "ar" && !state.report.ar) {
+        showBanner(t("noArNotice"));
       }
+      renderAll();
     } catch (err) {
-      showBanner(`Unable to load briefing data (${err.message}). Trigger the GitHub Actions workflow to publish live data.`);
+      showBanner(`Unable to load briefing data (${err.message}).`);
     }
   }
 
@@ -952,6 +1252,10 @@
   }
 
   function bindEvents() {
+    $("lang-toggle")?.addEventListener("click", () => {
+      applyLanguage(state.lang === "ar" ? "en" : "ar");
+    });
+
     $("theme-toggle")?.addEventListener("click", () => {
       const cur = document.documentElement.getAttribute("data-theme") || "light";
       applyTheme(cur === "dark" ? "light" : "dark");
@@ -1005,13 +1309,13 @@
     });
 
     $("copy-md-btn")?.addEventListener("click", async () => {
-      const md = buildMarkdownExport(state.report);
+      const md = buildMarkdownExport(activeReport());
       if (!md) return;
       try {
         await navigator.clipboard.writeText(md);
-        showToast("Copied Markdown briefing to clipboard");
+        showToast(t("toastCopiedBrief"));
       } catch {
-        showToast("Clipboard unavailable in this browser context");
+        showToast(t("toastClipboardErr"));
       }
     });
 
@@ -1023,14 +1327,12 @@
 
     $("pins-copy")?.addEventListener("click", async () => {
       if (!state.pins.length) return;
-      const text = state.pins
-        .map((p) => `- [${p.type}] ${p.title}: ${p.body}`)
-        .join("\n");
+      const text = state.pins.map((p) => `- [${p.type}] ${p.title}: ${p.body}`).join("\n");
       try {
         await navigator.clipboard.writeText(text);
-        showToast("Copied saved items");
+        showToast(t("toastCopiedSaved"));
       } catch {
-        showToast("Clipboard unavailable");
+        showToast(t("toastClipboardErr"));
       }
     });
 
@@ -1039,10 +1341,9 @@
       savePins();
       renderAlerts();
       renderTakeaways();
-      showToast("Cleared saved items");
+      showToast(t("toastCleared"));
     });
 
-    // Keyboard shortcuts: / focuses search, t toggles theme, Esc clears search/closes drawer
     document.addEventListener("keydown", (ev) => {
       const tag = (ev.target?.tagName || "").toLowerCase();
       const typing = tag === "input" || tag === "textarea" || tag === "select";
@@ -1072,6 +1373,7 @@
 
   async function boot() {
     initTheme();
+    initLanguage();
     bindEvents();
     updateRiyadhClock();
     setInterval(updateRiyadhClock, 1000);
@@ -1085,6 +1387,9 @@
       state.report = latest;
       state.index = index;
       state.series = series;
+      if (state.lang === "ar" && !state.report.ar) {
+        showBanner(t("noArNotice"));
+      }
       renderAll();
     } catch (err) {
       showBanner(`Unable to load live briefing data (${err.message}).`);

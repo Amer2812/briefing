@@ -15,7 +15,7 @@ from .markets import fetch_market_snapshots, format_market_snapshot_table
 from .news import fetch_all_news
 from .publisher import load_previous_briefing, publish_dashboard_data
 from .renderer import render_html, render_plain_text, render_subject
-from .synthesizer import build_mock_briefing, synthesize_briefing
+from .synthesizer import build_mock_briefing, synthesize_arabic_translation, synthesize_briefing
 
 LOGGER = logging.getLogger("intel_briefing")
 
@@ -158,6 +158,7 @@ def run_pipeline(
             market_quotes=market_quotes,
             previous_briefing=previous_briefing,
         )
+        report.ar = synthesize_arabic_translation(report=report, config=config)
 
     # 4. Publish structured JSON archive & rolling market time-series to web dashboard directory.
     if publish_dir is not None:

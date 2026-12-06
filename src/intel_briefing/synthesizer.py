@@ -842,6 +842,119 @@ def synthesize_briefing(
     )
 
 
+ARABIC_SYSTEM_PROMPT = """You are a senior Arabic financial and geopolitical editor (in the style of Asharq Business / Bloomberg Asharq and Al Arabiya Business).
+Translate the provided English intelligence briefing JSON into fluent, natural, executive Modern Standard Arabic (العربية الفصحى الإعلامية والمالية).
+
+STRICT RULES:
+1. Preserve the EXACT JSON structure and key names.
+2. Translate all human-readable prose fields into sharp, idiomatic Arabic:
+   - edition (e.g., "النشرة الصباحية", "نشرة منتصف اليوم", "النشرة المسائية")
+   - executive_summary, what_changed
+   - risk_radar.regime_label, risk_radar.summary, risk_radar.dimensions[].label, risk_radar.dimensions[].rationale
+   - saudi_gcc_pulse (all 4 fields)
+   - urgent_alerts[].headline, summary, impact, source_name
+   - regional_article & global_article (section_label, headline, subheadline, paragraphs, key_points, sources[].name)
+   - market_outlook[].asset_class, benchmark, main_driver, key_levels, watch_next, time_horizon
+   - upcoming_catalysts[].timing, event, focus
+   - analyst_takeaways[].title, analysis, hidden_risk
+3. KEEP these machine/filter fields UNCHANGED in English / numbers:
+   - rank, score, overall_score, source_url, url
+   - urgency ("CRITICAL" | "HIGH" | "ELEVATED")
+   - direction ("Bullish" | "Bearish" | "Neutral")
+   - conviction ("High" | "Medium" | "Low")
+   - impact ("High" | "Medium" | "Low")
+   - status ("Low" | "Moderate" | "Elevated" | "High")
+   - Keep financial tickers and numbers (e.g., DXY, S&P 500, TASI, KSA, BTC, $91.63) accurate and clean.
+4. Return ONLY valid JSON."""
+
+
+def _extract_translatable_subset(report: BriefingReport) -> dict[str, Any]:
+    full = report.to_dict()
+    keys = (
+        "edition",
+        "executive_summary",
+        "risk_radar",
+        "saudi_gcc_pulse",
+        "what_changed",
+        "urgent_alerts",
+        "regional_article",
+        "global_article",
+        "market_outlook",
+        "upcoming_catalysts",
+        "analyst_takeaways",
+    )
+    return {k: full[k] for k in keys if full.get(k) is not None}
+
+
+def synthesize_arabic_translation(
+    *,
+    report: BriefingReport,
+    config: AppConfig,
+) -> dict[str, Any] | None:
+    """Generate a fluent Arabic edition of the synthesized briefing via Gemini or OpenAI."""
+    source_json = json.dumps(_extract_translatable_subset(report), ensure_ascii=False, indent=2)
+    prompt = f"Translate this intelligence briefing JSON into executive Arabic following all strict rules:\n\n{source_json}"
+
+    if config.gemini_api_key:
+        for model_name in _gemini_model_candidates(config.gemini_model):
+            url = f"{GEMINI_API_BASE}/{model_name}:generateContent"
+            payload: dict[str, Any] = {
+                "systemInstruction": {"parts": [{"text": ARABIC_SYSTEM_PROMPT}]},
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": {
+                    "temperature": 0.2,
+                    "maxOutputTokens": 8192,
+                    "responseMimeType": "application/json",
+                },
+            }
+            try:
+                LOGGER.info("Generating Arabic edition with Gemini model=%s", model_name)
+                response = post_json(
+                    url,
+                    payload,
+                    headers={"x-goog-api-key": config.gemini_api_key},
+                    timeout=config.llm_timeout,
+                    retries=2,
+                )
+                raw_text, _ = _extract_gemini_text_and_grounding(response)
+                translated = extract_json_object(raw_text)
+                if translated.get("executive_summary") and translated.get("urgent_alerts"):
+                    LOGGER.info("Arabic edition generated successfully via Gemini %s", model_name)
+                    return translated
+            except Exception as exc:
+                LOGGER.warning("Arabic translation via Gemini %s failed: %s", model_name, exc)
+
+    if config.openai_api_key:
+        try:
+            LOGGER.info("Generating Arabic edition via OpenAI fallback model=%s", config.openai_model)
+            response = post_json(
+                OPENAI_API_URL,
+                {
+                    "model": config.openai_model,
+                    "temperature": 0.2,
+                    "response_format": {"type": "json_object"},
+                    "messages": [
+                        {"role": "system", "content": ARABIC_SYSTEM_PROMPT},
+                        {"role": "user", "content": prompt},
+                    ],
+                },
+                headers={"Authorization": f"Bearer {config.openai_api_key}"},
+                timeout=config.llm_timeout,
+                retries=2,
+            )
+            choices = response.get("choices") or []
+            if choices:
+                content = str(((choices[0] or {}).get("message") or {}).get("content") or "")
+                translated = extract_json_object(content)
+                if translated.get("executive_summary"):
+                    return translated
+        except Exception as exc:
+            LOGGER.warning("Arabic translation via OpenAI failed: %s", exc)
+
+    LOGGER.warning("Arabic translation unavailable for this run; dashboard will serve English fallback.")
+    return None
+
+
 def build_mock_briefing(
     *,
     edition: str,
