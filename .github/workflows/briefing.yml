@@ -1,0 +1,72 @@
+name: Intelligence Briefing
+
+on:
+  schedule:
+    # 08:00, 14:00, and 20:00 Asia/Riyadh (AST = UTC+3, no DST)
+    - cron: "0 5,11,17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Generate briefing artifacts without sending Gmail SMTP email"
+        required: false
+        default: false
+        type: boolean
+      mock_llm:
+        description: "Use deterministic preview synthesizer without calling Gemini/OpenAI"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: intel-briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    name: Generate & Email Intelligence Briefing
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12 (zero external dependencies)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run intelligence briefing pipeline
+        env:
+          PYTHONPATH: src
+          BRIEFING_TIMEZONE: Asia/Riyadh
+          GEMINI_MODEL: gemini-2.5-flash
+          OPENAI_MODEL: gpt-4o-mini
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GMAIL_SENDER: ${{ secrets.GMAIL_SENDER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_RECIPIENT: ${{ secrets.GMAIL_RECIPIENT }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_MOCK_LLM: ${{ inputs.mock_llm }}
+        run: |
+          ARGS=("--output-dir" "out")
+          if [ "${INPUT_DRY_RUN}" = "true" ]; then
+            ARGS+=("--dry-run")
+          fi
+          if [ "${INPUT_MOCK_LLM}" = "true" ]; then
+            ARGS+=("--mock-llm")
+          fi
+          python3 -m intel_briefing "${ARGS[@]}"
+
+      - name: Upload rendered briefing artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: intel-briefing-${{ github.run_number }}
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 7

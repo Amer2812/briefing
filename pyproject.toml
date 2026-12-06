@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intel-briefing-automation"
+version = "1.0.0"
+description = "Zero-dependency Python 3.12 geopolitical and markets intelligence briefing automation."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+intel-briefing = "intel_briefing.main:main"
