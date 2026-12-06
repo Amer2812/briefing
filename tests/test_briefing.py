@@ -14,7 +14,12 @@ from zoneinfo import ZoneInfo
 from intel_briefing.config import AppConfig, get_edition_label
 from intel_briefing.mailer import build_mime_message, send_gmail_ssl
 from intel_briefing.main import run_pipeline
-from intel_briefing.markets import YahooInstrument, format_market_snapshot_table, parse_yahoo_chart_payload
+from intel_briefing.markets import (
+    BenchmarkSpec,
+    format_market_snapshot_table,
+    parse_cnbc_quote_payload,
+    parse_yahoo_chart_payload,
+)
 from intel_briefing.models import MarketQuote, NewsItem
 from intel_briefing.news import FeedSource, parse_feed_xml
 from intel_briefing.renderer import render_html, render_plain_text, render_subject
@@ -222,8 +227,39 @@ class NewsAndMarketsTests(unittest.TestCase):
         self.assertEqual(atom_items[0].link, "https://example.com/rates")
         self.assertGreater(atom_items[0].published_ts, 0)
 
+    def test_parse_cnbc_quote_payload(self) -> None:
+        payload = {
+            "FormattedQuoteResult": {
+                "FormattedQuote": [
+                    {
+                        "symbol": ".TASI",
+                        "last": "12,150.50",
+                        "change": "+72.30",
+                        "change_pct": "+0.60%",
+                        "last_time": "2026-12-06T12:00:00",
+                    },
+                    {
+                        "symbol": "@LCO.1",
+                        "last": "74.20",
+                        "change": "-0.37",
+                        "change_pct": "-0.50%",
+                        "last_time": "2026-12-06T12:00:00",
+                    },
+                ]
+            }
+        }
+        quotes = parse_cnbc_quote_payload(payload)
+        self.assertEqual(len(quotes), 2)
+        self.assertEqual(quotes[0].category, "Saudi Stocks")
+        self.assertAlmostEqual(quotes[0].price, 12150.50)
+        self.assertAlmostEqual(quotes[0].change_pct or 0.0, 0.60)
+        self.assertEqual(quotes[1].category, "Oil")
+        self.assertAlmostEqual(quotes[1].price, 74.20)
+
     def test_parse_yahoo_chart_payload(self) -> None:
-        inst = YahooInstrument("Saudi Stocks", "Tadawul All Share (TASI)", "^TASI.SR", "pts")
+        spec = BenchmarkSpec(
+            "Saudi Stocks", "Tadawul All Share (TASI)", "^TASI.SR", ".TASI", "^TASI.SR", "pts"
+        )
         payload = {
             "chart": {
                 "result": [
@@ -241,7 +277,7 @@ class NewsAndMarketsTests(unittest.TestCase):
                 ]
             }
         }
-        quote = parse_yahoo_chart_payload(payload, inst)
+        quote = parse_yahoo_chart_payload(payload, spec)
         self.assertIsNotNone(quote)
         assert quote is not None
         self.assertAlmostEqual(quote.price, 12150.5)

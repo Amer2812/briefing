@@ -3,57 +3,51 @@
 from __future__ import annotations
 
 import concurrent.futures
-import csv
-import io
 import logging
-import time
+import re
 import urllib.parse
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Any
 
-from .http_client import fetch_json, fetch_text
+from .http_client import fetch_json
 from .models import MarketQuote
 
 LOGGER = logging.getLogger(__name__)
 
+_NUM_RE = re.compile(r"[^0-9.\-+]+")
+
 
 @dataclass(frozen=True, slots=True)
-class YahooInstrument:
+class BenchmarkSpec:
     category: str
     name: str
     symbol: str
+    cnbc_symbol: str
+    yahoo_symbol: str
     currency_hint: str
-    stooq_symbol: str | None = None
 
 
-YAHOO_INSTRUMENTS: tuple[YahooInstrument, ...] = (
+BENCHMARKS: tuple[BenchmarkSpec, ...] = (
     # USD
-    YahooInstrument("USD", "US Dollar Index (DXY)", "DX-Y.NYB", "pts", "dx.f"),
-    YahooInstrument("USD", "EUR/USD", "EURUSD=X", "USD", "eurusd"),
-    YahooInstrument("USD", "USD/SAR", "SAR=X", "SAR", "usdsar"),
+    BenchmarkSpec("USD", "US Dollar Index (DXY)", "DXY", ".DXY", "DX-Y.NYB", "pts"),
+    BenchmarkSpec("USD", "EUR/USD", "EUR/USD", "EUR=", "EURUSD=X", "USD"),
+    BenchmarkSpec("USD", "USD/SAR", "USD/SAR", "SAR=", "SAR=X", "SAR"),
     # Global Stocks
-    YahooInstrument("Global Stocks", "S&P 500", "^GSPC", "pts", "^spx"),
-    YahooInstrument("Global Stocks", "Nasdaq Composite", "^IXIC", "pts", "^ndq"),
-    YahooInstrument("Global Stocks", "FTSE 100", "^FTSE", "pts", "^ukx"),
-    YahooInstrument("Global Stocks", "Nikkei 225", "^N225", "pts", "^nkx"),
+    BenchmarkSpec("Global Stocks", "S&P 500", "^GSPC", ".SPX", "^GSPC", "pts"),
+    BenchmarkSpec("Global Stocks", "Nasdaq Composite", "^IXIC", ".IXIC", "^IXIC", "pts"),
+    BenchmarkSpec("Global Stocks", "FTSE 100", "^FTSE", ".FTSE", "^FTSE", "pts"),
+    BenchmarkSpec("Global Stocks", "Nikkei 225", "^N225", ".N225", "^N225", "pts"),
     # Saudi / Tadawul Stocks
-    YahooInstrument("Saudi Stocks", "Tadawul All Share (TASI)", "^TASI.SR", "pts", None),
-    YahooInstrument("Saudi Stocks", "Saudi Aramco", "2222.SR", "SAR", None),
-    YahooInstrument("Saudi Stocks", "Al Rajhi Bank", "1120.SR", "SAR", None),
-    YahooInstrument("Saudi Stocks", "iShares MSCI Saudi ETF", "KSA", "USD", "ksa.us"),
+    BenchmarkSpec("Saudi Stocks", "Tadawul All Share (TASI)", "^TASI.SR", ".TASI", "^TASI.SR", "pts"),
+    BenchmarkSpec("Saudi Stocks", "Saudi Aramco", "2222.SR", "2222-SA", "2222.SR", "SAR"),
+    BenchmarkSpec("Saudi Stocks", "Al Rajhi Bank", "1120.SR", "1120-SA", "1120.SR", "SAR"),
+    BenchmarkSpec("Saudi Stocks", "iShares MSCI Saudi ETF", "KSA", "KSA", "KSA", "USD"),
     # Gold
-    YahooInstrument("Gold", "Gold Futures (COMEX)", "GC=F", "USD/oz", "xauusd"),
-    YahooInstrument("Gold", "SPDR Gold ETF (GLD)", "GLD", "USD", "gld.us"),
+    BenchmarkSpec("Gold", "Gold Futures (COMEX)", "GC=F", "@GC.1", "GC=F", "USD/oz"),
     # Oil
-    YahooInstrument("Oil", "Brent Crude", "BZ=F", "USD/bbl", "cb.f"),
-    YahooInstrument("Oil", "WTI Crude", "CL=F", "USD/bbl", "cl.f"),
-)
-
-CRYPTO_YAHOO_FALLBACKS: tuple[YahooInstrument, ...] = (
-    YahooInstrument("Crypto", "Bitcoin (BTC)", "BTC-USD", "USD", "btcusd"),
-    YahooInstrument("Crypto", "Ethereum (ETH)", "ETH-USD", "USD", "ethusd"),
-    YahooInstrument("Crypto", "Solana (SOL)", "SOL-USD", "USD", None),
+    BenchmarkSpec("Oil", "Brent Crude", "BZ=F", "@LCO.1", "BZ=F", "USD/bbl"),
+    BenchmarkSpec("Oil", "WTI Crude", "CL=F", "@CL.1", "CL=F", "USD/bbl"),
 )
 
 COINGECKO_IDS: tuple[tuple[str, str, str], ...] = (
@@ -63,7 +57,84 @@ COINGECKO_IDS: tuple[tuple[str, str, str], ...] = (
 )
 
 
-def parse_yahoo_chart_payload(payload: dict[str, Any], inst: YahooInstrument) -> MarketQuote | None:
+def _to_float(raw: Any) -> float | None:
+    if isinstance(raw, (int, float)):
+        return float(raw)
+    if not isinstance(raw, str):
+        return None
+    cleaned = _NUM_RE.sub("", raw.strip())
+    if not cleaned or cleaned in {"-", "+", "."}:
+        return None
+    try:
+        return float(cleaned)
+    except ValueError:
+        return None
+
+
+def parse_cnbc_quote_payload(
+    payload: dict[str, Any],
+    specs: tuple[BenchmarkSpec, ...] = BENCHMARKS,
+) -> list[MarketQuote]:
+    """Parse CNBC batched restQuote JSON payload into MarketQuote objects."""
+    formatted_result = payload.get("FormattedQuoteResult") or {}
+    raw_quotes = formatted_result.get("FormattedQuote") or []
+    if isinstance(raw_quotes, dict):
+        raw_quotes = [raw_quotes]
+
+    by_cnbc = {spec.cnbc_symbol.upper(): spec for spec in specs}
+    quotes: list[MarketQuote] = []
+
+    for item in raw_quotes:
+        if not isinstance(item, dict):
+            continue
+        sym_key = str(item.get("symbol") or "").strip().upper()
+        spec = by_cnbc.get(sym_key)
+        if spec is None:
+            continue
+        price = _to_float(item.get("last"))
+        if price is None or price <= 0:
+            continue
+        change = _to_float(item.get("change"))
+        change_pct = _to_float(item.get("change_pct"))
+        as_of = str(item.get("last_time") or "").strip()
+        currency = str(item.get("curmktstatus") or "")  # unused, keep currency_hint
+        _ = currency
+        quotes.append(
+            MarketQuote(
+                category=spec.category,
+                name=spec.name,
+                symbol=spec.symbol,
+                price=price,
+                currency=spec.currency_hint,
+                change=change,
+                change_pct=change_pct,
+                as_of=as_of,
+                provider="CNBC",
+            )
+        )
+    return quotes
+
+
+def _fetch_cnbc_batch(timeout: float) -> list[MarketQuote]:
+    symbols = "|".join(spec.cnbc_symbol for spec in BENCHMARKS)
+    encoded = urllib.parse.quote(symbols, safe="|")
+    url = (
+        "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+        f"?symbols={encoded}&requestMethod=itv&noform=1&partnerId=2&fund=1"
+        "&exthrs=1&output=json&events=1"
+    )
+    try:
+        payload = fetch_json(url, timeout=timeout, retries=1)
+        if isinstance(payload, dict):
+            quotes = parse_cnbc_quote_payload(payload)
+            LOGGER.info("CNBC batch returned %d live quotes", len(quotes))
+            return quotes
+    except Exception as exc:
+        LOGGER.warning("CNBC batch quote fetch failed: %s", exc)
+    return []
+
+
+def parse_yahoo_chart_payload(payload: dict[str, Any], spec: BenchmarkSpec) -> MarketQuote | None:
     """Parse Yahoo Finance v8 chart JSON into a MarketQuote."""
     chart = payload.get("chart") or {}
     results = chart.get("result") or []
@@ -109,12 +180,12 @@ def parse_yahoo_chart_payload(payload: dict[str, Any], inst: YahooInstrument) ->
     if isinstance(market_ts, (int, float)) and market_ts > 0:
         as_of = datetime.fromtimestamp(market_ts, tz=timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
-    currency = str(meta.get("currency") or inst.currency_hint or "").strip()
+    currency = str(meta.get("currency") or spec.currency_hint or "").strip()
 
     return MarketQuote(
-        category=inst.category,
-        name=inst.name,
-        symbol=inst.symbol,
+        category=spec.category,
+        name=spec.name,
+        symbol=spec.symbol,
         price=price,
         currency=currency,
         change=change,
@@ -125,103 +196,16 @@ def parse_yahoo_chart_payload(payload: dict[str, Any], inst: YahooInstrument) ->
     )
 
 
-def _fetch_yahoo_quote(inst: YahooInstrument, timeout: float) -> MarketQuote | None:
-    encoded = urllib.parse.quote(inst.symbol, safe="")
-    urls = (
-        f"https://query1.finance.yahoo.com/v8/finance/chart/{encoded}?range=5d&interval=1d",
-        f"https://query2.finance.yahoo.com/v8/finance/chart/{encoded}?range=5d&interval=1d",
-    )
-    headers = {
-        "Accept": "application/json",
-        "Referer": "https://finance.yahoo.com/",
-    }
-    for url in urls:
-        try:
-            payload = fetch_json(url, headers=headers, timeout=timeout, retries=1)
-            quote = parse_yahoo_chart_payload(payload, inst)
-            if quote is not None:
-                return quote
-        except Exception as exc:
-            LOGGER.debug("Yahoo fetch failed for %s: %s", inst.symbol, exc)
+def _fetch_yahoo_quote(spec: BenchmarkSpec, timeout: float) -> MarketQuote | None:
+    encoded = urllib.parse.quote(spec.yahoo_symbol, safe="")
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{encoded}?range=5d&interval=1d"
+    try:
+        payload = fetch_json(url, timeout=min(timeout, 8.0), retries=0)
+        if isinstance(payload, dict):
+            return parse_yahoo_chart_payload(payload, spec)
+    except Exception as exc:
+        LOGGER.debug("Yahoo fallback failed for %s: %s", spec.yahoo_symbol, exc)
     return None
-
-
-def _fetch_stooq_quote(inst: YahooInstrument, timeout: float) -> MarketQuote | None:
-    if not inst.stooq_symbol:
-        return None
-    encoded = urllib.parse.quote(inst.stooq_symbol, safe="")
-    # Prefer historical daily CSV (last 5 sessions) so we get accurate 1D & 5D % changes.
-    hist_url = f"https://stooq.com/q/d/l/?s={encoded}&i=d"
-    try:
-        csv_text = fetch_text(hist_url, timeout=timeout, retries=1)
-        rows = [
-            r
-            for r in csv.DictReader(io.StringIO(csv_text))
-            if (r.get("Close") or "").strip() not in {"", "N/D"}
-        ]
-        if rows:
-            latest = rows[-1]
-            price = float(latest["Close"])
-            prev_close = float(rows[-2]["Close"]) if len(rows) >= 2 else None
-            five_day_base = float(rows[-6]["Close"]) if len(rows) >= 6 else (
-                float(rows[0]["Close"]) if len(rows) >= 2 else None
-            )
-            change = (price - prev_close) if prev_close else None
-            change_pct = ((change / prev_close) * 100.0) if (change is not None and prev_close) else None
-            five_day_pct = (
-                ((price - five_day_base) / five_day_base) * 100.0
-                if (five_day_base and five_day_base > 0)
-                else None
-            )
-            return MarketQuote(
-                category=inst.category,
-                name=inst.name,
-                symbol=inst.symbol,
-                price=price,
-                currency=inst.currency_hint,
-                change=change,
-                change_pct=change_pct,
-                five_day_pct=five_day_pct,
-                as_of=(latest.get("Date") or "").strip(),
-                provider="Stooq",
-            )
-    except Exception as exc:
-        LOGGER.debug("Stooq daily history failed for %s: %s", inst.symbol, exc)
-
-    spot_url = f"https://stooq.com/q/l/?s={encoded}&f=sd2t2ohlcv&h&e=csv"
-    try:
-        csv_text = fetch_text(spot_url, timeout=timeout, retries=1)
-        rows = list(csv.DictReader(io.StringIO(csv_text)))
-        if not rows:
-            return None
-        row = rows[0]
-        close_str = (row.get("Close") or "").strip()
-        open_str = (row.get("Open") or "").strip()
-        if not close_str or close_str.upper() == "N/D":
-            return None
-        price = float(close_str)
-        change = None
-        change_pct = None
-        if open_str and open_str.upper() != "N/D":
-            open_val = float(open_str)
-            if open_val > 0:
-                change = price - open_val
-                change_pct = (change / open_val) * 100.0
-        as_of = f"{(row.get('Date') or '').strip()} {(row.get('Time') or '').strip()}".strip()
-        return MarketQuote(
-            category=inst.category,
-            name=inst.name,
-            symbol=inst.symbol,
-            price=price,
-            currency=inst.currency_hint,
-            change=change,
-            change_pct=change_pct,
-            as_of=as_of,
-            provider="Stooq",
-        )
-    except Exception as exc:
-        LOGGER.debug("Stooq spot fallback failed for %s: %s", inst.symbol, exc)
-        return None
 
 
 def _fetch_usd_fx_fallback(timeout: float) -> list[MarketQuote]:
@@ -259,7 +243,7 @@ def _fetch_usd_fx_fallback(timeout: float) -> list[MarketQuote]:
                 MarketQuote(
                     category="USD",
                     name="US Dollar Index (DXY)",
-                    symbol="DX-Y.NYB",
+                    symbol="DXY",
                     price=dxy,
                     currency="pts",
                     as_of=as_of,
@@ -270,7 +254,7 @@ def _fetch_usd_fx_fallback(timeout: float) -> list[MarketQuote]:
                 MarketQuote(
                     category="USD",
                     name="EUR/USD",
-                    symbol="EURUSD=X",
+                    symbol="EUR/USD",
                     price=eurusd,
                     currency="USD",
                     as_of=as_of,
@@ -282,7 +266,7 @@ def _fetch_usd_fx_fallback(timeout: float) -> list[MarketQuote]:
                 MarketQuote(
                     category="USD",
                     name="USD/SAR",
-                    symbol="SAR=X",
+                    symbol="USD/SAR",
                     price=float(sar),
                     currency="SAR",
                     as_of=as_of,
@@ -296,7 +280,7 @@ def _fetch_usd_fx_fallback(timeout: float) -> list[MarketQuote]:
 
 
 def _fetch_gold_api_fallback(timeout: float) -> MarketQuote | None:
-    """Fetch live spot Gold (XAU/USD) from gold-api.com if Yahoo/Stooq fail."""
+    """Fetch live spot Gold (XAU/USD) from gold-api.com if primary quote is unavailable."""
     url = "https://api.gold-api.com/price/XAU"
     try:
         payload = fetch_json(url, timeout=timeout, retries=1)
@@ -355,32 +339,7 @@ def _fetch_crypto_quotes(timeout: float) -> list[MarketQuote]:
                     )
                 )
     except Exception as exc:
-        LOGGER.warning("CoinGecko fetch failed, falling back to Yahoo Finance: %s", exc)
-
-    if quotes:
-        return quotes
-
-    fallback_quotes: list[MarketQuote] = []
-    for inst in CRYPTO_YAHOO_FALLBACKS:
-        q = _fetch_yahoo_quote(inst, timeout) or _fetch_stooq_quote(inst, timeout)
-        if q is not None:
-            fallback_quotes.append(q)
-    return fallback_quotes
-
-
-def _fetch_paced_instruments(timeout: float) -> list[MarketQuote]:
-    """Fetch Yahoo/Stooq instruments gently paced to avoid datacenter burst rate limits."""
-    quotes: list[MarketQuote] = []
-    for idx, inst in enumerate(YAHOO_INSTRUMENTS):
-        if idx > 0:
-            time.sleep(0.35)
-        quote = _fetch_yahoo_quote(inst, timeout)
-        if quote is None:
-            quote = _fetch_stooq_quote(inst, timeout)
-        if quote is not None:
-            quotes.append(quote)
-        else:
-            LOGGER.warning("No live quote returned for %s (%s)", inst.name, inst.symbol)
+        LOGGER.warning("CoinGecko fetch failed: %s", exc)
     return quotes
 
 
@@ -396,14 +355,16 @@ CATEGORY_ORDER: dict[str, int] = {
 
 def fetch_market_snapshots(*, timeout: float = 15.0) -> list[MarketQuote]:
     """Fetch live quotes across USD, Global Stocks, Saudi/Tadawul Stocks, Crypto, Gold, and Oil."""
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        inst_future = pool.submit(_fetch_paced_instruments, timeout)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        cnbc_future = pool.submit(_fetch_cnbc_batch, timeout)
         crypto_future = pool.submit(_fetch_crypto_quotes, timeout)
         fx_future = pool.submit(_fetch_usd_fx_fallback, timeout)
+        gold_future = pool.submit(_fetch_gold_api_fallback, timeout)
 
-        quotes = inst_future.result()
+        quotes = cnbc_future.result()
         quotes.extend(crypto_future.result())
         fx_quotes = fx_future.result()
+        gold_quote = gold_future.result()
 
     existing_symbols = {q.symbol for q in quotes}
     for fx_q in fx_quotes:
@@ -411,13 +372,21 @@ def fetch_market_snapshots(*, timeout: float = 15.0) -> list[MarketQuote]:
             quotes.append(fx_q)
             existing_symbols.add(fx_q.symbol)
 
-    if not any(q.category == "Gold" for q in quotes):
-        gold_q = _fetch_gold_api_fallback(timeout)
-        if gold_q is not None:
-            quotes.append(gold_q)
+    if gold_quote is not None and not any(q.category == "Gold" for q in quotes):
+        quotes.append(gold_quote)
+        existing_symbols.add(gold_quote.symbol)
 
-    symbol_order = {inst.symbol: idx for idx, inst in enumerate(YAHOO_INSTRUMENTS)}
-    for idx, (_, _, sym) in enumerate(COINGECKO_IDS, start=len(YAHOO_INSTRUMENTS)):
+    # Attempt fast single-shot Yahoo fallback only for any still-missing benchmark.
+    missing_specs = [spec for spec in BENCHMARKS if spec.symbol not in existing_symbols]
+    if missing_specs:
+        for spec in missing_specs:
+            q = _fetch_yahoo_quote(spec, timeout)
+            if q is not None:
+                quotes.append(q)
+                existing_symbols.add(q.symbol)
+
+    symbol_order = {spec.symbol: idx for idx, spec in enumerate(BENCHMARKS)}
+    for idx, (_, _, sym) in enumerate(COINGECKO_IDS, start=len(BENCHMARKS)):
         symbol_order[sym] = idx
 
     quotes.sort(key=lambda q: (CATEGORY_ORDER.get(q.category, 99), symbol_order.get(q.symbol, 999)))
