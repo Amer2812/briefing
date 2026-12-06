@@ -43,7 +43,7 @@ jobs:
         env:
           PYTHONPATH: src
           BRIEFING_TIMEZONE: Asia/Riyadh
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
           OPENAI_MODEL: gpt-4o-mini
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

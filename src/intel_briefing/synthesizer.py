@@ -511,6 +511,22 @@ def build_report_from_payload(
     )
 
 
+GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
+    "gemini-3.5-flash-lite",
+    "gemini-flash-latest",
+    "gemini-2.5-flash",
+)
+
+
+def _gemini_model_candidates(primary_model: str) -> list[str]:
+    candidates: list[str] = []
+    for name in (primary_model, *GEMINI_FALLBACK_MODELS):
+        cleaned = name.strip()
+        if cleaned and cleaned not in candidates:
+            candidates.append(cleaned)
+    return candidates
+
+
 def synthesize_briefing(
     *,
     config: AppConfig,
@@ -534,33 +550,14 @@ def synthesize_briefing(
     errors: list[str] = []
 
     if config.gemini_api_key:
-        try:
-            data, grounding, provider = _call_gemini(
-                api_key=config.gemini_api_key,
-                model=config.gemini_model,
-                user_prompt=user_prompt,
-                timeout=config.llm_timeout,
-                use_grounding=True,
-            )
-            return build_report_from_payload(
-                data,
-                edition=edition,
-                generated_at_riyadh=generated_at_riyadh,
-                generated_at_utc=generated_at_utc,
-                provider_used=provider,
-                grounding_sources=grounding,
-                raw_market_quotes=market_quotes,
-            )
-        except Exception as exc:
-            LOGGER.warning("Gemini grounded call failed (%s); retrying without Search tool", exc)
-            errors.append(f"Gemini grounded: {exc}")
+        for model_name in _gemini_model_candidates(config.gemini_model):
             try:
                 data, grounding, provider = _call_gemini(
                     api_key=config.gemini_api_key,
-                    model=config.gemini_model,
+                    model=model_name,
                     user_prompt=user_prompt,
                     timeout=config.llm_timeout,
-                    use_grounding=False,
+                    use_grounding=True,
                 )
                 return build_report_from_payload(
                     data,
@@ -571,9 +568,41 @@ def synthesize_briefing(
                     grounding_sources=grounding,
                     raw_market_quotes=market_quotes,
                 )
-            except Exception as exc2:
-                LOGGER.error("Gemini ungrounded retry failed: %s", exc2)
-                errors.append(f"Gemini ungrounded: {exc2}")
+            except Exception as exc:
+                err_str = str(exc)
+                errors.append(f"Gemini {model_name} grounded: {exc}")
+                # If the model itself returned HTTP 404 (deprecated/unavailable), skip directly to next model.
+                if "HTTP 404" in err_str:
+                    LOGGER.warning(
+                        "Gemini model %s unavailable (HTTP 404); trying next fallback model",
+                        model_name,
+                    )
+                    continue
+                LOGGER.warning(
+                    "Gemini %s grounded call failed (%s); retrying without Search tool",
+                    model_name,
+                    exc,
+                )
+                try:
+                    data, grounding, provider = _call_gemini(
+                        api_key=config.gemini_api_key,
+                        model=model_name,
+                        user_prompt=user_prompt,
+                        timeout=config.llm_timeout,
+                        use_grounding=False,
+                    )
+                    return build_report_from_payload(
+                        data,
+                        edition=edition,
+                        generated_at_riyadh=generated_at_riyadh,
+                        generated_at_utc=generated_at_utc,
+                        provider_used=provider,
+                        grounding_sources=grounding,
+                        raw_market_quotes=market_quotes,
+                    )
+                except Exception as exc2:
+                    LOGGER.error("Gemini %s ungrounded retry failed: %s", model_name, exc2)
+                    errors.append(f"Gemini {model_name} ungrounded: {exc2}")
 
     if config.openai_api_key:
         try:
