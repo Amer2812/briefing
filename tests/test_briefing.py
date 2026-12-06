@@ -474,6 +474,89 @@ class RendererAndMailerTests(unittest.TestCase):
                 rc_missing = run_pipeline(config=cfg, dry_run=False, mock_llm=False, output_dir=out_path)
             self.assertEqual(rc_missing, 2)
 
+    def test_publish_dashboard_data_and_delta_loading(self) -> None:
+        from intel_briefing.publisher import load_previous_briefing, publish_dashboard_data
+
+        sample_news = [
+            NewsItem(
+                title="Riyadh expands Vision 2030 logistics corridors",
+                link="https://example.com/riyadh-logistics",
+                source="Arab News",
+                published="2026-12-06 05:00 UTC",
+                summary="Port and rail investments announced.",
+                region="regional",
+                published_ts=1796533200.0,
+            )
+        ]
+        quote_run1 = [MarketQuote("Oil", "Brent Crude", "BZ=F", 91.50, "USD/bbl", 0.5, 0.55)]
+        quote_run2 = [MarketQuote("Oil", "Brent Crude", "BZ=F", 92.40, "USD/bbl", 0.9, 0.98)]
+
+        report1 = build_mock_briefing(
+            edition="Morning Edition",
+            generated_at_riyadh="06 Dec 2026, 08:00 AST",
+            generated_at_utc="2026-12-06 05:00 UTC",
+            regional_news=sample_news,
+            global_news=[],
+            market_quotes=quote_run1,
+        )
+        report2 = build_mock_briefing(
+            edition="Midday Edition",
+            generated_at_riyadh="06 Dec 2026, 14:00 AST",
+            generated_at_utc="2026-12-06 11:00 UTC",
+            regional_news=sample_news,
+            global_news=[],
+            market_quotes=quote_run2,
+        )
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            pub_dir = pathlib.Path(tmpdir) / "web" / "data"
+            self.assertIsNone(load_previous_briefing(pub_dir))
+
+            publish_dashboard_data(report1, pub_dir)
+            prev = load_previous_briefing(pub_dir)
+            self.assertIsNotNone(prev)
+            assert prev is not None
+            self.assertEqual(prev["edition"], "Morning Edition")
+
+            publish_dashboard_data(report2, pub_dir)
+            index_data = json.loads((pub_dir / "index.json").read_text(encoding="utf-8"))
+            series_data = json.loads((pub_dir / "market_series.json").read_text(encoding="utf-8"))
+
+            self.assertEqual(index_data["total_editions"], 2)
+            self.assertEqual(index_data["editions"][0]["edition"], "Midday Edition")
+            self.assertEqual(len(series_data["symbols"]["BZ=F"]["points"]), 2)
+            self.assertAlmostEqual(series_data["symbols"]["BZ=F"]["points"][-1]["price"], 92.40)
+
+    def test_pipeline_skip_email_publishes_dashboard_without_gmail_secrets(self) -> None:
+        cfg = AppConfig(
+            gemini_api_key="",
+            gemini_model="gemini-3.5-flash-lite",
+            openai_api_key="",
+            openai_model="gpt-4o-mini",
+            gmail_sender="",
+            gmail_app_password="",
+            gmail_recipients=[],
+        )
+        sample_quotes = [MarketQuote("USD", "DXY", "DXY", 104.9, "pts", -0.1, -0.09)]
+        with tempfile.TemporaryDirectory() as tmpdir:
+            pub_dir = pathlib.Path(tmpdir) / "data"
+            with (
+                mock.patch("intel_briefing.main.fetch_all_news", return_value=([], [])),
+                mock.patch("intel_briefing.main.fetch_market_snapshots", return_value=sample_quotes),
+            ):
+                rc = run_pipeline(
+                    config=cfg,
+                    dry_run=False,
+                    skip_email=True,
+                    mock_llm=True,
+                    output_dir=None,
+                    publish_dir=pub_dir,
+                )
+            self.assertEqual(rc, 0)
+            self.assertTrue((pub_dir / "latest.json").is_file())
+            self.assertTrue((pub_dir / "index.json").is_file())
+            self.assertTrue((pub_dir / "market_series.json").is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

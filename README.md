@@ -1,6 +1,6 @@
-# intel-briefing-automation
+# intel-briefing-automation · Riyadh Intel Desk
 
-Zero-dependency Python 3.12 geopolitical and cross-asset intelligence briefing automation delivered via Gmail SMTP SSL on a 3x daily Riyadh schedule.
+Zero-dependency Python 3.12 geopolitical and cross-asset intelligence platform with an auto-updating static web dashboard (`web/`) and optional Gmail SMTP SSL delivery on a 3x daily Riyadh schedule.
 
 ## Schedule (Asia/Riyadh · AST / UTC+3)
 
@@ -12,62 +12,44 @@ Configured in [`.github/workflows/briefing.yml`](.github/workflows/briefing.yml)
 | 02:00 PM | 11:00 UTC | Midday Edition |
 | 08:00 PM | 17:00 UTC | Evening Edition |
 
-Manual execution is also enabled via **`workflow_dispatch`** (with optional `dry_run` and `mock_llm` toggles for testing).
+On every run, GitHub Actions fetches live news & markets, synthesizes the intelligence briefing via Gemini, updates `web/data/` (`latest.json`, `history/*.json`, `index.json`, and `market_series.json`), and commits it back to `main` so your static host redeploys automatically.
 
-## What Each Briefing Includes
+## Web Dashboard Features (`web/`)
 
-1. **Top 5 Urgent News Alerts** ranked by urgency (`CRITICAL` / `HIGH` / `ELEVATED`) with source attributions and links.
-2. **Article 1 — Local & Regional Deep Dive**: Major Saudi Arabia, GCC, and Middle East political & economic events.
-3. **Article 2 — Global Deep Dive**: Major global political, diplomatic, central bank, and macroeconomic events.
-4. **Market Outlook**: Structured coverage of **USD**, **Global Stocks**, **Saudi Stocks (Tadawul / TASI)**, **Crypto**, **Gold**, and **Oil** — each with live benchmark, main driver, `Bullish` / `Bearish` / `Neutral` direction, and what to watch next.
-5. **Independent Analyst Takeaways & Hidden Risks**: 2–3 non-consensus second-order takeaways and underpriced tail risks.
+Zero build step (pure HTML5, Vanilla CSS, and ES2022 JS):
 
-Delivered as a multipart email (**responsive HTML + clean plain text**) over **Gmail SMTP SSL (`smtp.gmail.com:465`)**.
+- **AI Geopolitical & Market Risk Radar**: Composite 0–100 risk gauge + 4 scored sub-dimensions (Saudi & GCC Stability, Middle East Geopolitics, Global Macro & Rates, Energy & Commodity Volatility).
+- **What Changed Since Last Briefing**: Automatic AI delta comparison against the previous Riyadh edition.
+- **Saudi Arabia & GCC Strategic Pulse**: Dedicated oil/fiscal, SAR/SAMA liquidity, Tadawul flow bias, and Vision 2030 macro strip.
+- **Top 5 Urgent News Alerts**: Filterable by `CRITICAL` / `HIGH` / `ELEVATED`, with source links and personal Save/Pin drawer.
+- **Regional & Global Deep-Dive Articles**: Side-by-side or single-column editorial reading mode with key developments and source links.
+- **Cross-Asset Market Outlook & Multi-Run SVG Trend Chart**: Tracks USD, Global Stocks, Saudi Stocks (Tadawul/KSA), Crypto, Gold, and Oil with conviction meters, key levels, direction filters, and rolling multi-edition trend lines.
+- **Independent Analyst Takeaways & Hidden Risks** + **Upcoming 24–72h Catalyst Calendar**.
+- **Edition Archive & Searchable Live Wire Explorer**: Browse historical editions, search across all ~48 live RSS headlines, copy Markdown briefs, print/export PDF, and toggle Editorial Light / Executive Dark themes.
 
-## Architecture (Zero External Dependencies)
+## Free Private Hosting Setup (Cloudflare Pages — Recommended)
 
-Runs exclusively on the Python 3.12 standard library (`urllib.request`, `xml.etree.ElementTree`, `concurrent.futures`, `zoneinfo`, `smtplib`, `ssl`, `email.mime`):
+1. Go to [Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git](https://dash.cloudflare.com/) and select `Amer2812/intel-briefing-automation`.
+2. Configure build settings:
+   - **Production branch:** `main`
+   - **Build command:** *(leave empty)*
+   - **Build output directory:** `web`
+3. Deploy — every scheduled GitHub Actions run pushes `web/data/` and Cloudflare Pages auto-updates in ~10 seconds.
+4. *(Optional privacy lock)* Enable **Cloudflare Zero Trust → Access** on your Pages domain to require Google or one-time email passcode login for yourself and invited readers (free for up to 50 users).
 
-- `src/intel_briefing/news.py`: Concurrent RSS/Atom aggregator for Saudi/GCC/Middle East and global feeds with HTML stripping and deduplication.
-- `src/intel_briefing/markets.py`: Concurrent live market snapshot fetcher (Yahoo Finance chart API, CoinGecko crypto API, and Stooq CSV fallback) across USD, Global Stocks, Saudi/Tadawul (`^TASI.SR`, `2222.SR`, `1120.SR`, `KSA`), Crypto, Gold, and Oil.
-- `src/intel_briefing/synthesizer.py`: Gemini REST API (`gemini-2.5-flash` with `google_search` grounding) + automatic OpenAI Chat Completions fallback (`OPENAI_API_KEY`).
-- `src/intel_briefing/renderer.py`: Inline-styled HTML and plain-text email renderer.
-- `src/intel_briefing/mailer.py`: Gmail SMTP SSL sender (`smtp.gmail.com:465`).
-
-## Required GitHub Actions Secrets
-
-Add these 4 repository secrets under **Settings → Secrets and variables → Actions**:
-
-| Secret | Description |
-| --- | --- |
-| `GEMINI_API_KEY` | Google AI Studio API key for `gemini-2.5-flash` with Google Search grounding |
-| `GMAIL_SENDER` | Gmail address sending the briefing (e.g., `you@gmail.com`) |
-| `GMAIL_APP_PASSWORD` | 16-character Google App Password (spaces are stripped automatically) |
-| `GMAIL_RECIPIENT` | Recipient email address (or comma-separated list of recipients) |
-
-Optional fallback secret:
-- `OPENAI_API_KEY`: Used automatically if `GEMINI_API_KEY` is unavailable or fails.
+*(Alternative: Vercel or Netlify with Output / Publish Directory set to `web` and Build Command left empty.)*
 
 ## Local Usage & Testing
 
-Run the zero-dependency test suite:
+Run the zero-dependency unit test suite:
 
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-Generate a local dry-run preview without sending email:
+Preview the dashboard locally with live or mock data:
 
 ```bash
-PYTHONPATH=src python3 -m intel_briefing --dry-run --mock-llm --output-dir out
-```
-
-Run end-to-end locally with your environment variables exported:
-
-```bash
-export GEMINI_API_KEY="..."
-export GMAIL_SENDER="sender@gmail.com"
-export GMAIL_APP_PASSWORD="xxxx xxxx xxxx xxxx"
-export GMAIL_RECIPIENT="recipient@gmail.com"
-PYTHONPATH=src python3 -m intel_briefing
+PYTHONPATH=src python3 -m intel_briefing --skip-email --mock-llm --publish-dir web/data
+python3 -m http.server 8000 --directory web
 ```

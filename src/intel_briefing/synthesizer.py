@@ -1,4 +1,4 @@
-"""LLM synthesis engine: Gemini 2.5 Flash (Google Search grounding) with OpenAI fallback."""
+"""LLM synthesis engine: Gemini (with Google Search grounding & model fallback) + OpenAI fallback."""
 
 from __future__ import annotations
 
@@ -14,33 +14,59 @@ from .models import (
     AnalystTakeaway,
     BriefingArticle,
     BriefingReport,
+    CatalystItem,
     MarketOutlookItem,
     MarketQuote,
     NewsItem,
+    RiskDimension,
+    RiskRadar,
+    SaudiGccPulse,
     SourceAttribution,
     UrgentAlert,
 )
+from .publisher import build_edition_id
 
 LOGGER = logging.getLogger(__name__)
 
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 OPENAI_API_URL = "https://api.openai.com/v1/chat/completions"
 
-REQUIRED_ASSET_CLASSES = (
-    "USD",
-    "Global Stocks",
-    "Saudi Stocks (Tadawul)",
-    "Crypto",
-    "Gold",
-    "Oil",
+GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
+    "gemini-3.5-flash-lite",
+    "gemini-flash-latest",
+    "gemini-2.5-flash",
 )
 
-SYSTEM_PROMPT = """You are a senior geopolitical intelligence analyst and cross-asset macro strategist preparing a high-signal executive briefing for a decision-maker in Riyadh, Saudi Arabia.
+SYSTEM_PROMPT = """You are a senior geopolitical intelligence analyst and cross-asset macro strategist preparing a high-signal executive intelligence dashboard & briefing for a decision-maker in Riyadh, Saudi Arabia.
 
-Your briefing must be authoritative, objective, data-driven, and concise—zero filler, zero generic clichés, no hallucinated statistics.
+Your analysis must be authoritative, objective, data-driven, and concise—zero filler, zero generic clichés, no hallucinated statistics.
 Always ground every factual claim in the live news feed items provided, the live market quotes provided, and verified Google Search results (when search grounding is available).
 When reporting prices or market moves, cite the live benchmarks clearly. When attributing news, always provide the real publisher/source name and URL.
 Return ONLY a valid JSON object matching the exact schema requested—no markdown prose outside the JSON."""
+
+
+def _format_previous_context(previous_briefing: dict[str, Any] | None) -> str:
+    if not previous_briefing:
+        return "None (first archived edition — summarize the most notable shifts over the last 6–12 hours)."
+
+    prev_time = str(previous_briefing.get("generated_at_riyadh") or "previous edition")
+    prev_summary = str(previous_briefing.get("executive_summary") or "")
+    prev_alerts = [
+        str(a.get("headline") or "")
+        for a in (previous_briefing.get("urgent_alerts") or [])[:5]
+        if isinstance(a, dict)
+    ]
+    prev_quotes = [
+        f"{q.get('symbol')}: {q.get('price')}"
+        for q in (previous_briefing.get("raw_market_quotes") or [])[:10]
+        if isinstance(q, dict)
+    ]
+    return (
+        f"Previous edition ({prev_time}):\n"
+        f"- Executive summary: {prev_summary}\n"
+        f"- Prior top alerts: {json.dumps(prev_alerts, ensure_ascii=False)}\n"
+        f"- Prior market levels: {', '.join(prev_quotes) or 'N/A'}"
+    )
 
 
 def _build_user_prompt(
@@ -51,6 +77,7 @@ def _build_user_prompt(
     regional_news: list[NewsItem],
     global_news: list[NewsItem],
     market_quotes: list[MarketQuote],
+    previous_briefing: dict[str, Any] | None = None,
 ) -> str:
     regional_json = json.dumps(
         [item.to_prompt_dict() for item in regional_news],
@@ -63,10 +90,14 @@ def _build_user_prompt(
         indent=2,
     )
     market_table = format_market_snapshot_table(market_quotes)
+    previous_ctx = _format_previous_context(previous_briefing)
 
     return f"""Prepare the **{edition}** Intelligence Briefing.
 - Riyadh Local Time: {riyadh_time_str}
 - UTC Timestamp: {utc_time_str}
+
+### PREVIOUS EDITION CONTEXT (FOR DELTA ANALYSIS)
+{previous_ctx}
 
 ### LIVE MARKET SNAPSHOTS
 {market_table}
@@ -83,6 +114,48 @@ Use Google Search grounding (if enabled) to verify breaking developments from th
 Return a single JSON object with EXACTLY this structure:
 {{
   "executive_summary": "2-3 crisp sentences capturing the dominant geopolitical, Saudi/GCC, and cross-asset macro regime right now.",
+  "risk_radar": {{
+    "overall_score": 58,
+    "regime_label": "Short 2-4 word regime label (e.g., Risk-Off Caution, Selective Risk-On, Geopolitical Stress, Macro Equilibrium)",
+    "summary": "1 concise sentence explaining the current composite risk posture.",
+    "dimensions": [
+      {{
+        "label": "Saudi & GCC Stability",
+        "score": 32,
+        "status": "Low | Moderate | Elevated | High",
+        "rationale": "1 crisp sentence grounded in today's Gulf/Saudi signals."
+      }},
+      {{
+        "label": "Middle East Geopolitics",
+        "score": 68,
+        "status": "Low | Moderate | Elevated | High",
+        "rationale": "1 crisp sentence grounded in regional diplomacy/security."
+      }},
+      {{
+        "label": "Global Macro & Rates",
+        "score": 60,
+        "status": "Low | Moderate | Elevated | High",
+        "rationale": "1 crisp sentence on central banks, growth, and yields."
+      }},
+      {{
+        "label": "Energy & Commodity Vol",
+        "score": 64,
+        "status": "Low | Moderate | Elevated | High",
+        "rationale": "1 crisp sentence on Brent/WTI, Gold, and supply risk."
+      }}
+    ]
+  }},
+  "saudi_gcc_pulse": {{
+    "oil_fiscal_signal": "Short assessment of Brent pricing vs Saudi fiscal comfort & OPEC+ posture.",
+    "sar_liquidity_tone": "Short assessment of USD/SAR peg stability, Fed/SAMA rate path, and Gulf funding conditions.",
+    "tadawul_flow_bias": "Short assessment of TASI / KSA ETF / Saudi equity sentiment and key sector drivers.",
+    "strategic_note": "1-2 sentences tying Vision 2030, sovereign capex, or regional trade to today's headlines."
+  }},
+  "what_changed": [
+    "Concise delta bullet 1: What materially shifted since the previous edition (or last 6-12h).",
+    "Concise delta bullet 2: Key market move or reversal since last snapshot.",
+    "Concise delta bullet 3: Emerging headline or risk escalation to track."
+  ],
   "urgent_alerts": [
     {{
       "rank": 1,
@@ -131,37 +204,52 @@ Return a single JSON object with EXACTLY this structure:
   "market_outlook": [
     {{
       "asset_class": "USD",
-      "benchmark": "e.g., DXY at 104.20 (+0.35% 1D) | EUR/USD 1.0820",
+      "benchmark": "e.g., DXY at 104.94 (-0.09% 1D) | EUR/USD 1.0815 | USD/SAR 3.7530",
       "main_driver": "Primary macro/policy catalyst driving current price action.",
       "direction": "Bullish | Bearish | Neutral",
-      "watch_next": "Specific upcoming data release, central bank speaker, or technical level to watch."
+      "conviction": "High | Medium | Low",
+      "time_horizon": "24-72h",
+      "key_levels": "Concrete support/resistance or reference levels to monitor",
+      "watch_next": "Specific upcoming data release, central bank speaker, or catalyst."
     }},
     {{
       "asset_class": "Global Stocks",
-      "benchmark": "S&P 500, Nasdaq, FTSE/Nikkei levels & moves",
+      "benchmark": "S&P 500, Nasdaq, FTSE/Nikkei live levels & moves",
       "main_driver": "...",
       "direction": "Bullish | Bearish | Neutral",
+      "conviction": "High | Medium | Low",
+      "time_horizon": "24-72h",
+      "key_levels": "...",
       "watch_next": "..."
     }},
     {{
       "asset_class": "Saudi Stocks (Tadawul)",
-      "benchmark": "TASI, Saudi Aramco (2222.SR), Al Rajhi (1120.SR), KSA ETF",
+      "benchmark": "TASI / KSA ETF / Aramco / Al Rajhi live levels & moves",
       "main_driver": "...",
       "direction": "Bullish | Bearish | Neutral",
+      "conviction": "High | Medium | Low",
+      "time_horizon": "24-72h",
+      "key_levels": "...",
       "watch_next": "..."
     }},
     {{
       "asset_class": "Crypto",
-      "benchmark": "BTC & ETH live levels & 24h moves",
+      "benchmark": "BTC, ETH, SOL live levels & 24h moves",
       "main_driver": "...",
       "direction": "Bullish | Bearish | Neutral",
+      "conviction": "High | Medium | Low",
+      "time_horizon": "24-72h",
+      "key_levels": "...",
       "watch_next": "..."
     }},
     {{
       "asset_class": "Gold",
-      "benchmark": "Spot/COMEX Gold & GLD live levels & moves",
+      "benchmark": "COMEX/Spot Gold live level & move",
       "main_driver": "...",
       "direction": "Bullish | Bearish | Neutral",
+      "conviction": "High | Medium | Low",
+      "time_horizon": "24-72h",
+      "key_levels": "...",
       "watch_next": "..."
     }},
     {{
@@ -169,7 +257,18 @@ Return a single JSON object with EXACTLY this structure:
       "benchmark": "Brent & WTI live levels & moves",
       "main_driver": "...",
       "direction": "Bullish | Bearish | Neutral",
+      "conviction": "High | Medium | Low",
+      "time_horizon": "24-72h",
+      "key_levels": "...",
       "watch_next": "..."
+    }}
+  ],
+  "upcoming_catalysts": [
+    {{
+      "timing": "Next 24h | This Week | Upcoming Session",
+      "event": "Concrete scheduled macro release, central bank decision, OPEC+ update, or diplomatic meeting",
+      "focus": "Asset class or region (e.g., Oil / GCC, USD / Rates, Global Stocks)",
+      "impact": "High | Medium | Low"
     }}
   ],
   "analyst_takeaways": [
@@ -193,9 +292,11 @@ Return a single JSON object with EXACTLY this structure:
 
 STRICT RULES:
 1. `urgent_alerts` MUST contain exactly 5 items ranked 1 (most urgent) to 5, mixing the most urgent regional and global breaking events with real source attributions.
-2. `market_outlook` MUST contain all 6 entries: USD, Global Stocks, Saudi Stocks (Tadawul), Crypto, Gold, and Oil. `direction` MUST be one of exactly: "Bullish", "Bearish", or "Neutral".
+2. `market_outlook` MUST contain all 6 entries: USD, Global Stocks, Saudi Stocks (Tadawul), Crypto, Gold, and Oil. `direction` MUST be one of: "Bullish", "Bearish", or "Neutral". `conviction` MUST be one of: "High", "Medium", or "Low".
 3. `analyst_takeaways` MUST contain 2 or 3 sharp, non-obvious independent takeaways with explicit hidden risks.
-4. Output ONLY valid JSON. Do not wrap in commentary."""
+4. `risk_radar.overall_score` and each dimension `score` MUST be integers between 0 and 100 (where 0 = calm/low stress and 100 = extreme stress).
+5. `upcoming_catalysts` MUST contain 3 to 5 concrete near-term catalysts.
+6. Output ONLY valid JSON. Do not wrap in commentary."""
 
 
 def extract_json_object(raw_text: str) -> dict[str, Any]:
@@ -204,7 +305,6 @@ def extract_json_object(raw_text: str) -> dict[str, Any]:
     if not text:
         raise ValueError("LLM returned an empty response")
 
-    # 1. Direct parse
     try:
         parsed = json.loads(text)
         if isinstance(parsed, dict):
@@ -212,7 +312,6 @@ def extract_json_object(raw_text: str) -> dict[str, Any]:
     except json.JSONDecodeError:
         pass
 
-    # 2. Strip markdown code fence (```json ... ```)
     fence_match = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, flags=re.DOTALL | re.IGNORECASE)
     if fence_match:
         candidate = fence_match.group(1).strip()
@@ -223,7 +322,6 @@ def extract_json_object(raw_text: str) -> dict[str, Any]:
         except json.JSONDecodeError:
             pass
 
-    # 3. Extract first balanced JSON object
     start = text.find("{")
     if start != -1:
         depth = 0
@@ -270,7 +368,6 @@ def _extract_gemini_text_and_grounding(
     for part in parts:
         if not isinstance(part, dict):
             continue
-        # Gemini 2.5 thinking models may emit thought parts; skip them.
         if part.get("thought") is True:
             continue
         piece = part.get("text")
@@ -313,8 +410,6 @@ def _call_gemini(
     }
 
     if use_grounding:
-        # Note: Do not force responseMimeType="application/json" alongside google_search
-        # as some Gemini API versions reject combining tool use with JSON MIME mode.
         payload["tools"] = [{"google_search": {}}]
     else:
         generation_config["responseMimeType"] = "application/json"
@@ -354,6 +449,24 @@ def _call_openai(
     return data, [], f"OpenAI {model} (fallback)"
 
 
+def _clamp_score(raw: Any, default: int = 50) -> int:
+    try:
+        val = int(round(float(raw)))
+        return max(0, min(100, val))
+    except (TypeError, ValueError):
+        return default
+
+
+def _status_for_score(score: int) -> str:
+    if score >= 75:
+        return "High"
+    if score >= 55:
+        return "Elevated"
+    if score >= 35:
+        return "Moderate"
+    return "Low"
+
+
 def _normalize_urgency(raw: Any, rank: int) -> str:
     val = str(raw or "").strip().upper()
     if val in {"CRITICAL", "HIGH", "ELEVATED"}:
@@ -372,6 +485,17 @@ def _normalize_direction(raw: Any) -> str:
     if "bear" in val:
         return "Bearish"
     return "Neutral"
+
+
+def _normalize_level(raw: Any, default: str = "Medium") -> str:
+    val = str(raw or "").strip().lower()
+    if val.startswith("hi"):
+        return "High"
+    if val.startswith("lo"):
+        return "Low"
+    if val.startswith("med") or val.startswith("mod"):
+        return "Medium"
+    return default
 
 
 def _normalize_sources(raw: Any) -> list[SourceAttribution]:
@@ -418,6 +542,74 @@ def _normalize_article(raw: Any, section_label: str, default_headline: str) -> B
     )
 
 
+def _normalize_risk_radar(raw: Any) -> RiskRadar | None:
+    if not isinstance(raw, dict):
+        return None
+    overall = _clamp_score(raw.get("overall_score"), 50)
+    regime = str(raw.get("regime_label") or "Balanced Watch").strip()
+    summary = str(raw.get("summary") or "").strip()
+    dims: list[RiskDimension] = []
+    for item in (raw.get("dimensions") or [])[:4]:
+        if not isinstance(item, dict):
+            continue
+        score = _clamp_score(item.get("score"), 50)
+        status = str(item.get("status") or "").strip()
+        if status not in {"Low", "Moderate", "Elevated", "High"}:
+            status = _status_for_score(score)
+        dims.append(
+            RiskDimension(
+                label=str(item.get("label") or "Risk Dimension").strip(),
+                score=score,
+                status=status,
+                rationale=str(item.get("rationale") or "").strip(),
+            )
+        )
+    return RiskRadar(
+        overall_score=overall,
+        regime_label=regime,
+        summary=summary,
+        dimensions=dims,
+    )
+
+
+def _normalize_saudi_pulse(raw: Any) -> SaudiGccPulse | None:
+    if not isinstance(raw, dict):
+        return None
+    oil_sig = str(raw.get("oil_fiscal_signal") or "").strip()
+    sar_sig = str(raw.get("sar_liquidity_tone") or "").strip()
+    tasi_sig = str(raw.get("tadawul_flow_bias") or "").strip()
+    note = str(raw.get("strategic_note") or "").strip()
+    if not any((oil_sig, sar_sig, tasi_sig, note)):
+        return None
+    return SaudiGccPulse(
+        oil_fiscal_signal=oil_sig or "Monitoring Brent crude against GCC fiscal benchmarks.",
+        sar_liquidity_tone=sar_sig or "SAR peg anchored; tracking Fed/SAMA rate differential.",
+        tadawul_flow_bias=tasi_sig or "Watching institutional flows across Saudi heavyweights.",
+        strategic_note=note,
+    )
+
+
+def _normalize_catalysts(raw: Any) -> list[CatalystItem]:
+    out: list[CatalystItem] = []
+    if not isinstance(raw, list):
+        return out
+    for item in raw[:6]:
+        if not isinstance(item, dict):
+            continue
+        event = str(item.get("event") or "").strip()
+        if not event:
+            continue
+        out.append(
+            CatalystItem(
+                timing=str(item.get("timing") or "Next 24-72h").strip(),
+                event=event,
+                focus=str(item.get("focus") or "Macro").strip(),
+                impact=_normalize_level(item.get("impact"), "Medium"),
+            )
+        )
+    return out
+
+
 def build_report_from_payload(
     payload: dict[str, Any],
     *,
@@ -427,6 +619,8 @@ def build_report_from_payload(
     provider_used: str,
     grounding_sources: list[SourceAttribution],
     raw_market_quotes: list[MarketQuote],
+    raw_regional_news: list[NewsItem] | None = None,
+    raw_global_news: list[NewsItem] | None = None,
 ) -> BriefingReport:
     """Validate and normalize raw LLM JSON into a strongly typed BriefingReport."""
     exec_summary = str(payload.get("executive_summary") or "").strip()
@@ -478,6 +672,9 @@ def build_report_from_payload(
                     main_driver=str(item.get("main_driver") or "N/A").strip(),
                     direction=_normalize_direction(item.get("direction")),
                     watch_next=str(item.get("watch_next") or "N/A").strip(),
+                    conviction=_normalize_level(item.get("conviction"), "Medium"),
+                    time_horizon=str(item.get("time_horizon") or "24-72h").strip(),
+                    key_levels=str(item.get("key_levels") or "").strip(),
                 )
             )
 
@@ -495,8 +692,16 @@ def build_report_from_payload(
                 )
             )
 
+    raw_changed = payload.get("what_changed")
+    what_changed = (
+        [str(c).strip() for c in raw_changed if str(c).strip()][:5]
+        if isinstance(raw_changed, list)
+        else []
+    )
+
     return BriefingReport(
         edition=edition,
+        edition_id=build_edition_id(generated_at_utc, edition),
         generated_at_riyadh=generated_at_riyadh,
         generated_at_utc=generated_at_utc,
         executive_summary=exec_summary,
@@ -506,16 +711,15 @@ def build_report_from_payload(
         market_outlook=outlook,
         analyst_takeaways=takeaways,
         provider_used=provider_used,
+        risk_radar=_normalize_risk_radar(payload.get("risk_radar")),
+        what_changed=what_changed,
+        upcoming_catalysts=_normalize_catalysts(payload.get("upcoming_catalysts")),
+        saudi_gcc_pulse=_normalize_saudi_pulse(payload.get("saudi_gcc_pulse")),
         grounding_sources=grounding_sources[:12],
         raw_market_quotes=raw_market_quotes,
+        raw_regional_news=list(raw_regional_news or []),
+        raw_global_news=list(raw_global_news or []),
     )
-
-
-GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
-    "gemini-3.5-flash-lite",
-    "gemini-flash-latest",
-    "gemini-2.5-flash",
-)
 
 
 def _gemini_model_candidates(primary_model: str) -> list[str]:
@@ -536,6 +740,7 @@ def synthesize_briefing(
     regional_news: list[NewsItem],
     global_news: list[NewsItem],
     market_quotes: list[MarketQuote],
+    previous_briefing: dict[str, Any] | None = None,
 ) -> BriefingReport:
     """Synthesize the intelligence briefing via Gemini (primary) or OpenAI (fallback)."""
     user_prompt = _build_user_prompt(
@@ -545,6 +750,7 @@ def synthesize_briefing(
         regional_news=regional_news,
         global_news=global_news,
         market_quotes=market_quotes,
+        previous_briefing=previous_briefing,
     )
 
     errors: list[str] = []
@@ -567,11 +773,12 @@ def synthesize_briefing(
                     provider_used=provider,
                     grounding_sources=grounding,
                     raw_market_quotes=market_quotes,
+                    raw_regional_news=regional_news,
+                    raw_global_news=global_news,
                 )
             except Exception as exc:
                 err_str = str(exc)
                 errors.append(f"Gemini {model_name} grounded: {exc}")
-                # If the model itself returned HTTP 404 (deprecated/unavailable), skip directly to next model.
                 if "HTTP 404" in err_str:
                     LOGGER.warning(
                         "Gemini model %s unavailable (HTTP 404); trying next fallback model",
@@ -599,6 +806,8 @@ def synthesize_briefing(
                         provider_used=provider,
                         grounding_sources=grounding,
                         raw_market_quotes=market_quotes,
+                        raw_regional_news=regional_news,
+                        raw_global_news=global_news,
                     )
                 except Exception as exc2:
                     LOGGER.error("Gemini %s ungrounded retry failed: %s", model_name, exc2)
@@ -620,6 +829,8 @@ def synthesize_briefing(
                 provider_used=provider,
                 grounding_sources=grounding,
                 raw_market_quotes=market_quotes,
+                raw_regional_news=regional_news,
+                raw_global_news=global_news,
             )
         except Exception as exc:
             LOGGER.error("OpenAI fallback failed: %s", exc)
@@ -664,7 +875,7 @@ def build_mock_briefing(
                     urgency="ELEVATED",
                     headline=f"Live feed monitoring slot #{idx}",
                     summary="Awaiting live LLM synthesis with GEMINI_API_KEY configured.",
-                    impact="Configure GEMINI_API_KEY to enable full Gemini 2.5 Flash synthesis.",
+                    impact="Configure GEMINI_API_KEY to enable full Gemini synthesis.",
                     source_name="System Monitor",
                     source_url="",
                 )
@@ -703,8 +914,11 @@ def build_mock_briefing(
             MarketOutlookItem(
                 asset_class=label,
                 benchmark=bench,
-                main_driver="Live snapshot captured in --mock-llm mode; add GEMINI_API_KEY for full macro attribution.",
+                main_driver="Live snapshot captured in --mock-llm mode; run with GEMINI_API_KEY for full AI macro attribution.",
                 direction=direction,
+                conviction="Medium",
+                time_horizon="24-72h",
+                key_levels="Tracking recent session high/low and 5-day moving range.",
                 watch_next="Upcoming central bank commentary, energy balance releases, and regional liquidity flows.",
             )
         )
@@ -714,12 +928,12 @@ def build_mock_briefing(
 
     return BriefingReport(
         edition=edition,
+        edition_id=build_edition_id(generated_at_utc, edition),
         generated_at_riyadh=generated_at_riyadh,
         generated_at_utc=generated_at_utc,
         executive_summary=(
-            f"Smoke-test {edition} generated from {len(regional_news)} regional headlines, "
-            f"{len(global_news)} global headlines, and {len(market_quotes)} live market quotes. "
-            "Configure GEMINI_API_KEY to activate Gemini 2.5 Flash synthesis with Google Search grounding."
+            f"Preview {edition} assembled from {len(regional_news)} regional headlines, "
+            f"{len(global_news)} global headlines, and {len(market_quotes)} live market quotes."
         ),
         urgent_alerts=alerts,
         regional_article=BriefingArticle(
@@ -728,7 +942,7 @@ def build_mock_briefing(
             subheadline="Deterministic preview assembled from live regional RSS feeds.",
             paragraphs=[
                 "Regional feeds captured developments spanning Saudi domestic economic policy, GCC trade and energy flows, and broader Middle East diplomatic shifts.",
-                "With GEMINI_API_KEY configured, Gemini 2.5 Flash synthesizes these live sources alongside Google Search grounding into a cohesive strategic brief.",
+                "With GEMINI_API_KEY configured, Gemini synthesizes these live sources into a cohesive strategic brief.",
             ],
             key_points=[n.title for n in regional_news[:3]] or ["Live regional feed check complete."],
             sources=reg_sources,
@@ -739,7 +953,7 @@ def build_mock_briefing(
             subheadline="Deterministic preview assembled from live international RSS feeds.",
             paragraphs=[
                 "Global feeds tracked sovereign policy, major central bank expectations, international trade headlines, and equity/commodity sentiment.",
-                "With GEMINI_API_KEY configured, Gemini 2.5 Flash connects these developments directly to Gulf and global capital markets.",
+                "With GEMINI_API_KEY configured, Gemini connects these developments directly to Gulf and global capital markets.",
             ],
             key_points=[n.title for n in global_news[:3]] or ["Live global feed check complete."],
             sources=glob_sources,
@@ -757,7 +971,35 @@ def build_mock_briefing(
                 hidden_risk="Headline-driven liquidity gaps during Riyadh/London/New York session handoffs can amplify intraday swings across commodities and crypto.",
             ),
         ],
+        risk_radar=RiskRadar(
+            overall_score=54,
+            regime_label="Selective Caution",
+            summary="Balanced cross-asset signals with elevated sensitivity to Middle East energy headlines and global rate expectations.",
+            dimensions=[
+                RiskDimension("Saudi & GCC Stability", 34, "Low", "Strong SAR peg reserves and steady Vision 2030 capex anchor domestic stability."),
+                RiskDimension("Middle East Geopolitics", 66, "Elevated", "Regional diplomacy and maritime transit security remain active watchpoints."),
+                RiskDimension("Global Macro & Rates", 58, "Elevated", "Sovereign yields and major central bank guidance continue driving equity multiples."),
+                RiskDimension("Energy & Commodity Vol", 60, "Elevated", "Brent crude and Gold remain responsive to geopolitical and inventory catalysts."),
+            ],
+        ),
+        what_changed=[
+            f"Captured {len(regional_news)} regional and {len(global_news)} global live headlines.",
+            f"Updated {len(market_quotes)} live cross-asset quotes across USD, Equities, Crypto, Gold, and Oil.",
+        ],
+        upcoming_catalysts=[
+            CatalystItem("Next 24h", "Tadawul & European/US session opening flows", "Saudi & Global Stocks", "High"),
+            CatalystItem("This Week", "Weekly US energy inventory & OPEC+ commentary", "Oil / GCC", "High"),
+            CatalystItem("This Week", "Major central bank rate & inflation speeches", "USD / Gold / Crypto", "Medium"),
+        ],
+        saudi_gcc_pulse=SaudiGccPulse(
+            oil_fiscal_signal="Tracking Brent crude levels against Saudi fiscal planning assumptions.",
+            sar_liquidity_tone="USD/SAR peg firmly anchored at 3.75; monitoring interbank liquidity.",
+            tadawul_flow_bias="Watching institutional appetite in Saudi banks, energy, and telecoms.",
+            strategic_note="Non-oil diversification momentum under Vision 2030 continues buffering external macro swings.",
+        ),
         provider_used="Deterministic Mock (--mock-llm)",
         grounding_sources=[],
         raw_market_quotes=market_quotes,
+        raw_regional_news=regional_news,
+        raw_global_news=global_news,
     )

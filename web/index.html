@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riyadh Intel Desk — Saudi, GCC &amp; Global Markets Dashboard</title>
+  <meta
+    name="description"
+    content="Automated AI geopolitical and cross-asset intelligence platform tracking Saudi Arabia, GCC, Middle East, global macroeconomics, and live markets on a 3x daily Riyadh schedule."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Masthead -->
+  <header class="masthead" id="masthead">
+    <div class="container masthead-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand-title" id="brand-home">
+          <span class="brand-mark" aria-hidden="true">RI</span>
+          <span class="brand-text">
+            <span class="brand-name">Riyadh Intel Desk</span>
+            <span class="brand-sub">Saudi · GCC · Global Markets</span>
+          </span>
+        </a>
+        <div class="clock-strip" aria-live="polite">
+          <span class="clock-item" id="riyadh-clock">--:-- AST</span>
+          <span class="clock-sep" aria-hidden="true">/</span>
+          <span class="clock-item clock-muted" id="next-run-countdown">Next run --</span>
+        </div>
+      </div>
+
+      <div class="masthead-controls">
+        <label class="control-select-wrap" for="edition-selector">
+          <span class="sr-only">Select Briefing Edition</span>
+          <select id="edition-selector" class="control-select" title="Switch archived edition">
+            <option value="latest">Latest Edition</option>
+          </select>
+        </label>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M9 15.5a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm8 1.5-3.6-3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input
+            type="search"
+            id="global-search"
+            class="search-input"
+            placeholder="Search alerts, markets, wire ( / )"
+            autocomplete="off"
+          />
+        </div>
+
+        <button type="button" id="pins-toggle" class="icon-btn" title="Saved / Pinned items">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5.5 3.5h9a1 1 0 0 1 1 1v12l-5.5-3.3-5.5 3.3v-12a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+          <span class="btn-label">Saved</span>
+          <span class="count-chip" id="pins-count">0</span>
+        </button>
+
+        <button type="button" id="copy-md-btn" class="icon-btn" title="Copy briefing as Markdown">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="6.5" y="6.5" width="9.5" height="10.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M13.5 6.5V4.5A1.5 1.5 0 0 0 12 3H5.5A1.5 1.5 0 0 0 4 4.5v8.5a1.5 1.5 0 0 0 1.5 1.5h1" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span class="btn-label">Copy</span>
+        </button>
+
+        <button type="button" id="print-btn" class="icon-btn" title="Print or export PDF">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M6 7V3.5h8V7M6 14H4.5A1.5 1.5 0 0 1 3 12.5v-4A1.5 1.5 0 0 1 4.5 7h11A1.5 1.5 0 0 1 17 8.5v4a1.5 1.5 0 0 1-1.5 1.5H14M6 11.5h8v5H6v-5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <button type="button" id="theme-toggle" class="icon-btn" title="Toggle Light / Dark theme (t)">
+          <svg id="theme-icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M15.8 12.7A6.5 6.5 0 0 1 7.3 4.2a6.5 6.5 0 1 0 8.5 8.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+          <svg id="theme-icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true" hidden>
+            <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Section Jump Nav -->
+    <nav class="section-nav" aria-label="Dashboard sections">
+      <div class="container section-nav-inner">
+        <a href="#overview" class="nav-link">Overview &amp; Risk</a>
+        <a href="#alerts" class="nav-link">Top 5 Alerts</a>
+        <a href="#articles" class="nav-link">Deep Dives</a>
+        <a href="#markets" class="nav-link">Markets &amp; Trends</a>
+        <a href="#takeaways" class="nav-link">Analyst Risks &amp; Catalysts</a>
+        <a href="#wire" class="nav-link">Live Wire</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Live Market Ticker Bar -->
+  <section class="ticker-bar" aria-label="Live market snapshot strip">
+    <div class="container ticker-grid" id="market-ticker-strip">
+      <div class="skeleton-line">Loading live market benchmarks…</div>
+    </div>
+  </section>
+
+  <!-- Main Dashboard Content -->
+  <main class="container main-content" id="top">
+    <!-- Loading / Error Banner -->
+    <div id="status-banner" class="status-banner" hidden></div>
+
+    <!-- Hero: Executive Overview + AI Risk Radar -->
+    <section class="hero-grid" id="overview">
+      <article class="sheet hero-lead">
+        <div class="kicker-row">
+          <span class="kicker" id="edition-kicker">LOADING EDITION</span>
+          <span class="mono-meta" id="edition-timestamps">--</span>
+        </div>
+        <h1 class="hero-title" id="edition-title">Intelligence Briefing</h1>
+        <p class="hero-summary" id="executive-summary">Loading synthesized briefing…</p>
+
+        <!-- What Changed Since Last Briefing -->
+        <div class="delta-panel" id="what-changed-panel" hidden>
+          <div class="sub-label">What Changed Since Last Briefing</div>
+          <ul class="delta-list" id="what-changed-list"></ul>
+        </div>
+
+        <!-- Saudi & GCC Strategic Pulse -->
+        <div class="pulse-section" id="saudi-pulse-panel" hidden>
+          <div class="sub-label">Saudi Arabia &amp; GCC Strategic Pulse</div>
+          <div class="pulse-grid" id="saudi-pulse-grid"></div>
+          <p class="pulse-note" id="saudi-pulse-note"></p>
+        </div>
+      </article>
+
+      <!-- AI Risk Radar -->
+      <aside class="sheet risk-card" id="risk-radar-card">
+        <div class="card-head">
+          <div>
+            <div class="kicker">AI RISK RADAR</div>
+            <h2 class="card-title" id="risk-regime-label">Evaluating Regime</h2>
+          </div>
+          <span class="mono-score-badge" id="risk-score-badge">-- / 100</span>
+        </div>
+
+        <div class="gauge-wrap" id="risk-gauge-wrap" aria-label="Composite geopolitical and macro risk gauge"></div>
+        <p class="risk-summary" id="risk-summary"></p>
+        <div class="risk-dims" id="risk-dimensions"></div>
+      </aside>
+    </section>
+
+    <!-- Top 5 Urgent News Alerts -->
+    <section class="section-block" id="alerts">
+      <div class="section-header">
+        <div>
+          <div class="kicker kicker-urgent">PRIORITY DISPATCH</div>
+          <h2 class="section-title">Top 5 Urgent News Alerts</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter urgent alerts">
+          <button type="button" class="filter-btn active" data-alert-filter="ALL">All</button>
+          <button type="button" class="filter-btn" data-alert-filter="CRITICAL">Critical</button>
+          <button type="button" class="filter-btn" data-alert-filter="HIGH">High</button>
+          <button type="button" class="filter-btn" data-alert-filter="ELEVATED">Elevated</button>
+        </div>
+      </div>
+      <div class="alerts-list" id="urgent-alerts-container"></div>
+    </section>
+
+    <!-- Deep-Dive Articles (Regional + Global) -->
+    <section class="section-block" id="articles">
+      <div class="section-header">
+        <div>
+          <div class="kicker">IN-DEPTH ANALYSIS</div>
+          <h2 class="section-title">Regional &amp; Global Intelligence Articles</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Article layout view">
+          <button type="button" class="filter-btn active" data-article-view="split">Side by Side</button>
+          <button type="button" class="filter-btn" data-article-view="regional">Article 1: Saudi/GCC/ME</button>
+          <button type="button" class="filter-btn" data-article-view="global">Article 2: Global</button>
+        </div>
+      </div>
+      <div class="articles-grid" id="articles-container"></div>
+    </section>
+
+    <!-- Cross-Asset Markets: Historical Trend Chart + Outlook Matrix -->
+    <section class="section-block" id="markets">
+      <div class="section-header">
+        <div>
+          <div class="kicker kicker-market">CROSS-ASSET DESK</div>
+          <h2 class="section-title">Market Outlook &amp; Multi-Run Trend Tracker</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter market outlook by direction">
+          <button type="button" class="filter-btn active" data-market-filter="ALL">All (6)</button>
+          <button type="button" class="filter-btn" data-market-filter="Bullish">Bullish</button>
+          <button type="button" class="filter-btn" data-market-filter="Neutral">Neutral</button>
+          <button type="button" class="filter-btn" data-market-filter="Bearish">Bearish</button>
+        </div>
+      </div>
+
+      <!-- Historical Market Trend Chart -->
+      <div class="sheet trend-panel" id="trend-panel">
+        <div class="trend-head">
+          <div>
+            <div class="sub-label">Rolling Snapshot Trajectory</div>
+            <div class="trend-title-row">
+              <h3 class="trend-symbol-name" id="trend-symbol-name">Select a benchmark</h3>
+              <span class="trend-latest-price" id="trend-latest-price"></span>
+              <span class="trend-delta-pill" id="trend-delta-pill"></span>
+            </div>
+          </div>
+          <div class="trend-chips" id="trend-symbol-chips" role="tablist" aria-label="Market trend benchmarks"></div>
+        </div>
+        <div class="trend-chart-box" id="trend-chart-box"></div>
+        <div class="trend-footnote" id="trend-footnote"></div>
+      </div>
+
+      <!-- 6-Asset Outlook Cards -->
+      <div class="outlook-grid" id="market-outlook-container"></div>
+    </section>
+
+    <!-- Analyst Takeaways & Forward Catalyst Calendar -->
+    <section class="section-block strategic-grid" id="takeaways">
+      <div>
+        <div class="section-header compact">
+          <div>
+            <div class="kicker">SECOND-ORDER SYNTHESIS</div>
+            <h2 class="section-title">Independent Analyst Takeaways &amp; Hidden Risks</h2>
+          </div>
+        </div>
+        <div class="takeaways-stack" id="takeaways-container"></div>
+      </div>
+
+      <div>
+        <div class="section-header compact">
+          <div>
+            <div class="kicker">LOOKAHEAD · 24–72H</div>
+            <h2 class="section-title">Upcoming Catalyst Calendar</h2>
+          </div>
+        </div>
+        <div class="sheet catalyst-card" id="catalysts-container"></div>
+
+        <!-- Archive Summary Strip -->
+        <div class="sheet archive-card" id="archive-card">
+          <div class="sub-label">Recent Briefing Archive</div>
+          <div class="archive-list" id="archive-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Raw Wire Explorer -->
+    <section class="section-block" id="wire">
+      <div class="section-header">
+        <div>
+          <div class="kicker">SOURCE INTELLIGENCE</div>
+          <h2 class="section-title">Live News Wire Explorer</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter raw wire region">
+          <button type="button" class="filter-btn active" data-wire-tab="regional" id="wire-tab-regional">Saudi / GCC / ME</button>
+          <button type="button" class="filter-btn" data-wire-tab="global" id="wire-tab-global">Global Wire</button>
+        </div>
+      </div>
+      <div class="sheet wire-sheet">
+        <div class="wire-list" id="wire-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-meta" id="footer-engine">Synthesis Engine: --</div>
+        <div class="footer-meta">Schedule: 08:00 · 14:00 · 20:00 Asia/Riyadh (AST) · Zero-Dependency Python 3.12 Automation</div>
+      </div>
+      <div class="footer-shortcuts">
+        <span><kbd>/</kbd> Search</span>
+        <span><kbd>t</kbd> Theme</span>
+        <span><kbd>Esc</kbd> Clear</span>
+      </div>
+    </div>
+    <div class="container footer-grounding" id="footer-grounding" hidden></div>
+  </footer>
+
+  <!-- Pinned / Saved Items Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="pins-backdrop" hidden></div>
+  <aside class="pins-drawer" id="pins-drawer" aria-label="Saved intelligence items" hidden>
+    <div class="drawer-head">
+      <div>
+        <div class="kicker">PERSONAL BRIEF</div>
+        <h2 class="card-title">Saved Items</h2>
+      </div>
+      <button type="button" id="pins-close" class="icon-btn" aria-label="Close saved items">&times;</button>
+    </div>
+    <div class="drawer-body" id="pins-list"></div>
+    <div class="drawer-foot">
+      <button type="button" id="pins-copy" class="primary-btn">Copy Saved Notes</button>
+      <button type="button" id="pins-clear" class="ghost-btn">Clear All</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

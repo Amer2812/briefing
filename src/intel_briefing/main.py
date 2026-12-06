@@ -1,4 +1,4 @@
-"""CLI entry point and end-to-end orchestration for the intelligence briefing."""
+"""CLI entry point and end-to-end orchestration for the intelligence briefing & web dashboard."""
 
 from __future__ import annotations
 
@@ -13,6 +13,7 @@ from .config import AppConfig, get_edition_label
 from .mailer import send_gmail_ssl
 from .markets import fetch_market_snapshots, format_market_snapshot_table
 from .news import fetch_all_news
+from .publisher import load_previous_briefing, publish_dashboard_data
 from .renderer import render_html, render_plain_text, render_subject
 from .synthesizer import build_mock_briefing, synthesize_briefing
 
@@ -31,12 +32,17 @@ def _configure_logging(verbose: bool) -> None:
 def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         prog="intel-briefing",
-        description="Fetch live Saudi/GCC/Global news & markets, synthesize via Gemini/OpenAI, and email via Gmail SMTP SSL.",
+        description="Fetch live Saudi/GCC/Global news & markets, synthesize via Gemini/OpenAI, publish to web dashboard, and optionally email via Gmail SMTP SSL.",
     )
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Generate the briefing and write outputs to --output-dir without sending email.",
+        help="Generate the briefing without sending email or updating --publish-dir unless explicitly requested.",
+    )
+    parser.add_argument(
+        "--skip-email",
+        action="store_true",
+        help="Skip Gmail SMTP email delivery while still running synthesis and publishing dashboard JSON data.",
     )
     parser.add_argument(
         "--mock-llm",
@@ -48,6 +54,12 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         type=pathlib.Path,
         default=pathlib.Path("out"),
         help="Directory to write briefing.html, briefing.txt, and briefing.json (default: ./out).",
+    )
+    parser.add_argument(
+        "--publish-dir",
+        type=pathlib.Path,
+        default=None,
+        help="Optional static web dashboard data directory (e.g., web/data) to update latest.json, archive history, index.json, and market_series.json.",
     )
     parser.add_argument(
         "--no-write",
@@ -66,16 +78,25 @@ def run_pipeline(
     *,
     config: AppConfig,
     dry_run: bool = False,
+    skip_email: bool = False,
     mock_llm: bool = False,
     output_dir: pathlib.Path | None = None,
+    publish_dir: pathlib.Path | None = None,
 ) -> int:
-    """Execute the full live fetch -> synthesize -> render -> email pipeline."""
+    """Execute the full live fetch -> synthesize -> publish dashboard -> optional email pipeline."""
     local_dt, utc_dt = config.now_pair()
     edition = get_edition_label(local_dt)
     riyadh_str = local_dt.strftime("%d %b %Y, %H:%M AST")
     utc_str = utc_dt.strftime("%Y-%m-%d %H:%M UTC")
 
     LOGGER.info("Starting Intelligence Briefing | %s | %s (%s)", edition, riyadh_str, utc_str)
+
+    previous_briefing = load_previous_briefing(publish_dir) if publish_dir is not None else None
+    if previous_briefing is not None:
+        LOGGER.info(
+            "Loaded previous edition (%s) for delta comparison",
+            previous_briefing.get("generated_at_riyadh", "unknown"),
+        )
 
     # 1. Fetch live regional/global news and live market snapshots concurrently.
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
@@ -101,10 +122,11 @@ def run_pipeline(
     LOGGER.info("Live market snapshot:\n%s", format_market_snapshot_table(market_quotes))
 
     # 2. Validate required secrets cleanly after live data collection.
+    should_send_email = not (dry_run or skip_email)
     missing_secrets: list[str] = []
     if not mock_llm and not config.has_llm_credentials():
         missing_secrets.append("GEMINI_API_KEY (or fallback OPENAI_API_KEY)")
-    if not dry_run:
+    if should_send_email:
         missing_secrets.extend(config.missing_email_secrets())
 
     if missing_secrets:
@@ -115,7 +137,7 @@ def run_pipeline(
         )
         return 2
 
-    # 3. Synthesize briefing via Gemini 2.5 Flash (Google Search grounding) or OpenAI fallback.
+    # 3. Synthesize briefing via Gemini (with grounding & fallback) or OpenAI fallback.
     if mock_llm:
         report = build_mock_briefing(
             edition=edition,
@@ -134,9 +156,14 @@ def run_pipeline(
             regional_news=regional_news,
             global_news=global_news,
             market_quotes=market_quotes,
+            previous_briefing=previous_briefing,
         )
 
-    # 4. Render email subject, HTML, and plain-text bodies.
+    # 4. Publish structured JSON archive & rolling market time-series to web dashboard directory.
+    if publish_dir is not None:
+        publish_dashboard_data(report, publish_dir)
+
+    # 5. Render email subject, HTML, and plain-text bodies.
     subject = render_subject(report)
     html_body = render_html(report)
     plain_text = render_plain_text(report)
@@ -151,9 +178,9 @@ def run_pipeline(
         )
         LOGGER.info("Saved rendered briefing files to %s", output_dir.resolve())
 
-    # 5. Send via Gmail SMTP SSL unless dry-run mode is requested.
-    if dry_run:
-        LOGGER.info("Dry-run mode enabled; skipped SMTP email delivery. Subject: %s", subject)
+    # 6. Send via Gmail SMTP SSL unless dry-run or skip-email mode is requested.
+    if not should_send_email:
+        LOGGER.info("Email delivery skipped; dashboard data ready. Subject: %s", subject)
         return 0
 
     send_gmail_ssl(
@@ -177,8 +204,10 @@ def main(argv: list[str] | None = None) -> int:
         return run_pipeline(
             config=config,
             dry_run=args.dry_run,
+            skip_email=args.skip_email,
             mock_llm=args.mock_llm,
             output_dir=out_dir,
+            publish_dir=args.publish_dir,
         )
     except Exception:
         LOGGER.exception("Intelligence briefing pipeline failed")

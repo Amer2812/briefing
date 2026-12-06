@@ -44,8 +44,6 @@ class MarketQuote:
     provider: str = ""
 
     def formatted_price(self) -> str:
-        if self.price >= 1000:
-            return f"{self.price:,.2f}"
         if self.price >= 10:
             return f"{self.price:,.2f}"
         return f"{self.price:,.4f}"
@@ -105,6 +103,9 @@ class MarketOutlookItem:
     main_driver: str
     direction: str  # Bullish, Bearish, Neutral
     watch_next: str
+    conviction: str = "Medium"  # High, Medium, Low
+    time_horizon: str = "24-72h"
+    key_levels: str = ""
 
 
 @dataclass(slots=True)
@@ -114,6 +115,46 @@ class AnalystTakeaway:
     title: str
     analysis: str
     hidden_risk: str
+
+
+@dataclass(slots=True)
+class RiskDimension:
+    """One of four AI-scored risk dimensions (0-100)."""
+
+    label: str
+    score: int  # 0 (calm) to 100 (acute stress)
+    status: str  # Low, Moderate, Elevated, High
+    rationale: str
+
+
+@dataclass(slots=True)
+class RiskRadar:
+    """AI geopolitical and cross-asset risk index."""
+
+    overall_score: int  # 0-100
+    regime_label: str  # e.g., Risk-Off Caution, Selective Risk-On, Geopolitical Stress
+    summary: str
+    dimensions: list[RiskDimension] = field(default_factory=list)
+
+
+@dataclass(slots=True)
+class CatalystItem:
+    """An upcoming macro, policy, or geopolitical catalyst in the next 24-72h."""
+
+    timing: str
+    event: str
+    focus: str  # Region or asset class
+    impact: str  # High, Medium, Low
+
+
+@dataclass(slots=True)
+class SaudiGccPulse:
+    """Dedicated Saudi Arabia / Vision 2030 & GCC macro intelligence strip."""
+
+    oil_fiscal_signal: str
+    sar_liquidity_tone: str
+    tadawul_flow_bias: str
+    strategic_note: str
 
 
 @dataclass(slots=True)
@@ -130,8 +171,15 @@ class BriefingReport:
     market_outlook: list[MarketOutlookItem]
     analyst_takeaways: list[AnalystTakeaway]
     provider_used: str
+    edition_id: str = ""
+    risk_radar: RiskRadar | None = None
+    what_changed: list[str] = field(default_factory=list)
+    upcoming_catalysts: list[CatalystItem] = field(default_factory=list)
+    saudi_gcc_pulse: SaudiGccPulse | None = None
     grounding_sources: list[SourceAttribution] = field(default_factory=list)
     raw_market_quotes: list[MarketQuote] = field(default_factory=list)
+    raw_regional_news: list[NewsItem] = field(default_factory=list)
+    raw_global_news: list[NewsItem] = field(default_factory=list)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
