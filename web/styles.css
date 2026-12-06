@@ -1467,6 +1467,10 @@ kbd {
   line-height: 1.6;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 /* Saved Items Drawer */
 .drawer-backdrop {
   position: fixed;
@@ -1499,9 +1503,22 @@ kbd {
   gap: 10px;
 }
 
+.drawer-head {
+  padding-top: max(18px, env(safe-area-inset-top));
+}
+
+.drawer-head #pins-close {
+  min-width: 40px;
+  min-height: 40px;
+  justify-content: center;
+  font-size: 22px;
+  line-height: 1;
+}
+
 .drawer-foot {
   border-bottom: none;
   border-top: 1px solid var(--border-hairline);
+  padding-bottom: max(18px, env(safe-area-inset-bottom));
 }
 
 .drawer-body {

@@ -948,6 +948,7 @@
     if (!drawer || !backdrop) return;
     drawer.hidden = !open;
     backdrop.hidden = !open;
+    document.body.style.overflow = open ? "hidden" : "";
   }
 
   function bindEvents() {
