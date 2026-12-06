@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "06 Dec 2026, 22:49 AST",
-  "updated_at_utc": "2026-12-06 19:49 UTC",
-  "total_editions": 1,
+  "updated_at_riyadh": "06 Dec 2026, 23:24 AST",
+  "updated_at_utc": "2026-12-06 20:24 UTC",
+  "total_editions": 2,
   "editions": [
+    {
+      "edition_id": "2026-12-06-2024-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "06 Dec 2026, 23:24 AST",
+      "generated_at_utc": "2026-12-06 20:24 UTC",
+      "executive_summary": "Regional security stress escalates following a direct Houthi drone strike on Riyadh's landmark Faisaliah Tower, heightening geopolitical risk premia across GCC energy and capital markets. Globally, cross-asset sentiment digests structural shifts including Wall Street's launch of 23-hour-a-day equity trading and a major crypto surge led by Bitcoin at $46,595.",
+      "top_headline": "Landmark Faisaliah Tower in Riyadh Hit by Houthi Drone Strike",
+      "risk_score": 65,
+      "regime_label": "Geopolitical Stress & Volatility",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-06-2024-evening.json"
+    },
     {
       "edition_id": "2026-12-06-1949-evening",
       "edition": "Evening Edition",

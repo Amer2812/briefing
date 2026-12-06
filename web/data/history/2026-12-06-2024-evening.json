@@ -1,0 +1,1085 @@
+{
+  "edition": "Evening Edition",
+  "generated_at_riyadh": "06 Dec 2026, 23:24 AST",
+  "generated_at_utc": "2026-12-06 20:24 UTC",
+  "executive_summary": "Regional security stress escalates following a direct Houthi drone strike on Riyadh's landmark Faisaliah Tower, heightening geopolitical risk premia across GCC energy and capital markets. Globally, cross-asset sentiment digests structural shifts including Wall Street's launch of 23-hour-a-day equity trading and a major crypto surge led by Bitcoin at $46,595.",
+  "urgent_alerts": [
+    {
+      "rank": 1,
+      "urgency": "CRITICAL",
+      "headline": "Landmark Faisaliah Tower in Riyadh Hit by Houthi Drone Strike",
+      "summary": "Iran-backed Houthi rebels struck Saudi Arabia's capital and landmark Faisaliah Tower with a drone following prior threats. The GCC General Secretariat immediately condemned the attack as a treacherous terrorist act requiring international accountability.",
+      "impact": "Directly impacts Saudi domestic security perceptions, elevates regional war risk premia, and focuses attention on critical infrastructure protection.",
+      "source_name": "Los Angeles Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1dBeXJ2N0Ric3NlVzFlNXhRTUdHa0hxWm96bTZGcVFTY0otTnZsYXFLV2k2MWdvSnhpRjZTUkxyUTE5RGx5anRpUlhucWotY2w1eGVOTWh5VEpkekQ1V2t0QjJ5RlROeUZoSUJxcFJNT1d0R1R3SUJOWW5ZbG5TWEl5RHlYMk9JQXJuVl9YTi1Hc2U4ay1EYUFnRGFvcE1NcThzYXlWNnZmUF9uVER1Z3djNmQya2Yz?oc=5"
+    },
+    {
+      "rank": 2,
+      "urgency": "HIGH",
+      "headline": "Gadi Eisenkot Reaches Agreement to Form New Israeli Government",
+      "summary": "Centrist Yashar party leader Gadi Eisenkot has clinched a coalition agreement to form an emergency government, effectively unseating longtime leader Benjamin Netanyahu. A parliamentary vote is expected this week.",
+      "impact": "Shifts Israeli foreign and defense policy trajectory amid ongoing multi-front regional conflicts.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    },
+    {
+      "rank": 3,
+      "urgency": "HIGH",
+      "headline": "U.S. Exchanges Launch 23-Hour-a-Day Trading Regime",
+      "summary": "Nasdaq and NYSE Arca officially kicked off 23/5 trading sessions, expanding overnight exchange access as institutional competition for global liquidity intensifies.",
+      "impact": "Alters market microstructure, overnight volatility management, and liquidity distribution for global portfolios.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+    },
+    {
+      "rank": 4,
+      "urgency": "ELEVATED",
+      "headline": "DOJ Confirms No Evidence of Criminal Wrongdoing by Nvidia or Jensen Huang",
+      "summary": "U.S. Attorney General Todd Blanche stated that prosecutors have found no evidence that Nvidia or CEO Jensen Huang committed a crime, though probes into AI sector disclosures continue.",
+      "impact": "Alleviates immediate regulatory overhang on mega-cap tech stocks and broader AI market momentum.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+    },
+    {
+      "rank": 5,
+      "urgency": "ELEVATED",
+      "headline": "Senate Democratic Leader Chuck Schumer Announces 2028 Retirement",
+      "summary": "Incoming Senate majority leader Chuck Schumer announced he will not seek re-election in 2028, setting the stage for a historic generational transition in U.S. Senate leadership.",
+      "impact": "Triggers early political maneuvering and open primary dynamics within New York and national Democratic politics.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "regional_article": {
+    "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
+    "headline": "Security Realities and Diplomatic Resolve: GCC Responds to Escalating Houthi Aggression",
+    "subheadline": "The targeting of Riyadh's Faisaliah Tower underscores the urgency of integrated regional defense and firm diplomatic accountability.",
+    "paragraphs": [
+      "The direct drone attack on Riyadh's iconic Faisaliah Tower by Yemen's Houthi rebels marks a serious escalation in regional hostilities, drawing immediate and unequivocal condemnation from the General Secretariat of the Gulf Cooperation Council. Saudi authorities have demonstrated poise and operational readiness, yet the strike highlights the persistent asymmetric threats facing urban centers and critical infrastructure across the Arabian Peninsula. Riyadh's leadership continues to balance its economic transformation agenda under Vision 2030 with the absolute necessity of robust national security and enhanced multi-layered missile and drone defense architectures.",
+      "Across the broader GCC, member states are closely coordinating intelligence and counter-terrorism measures to insulate regional trade hubs and financial centers from spillover volatility. The attack occurs against a backdrop of ongoing diplomatic engagement where Saudi officials maintain a firm posture toward Tehran, demanding concrete security actions rather than mere rhetoric. Meanwhile, bilateral economic ties across the region continue to adapt, exemplified by active central bank dialogues from Doha to Damascus aimed at stabilizing post-conflict financial corridors.",
+      "Externally, the shifting political landscape in Israel—where Gadi Eisenkot has clinched an agreement to form a new coalition government—adds another layer of geopolitical complexity. For Gulf policymakers, navigating these simultaneous security challenges requires maintaining strategic autonomy, fortifying sovereign satellite communications (satcom) and aviation infrastructure (such as Riyadh Air's fleet expansion), and ensuring energy export corridors remain insulated from regional friction."
+    ],
+    "key_points": [
+      "Houthi drone strike hits Riyadh's landmark Faisaliah Tower, provoking unified GCC condemnation.",
+      "Saudi Arabia demands verifiable actions from Iran rather than diplomatic assurances amid rising regional tensions.",
+      "Gadi Eisenkot clinches a new Israeli government coalition, altering regional diplomatic calculations."
+    ],
+    "sources": [
+      {
+        "name": "Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1dBeXJ2N0Ric3NlVzFlNXhRTUdHa0hxWm96bTZGcVFTY0otTnZsYXFLV2k2MWdvSnhpRjZTUkxyUTE5RGx5anRpUlhucWotY2w1eGVOTWh5VEpkekQ1V2t0QjJ5RlROeUZoSUJxcFJNT1d0R1R3SUJOWW5ZbG5TWEl5RHlYMk9JQXJuVl9YTi1Hc2U4ay1EYUFnRGFvcE1NcThzYXlWNnZmUF9uVER1Z3djNmQya2Yz?oc=5"
+      },
+      {
+        "name": "GCC Secretariat",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VT2o2M1A5M0NlME5YamxXeDhPTUlJS3JxVXVESGJMeHRidGo3UnlSMFVUSHllRmR6QU1zdGpaeHhDRGpXU29CdXUwVFhHZVh5RFh1UW4xUFo5YmdVemNlcG9sSGY5ZVI4emZBOHlJWlR1alhGOFRiVW5R?oc=5"
+      }
+    ]
+  },
+  "global_article": {
+    "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
+    "headline": "Market Microstructure Evolution Meets Geopolitical Shifts as 23/5 Trading Begins",
+    "subheadline": "Wall Street initiates round-the-clock equity trading as global regulators navigate tech scrutiny and political transitions.",
+    "paragraphs": [
+      "Global financial markets entered a new era this weekend as U.S. stock exchanges, including Nasdaq and NYSE Arca, officially launched 23-hour-a-day (23/5) trading sessions. This structural leap toward continuous equity markets reflects intense competitive pressures for global liquidity and overnight retail participation. However, market participants are also weighing regulatory developments, as the U.S. Department of Justice clarified that no evidence of criminal wrongdoing has been established regarding Nvidia or CEO Jensen Huang, temporarily easing investor anxiety over AI sector governance.",
+      "On the political front, the U.S. Senate is poised for generational change following incoming majority leader Chuck Schumer's announcement that he will not seek re-election in 2028. This clears the runway for a major open primary in New York and shifts long-term legislative dynamics. Simultaneously, European right-wing political leaders, including Italy's Giorgia Meloni and France's Marine Le Pen, have locked arms in Rome, signaling a rising tide of populist mobilization across the European Union that could reshape trade and fiscal policies.",
+      "Cross-asset positioning remains highly sensitive to these overlapping macro and structural shifts. While equity futures digest round-the-clock trading risks and tech sector valuations, safe-haven assets and commodities like gold (at $3,783.30/oz) and Brent crude ($91.63/bbl) continue to price in elevated geopolitical friction across the Middle East and Eastern Europe, where CIA assessments indicate ongoing battlefield miscommunications for Moscow."
+    ],
+    "key_points": [
+      "Nasdaq and NYSE Arca launch 23/5 trading, moving global equity markets closer to continuous 24-hour operations.",
+      "DOJ confirms no evidence of lawbreaking by Nvidia or Jensen Huang, supporting tech sentiment.",
+      "Chuck Schumer announces his 2028 retirement, setting up a major succession battle in the U.S. Senate."
+    ],
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+      },
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+      }
+    ]
+  },
+  "market_outlook": [
+    {
+      "asset_class": "USD",
+      "benchmark": "DXY at 104.94 pts (-0.09% 1D) | EUR/USD 1.0815 | USD/SAR 3.7530",
+      "main_driver": "Range-bound dollar trading amid steady Fed rate expectations and stable Gulf peg dynamics.",
+      "direction": "Neutral",
+      "watch_next": "Upcoming U.S. inflation prints and Treasury auction demand.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "Support 104.50, Resistance 105.40"
+    },
+    {
+      "asset_class": "Global Stocks",
+      "benchmark": "S&P 500 (^GSPC) 7,297.07 | Nasdaq (^IXIC) 24,186.78",
+      "main_driver": "Digestion of the new 23/5 trading regime and relief over DOJ clarifications on Nvidia.",
+      "direction": "Neutral",
+      "watch_next": "Overnight liquidity volumes under the new 23-hour trading structure.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "S&P 500 Support 7,200, Resistance 7,350"
+    },
+    {
+      "asset_class": "Saudi Stocks (Tadawul)",
+      "benchmark": "TASI / iShares MSCI Saudi ETF (KSA) $35.67 (-0.31%)",
+      "main_driver": "Defensive investor sentiment following the Faisaliah Tower security incident balanced by strong oil fiscal support.",
+      "direction": "Neutral",
+      "watch_next": "Local security updates and institutional flows on Tadawul.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "KSA ETF Support $35.00, Resistance $36.50"
+    },
+    {
+      "asset_class": "Crypto",
+      "benchmark": "BTC-USD $46,595 (+7.60%) | ETH-USD $1,449.96 (+9.99%)",
+      "main_driver": "Strong weekend momentum and speculative inflows despite record high volatility indices (BVIV).",
+      "direction": "Bullish",
+      "watch_next": "Derivatives leverage ratios and weekend liquidity depth.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "BTC Support $45,000, Resistance $48,000"
+    },
+    {
+      "asset_class": "Gold",
+      "benchmark": "COMEX Gold Futures (GC=F) $3,783.30/oz",
+      "main_driver": "Safe-haven demand underpinned by Middle Eastern geopolitical escalation and kinetic strikes.",
+      "direction": "Bullish",
+      "watch_next": "Geopolitical headline flow out of the Gulf and Levant.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "Support $3,750, Resistance $3,820"
+    },
+    {
+      "asset_class": "Oil",
+      "benchmark": "Brent Crude (BZ=F) $91.63/bbl | WTI Crude (CL=F) $83.15/bbl",
+      "main_driver": "Geopolitical risk premia from Middle East hostilities and potential maritime/infrastructure disruptions.",
+      "direction": "Bullish",
+      "watch_next": "OPEC+ compliance statements and regional security developments.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "Brent Support $90.00, Resistance $93.50"
+    }
+  ],
+  "analyst_takeaways": [
+    {
+      "title": "Overnight Liquidity Fragmentation Under 23/5 Trading",
+      "analysis": "The transition of U.S. major exchanges to 23-hour trading introduces structural shifts in how overnight liquidity is provisioned, potentially creating artificial volatility spikes during Asian and European trading hours when market maker depth is thinner.",
+      "hidden_risk": "Flash crashes during thin liquidity windows could propagate across global asset classes before New York cash open."
+    },
+    {
+      "title": "Geopolitical Risk Premia vs. OPEC+ Buffer Capacity",
+      "analysis": "While Brent crude remains supported near $91.63/bbl due to kinetic risks in the Gulf, markets may be underestimating OPEC+'s spare capacity to offset localized supply disruptions if infrastructure attacks escalate further.",
+      "hidden_risk": "A rapid diplomatic de-escalation could trigger a sharp long-liquidation wave in energy markets."
+    }
+  ],
+  "provider_used": "Gemini gemini-3.5-flash-lite",
+  "edition_id": "2026-12-06-2024-evening",
+  "risk_radar": {
+    "overall_score": 65,
+    "regime_label": "Geopolitical Stress & Volatility",
+    "summary": "Elevated regional kinetic risk and changing market structures drive a heightened risk posture across GCC security and global asset classes.",
+    "dimensions": [
+      {
+        "label": "Saudi & GCC Stability",
+        "score": 45,
+        "status": "Elevated",
+        "rationale": "Direct Houthi drone attack on Riyadh's Faisaliah Tower spikes physical and economic security alertness across the Kingdom."
+      },
+      {
+        "label": "Middle East Geopolitics",
+        "score": 75,
+        "status": "High",
+        "rationale": "Escalating regional hostility and new Israeli coalition formations under Gadi Eisenkot signal profound strategic realignments."
+      },
+      {
+        "label": "Global Macro & Rates",
+        "score": 60,
+        "status": "Moderate",
+        "rationale": "Markets adapt to the debut of 23-hour US equity trading and persistent regulatory scrutiny surrounding tech giants."
+      },
+      {
+        "label": "Energy & Commodity Vol",
+        "score": 68,
+        "status": "Elevated",
+        "rationale": "Brent crude holds near $91.63/bbl backed by Middle Eastern supply disruption fears and regional kinetic risks."
+      }
+    ]
+  },
+  "what_changed": [
+    "Houthi rebels executed a direct drone strike on Riyadh's landmark Faisaliah Tower, triggering immediate GCC-wide diplomatic condemnation.",
+    "Gadi Eisenkot successfully clinched an agreement to form a new Israeli government, unseating Benjamin Netanyahu.",
+    "U.S. stock exchanges officially initiated their 23-hour-a-day (23/5) trading regime, shifting overnight liquidity dynamics."
+  ],
+  "upcoming_catalysts": [
+    {
+      "timing": "Next 24h",
+      "event": "Initial market liquidity assessment under the new Nasdaq/NYSE 23/5 overnight trading regime",
+      "focus": "Global Stocks / USD",
+      "impact": "High"
+    },
+    {
+      "timing": "This Week",
+      "event": "Israeli parliamentary vote on Gadi Eisenkot's newly formed government coalition",
+      "focus": "Middle East Geopolitics",
+      "impact": "High"
+    },
+    {
+      "timing": "This Week",
+      "event": "OPEC+ monthly market monitoring and regional energy security assessments",
+      "focus": "Oil / GCC",
+      "impact": "High"
+    }
+  ],
+  "saudi_gcc_pulse": {
+    "oil_fiscal_signal": "Brent crude at $91.63/bbl comfortably supports Saudi fiscal breakeven requirements, though geopolitical risk premia remain heightened following attacks on Riyadh infrastructure.",
+    "sar_liquidity_tone": "The USD/SAR peg remains rock-solid at 3.7530, supported by robust foreign reserves and steady regional sovereign liquidity conditions.",
+    "tadawul_flow_bias": "TASI and the iShares MSCI Saudi ETF (KSA at $35.67) experience near-term defensive positioning as investors process the Faisaliah Tower strike.",
+    "strategic_note": "Vision 2030 infrastructure and capital projects continue apace, though recent security breaches reinforce the strategic imperative for advanced sovereign satcom and localized air defense resilience."
+  },
+  "grounding_sources": [],
+  "raw_market_quotes": [
+    {
+      "category": "USD",
+      "name": "US Dollar Index (DXY)",
+      "symbol": "DXY",
+      "price": 104.945,
+      "currency": "pts",
+      "change": -0.094,
+      "change_pct": -0.09,
+      "five_day_pct": null,
+      "as_of": "2026-12-04",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "EUR/USD",
+      "symbol": "EUR/USD",
+      "price": 1.0815,
+      "currency": "USD",
+      "change": -0.0011,
+      "change_pct": -0.1016,
+      "five_day_pct": null,
+      "as_of": "2026-12-06T14:21:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "USD/SAR",
+      "symbol": "USD/SAR",
+      "price": 3.753,
+      "currency": "SAR",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-06T12:47:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price": 7297.07,
+      "currency": "pts",
+      "change": -108.91,
+      "change_pct": -1.47,
+      "five_day_pct": null,
+      "as_of": "2026-12-04",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nasdaq Composite",
+      "symbol": "^IXIC",
+      "price": 24186.779,
+      "currency": "pts",
+      "change": -586.24,
+      "change_pct": -2.37,
+      "five_day_pct": null,
+      "as_of": "2026-12-04",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "price": 10976.26,
+      "currency": "pts",
+      "change": 49.74,
+      "change_pct": 0.46,
+      "five_day_pct": null,
+      "as_of": "2026-12-04",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "price": 59944.73,
+      "currency": "pts",
+      "change": -1665.17,
+      "change_pct": -2.7,
+      "five_day_pct": null,
+      "as_of": "2026-12-04",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Saudi Stocks",
+      "name": "iShares MSCI Saudi ETF",
+      "symbol": "KSA",
+      "price": 35.67,
+      "currency": "USD",
+      "change": -0.11,
+      "change_pct": -0.31,
+      "five_day_pct": null,
+      "as_of": "2026-12-04",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitcoin (BTC)",
+      "symbol": "BTC-USD",
+      "price": 46595.0,
+      "currency": "USD",
+      "change": null,
+      "change_pct": 7.599715611928475,
+      "five_day_pct": null,
+      "as_of": "2026-12-06 20:22 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Ethereum (ETH)",
+      "symbol": "ETH-USD",
+      "price": 1449.96,
+      "currency": "USD",
+      "change": null,
+      "change_pct": 9.993484036665693,
+      "five_day_pct": null,
+      "as_of": "2026-12-06 20:23 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Solana (SOL)",
+      "symbol": "SOL-USD",
+      "price": 62.0,
+      "currency": "USD",
+      "change": null,
+      "change_pct": 9.713451509618782,
+      "five_day_pct": null,
+      "as_of": "2026-12-06 20:23 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Gold",
+      "name": "Gold Futures (COMEX)",
+      "symbol": "GC=F",
+      "price": 3783.3,
+      "currency": "USD/oz",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-05",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "Brent Crude",
+      "symbol": "BZ=F",
+      "price": 91.63,
+      "currency": "USD/bbl",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-05",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "WTI Crude",
+      "symbol": "CL=F",
+      "price": 83.15,
+      "currency": "USD/bbl",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-05",
+      "provider": "CNBC"
+    }
+  ],
+  "raw_regional_news": [
+    {
+      "title": "Sovereign satcom in the spotlight as Riyadh Air readies for A321neos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWVXMmVWUktTSFR0YUZablpTNzdmdlEzS1FaTUg0dENFX0Nkc1J0Yms4dFVVNnFXMUtvV0ZESlZRWDVJMHNkZDFXMGlTTjY0V3ZCZjJaVEpWQWJSel9MbmVBY1Y3X0dweEd0UFJldFdLU0J0d1FZWFA2MkJ4YlBBaEZCVlRGQ2RCVXRmdVRfaERyX1pOYV9RSVRfd015ekVrNGR0Szc4YjVqWWM?oc=5",
+      "source": "Runway Girl",
+      "published": "2026-12-06 19:54 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796586894.0
+    },
+    {
+      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 19:50 UTC",
+      "summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+      "region": "regional",
+      "published_ts": 1796586615.0
+    },
+    {
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 19:37 UTC",
+      "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "region": "regional",
+      "published_ts": 1796585855.0
+    },
+    {
+      "title": "Saudi Arabia’s landmark Faisaliah Tower is hit by Yemen’s Houthi rebels",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1dBeXJ2N0Ric3NlVzFlNXhRTUdHa0hxWm96bTZGcVFTY0otTnZsYXFLV2k2MWdvSnhpRjZTUkxyUTE5RGx5anRpUlhucWotY2w1eGVOTWh5VEpkekQ1V2t0QjJ5RlROeUZoSUJxcFJNT1d0R1R3SUJOWW5ZbG5TWEl5RHlYMk9JQXJuVl9YTi1Hc2U4ay1EYUFnRGFvcE1NcThzYXlWNnZmUF9uVER1Z3djNmQya2Yz?oc=5",
+      "source": "Los Angeles Times",
+      "published": "2026-12-06 19:31 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796585460.0
+    },
+    {
+      "title": "Schumer’s victory: The Establishment Strikes Back",
+      "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 19:30 UTC",
+      "summary": "Chuck Schumer holds on as Democratic leader, but the left’s media is a rising force.",
+      "region": "regional",
+      "published_ts": 1796585425.0
+    },
+    {
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 19:28 UTC",
+      "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after election in October.",
+      "region": "regional",
+      "published_ts": 1796585325.0
+    },
+    {
+      "title": "Ready or not… Aston Martin Aramco x Sidemen Hide + Seek",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjJGVHJmNHdIUXQ2SnpWdVF5OGZVOEQxaVdNVlpxdDhZUjA5cG5qUkpqaGRNeFpfMzFFQ2JfV3g3QjRIYVZfZ3lGbFFXSENnSkRHeXhGbzBUMk1kSG8xcXFZaVh0ZDdaM3FsT1BOZ3RWc1M2NmgxMG5JSFVlbWcyRTlHZHhuUEVCcl8yUFp4RFp3MlB4N1E?oc=5",
+      "source": "Aston Martin Aramco Formula One Team",
+      "published": "2026-12-06 19:01 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796583690.0
+    },
+    {
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 18:48 UTC",
+      "summary": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
+      "region": "regional",
+      "published_ts": 1796582904.0
+    },
+    {
+      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+      "link": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 18:38 UTC",
+      "summary": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
+      "region": "regional",
+      "published_ts": 1796582337.0
+    },
+    {
+      "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGoxbTNIYTRZNE5ma2hlSUUxM1JNUUNNY1pGN1oxbWw1X0lCemwyc0dtanNOYi1rb0dFWmNJOFVhYkhKcWgwQkFaRmJvNDFFckVpdWtOYlhZUGU4YXNqdVdzamNFbTk3QW1BMGk0QXNyaDd3WTVTNS1qSXZJSjRFVmRzM2J4Z3FScEZRUjJmUlMtdTB5RTFWTUlhNWY5WDUtWlBBcHZkbldGanFWaHgxa3h6akx1bXRTS2w0OGo2ONIBvwFBVV95cUxOMGoxbTNIYTRZNE5ma2hlSUUxM1JNUUNNY1pGN1oxbWw1X0lCemwyc0dtanNOYi1rb0dFWmNJOFVhYkhKcWgwQkFaRmJvNDFFckVpdWtOYlhZUGU4YXNqdVdzamNFbTk3QW1BMGk0QXNyaDd3WTVTNS1qSXZJSjRFVmRzM2J4Z3FScEZRUjJmUlMtdTB5RTFWTUlhNWY5WDUtWlBBcHZkbldGanFWaHgxa3h6akx1bXRTS2w0OGo2OA?oc=5",
+      "source": "PBS",
+      "published": "2026-12-06 18:34 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796582095.0
+    },
+    {
+      "title": "Why are right-wing parties winning more votes in Europe?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 18:25 UTC",
+      "summary": "Vote share for right-wing parties is on the rise across the European Union.",
+      "region": "regional",
+      "published_ts": 1796581505.0
+    },
+    {
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06 18:00 UTC",
+      "summary": "Female officers and instructors to train and test women for new licenses.",
+      "region": "regional",
+      "published_ts": 1796580011.0
+    },
+    {
+      "title": "Lebanon's Army Chief Draws 'Red Lines' for Hezbollah Protests",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1OeTRyUFhfZzByQVFfd000SnltMURvcjNoSFp1SDJ1ZGo2UVE0djd4LWtwQ0QwSWlzdUswVkNocW1Hdw?oc=5",
+      "source": "الحرة",
+      "published": "2026-12-06 17:51 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796579500.0
+    },
+    {
+      "title": "Houthis hit Riyadh skyscraper a day after threatening to strike it",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdG9fTWtRME16MjhmMWJUWUlXaUItTEhCdUFqbkRUQXRBalVrZlFjcWh3Y2hfSkR3a2xidE1RMEpyZWhHTTZXN21scUd1bTZoc183Ry1uSzB0cW9WZUZLNnhHQjg5eUQ0Tnl5dDFaZ2g2OGdtbnZMUnQ4RXpodWNkcFRxNTVuUS0tY1lFTGxja2tEalNDQldHRHlqUTU1b21NTmZjdlB0MnEzdlNmT04yV0QzS1dFMEE1cnpqeVdJRnVISnpQVGxBVkdmQ0ZRbk95RjNIeTdPLU9LOE9xMXJDUm9wS1BlT1NteEFTT3pUaWphVXV0MWo5cHln?oc=5",
+      "source": "Haaretz",
+      "published": "2026-12-06 17:47 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796579220.0
+    },
+    {
+      "title": "Treacherous Houthi Attack on Office Towers in Riyadh Is a Terrorist Act Requiring Immediate International Accountability",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VT2o2M1A5M0NlME5YamxXeDhPTUlJS3JxVXVESGJMeHRidGo3UnlSMFVUSHllRmR6QU1zdGpaeHhDRGpXU29CdXUwVFhHZVh5RFh1UW4xUFo5YmdVemNlcG9sSGY5ZVI4emZBOHlJWlR1alhGOFRiVW5R?oc=5",
+      "source": "الأمانة العامة لمجلس التعاون لدول الخليج العربية",
+      "published": "2026-12-06 17:43 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796579004.0
+    },
+    {
+      "title": "Can Middle Eastern energy contracts survive geopolitical fragmentation?",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVNEX295RFh4V2N3Q1lHZWtqLWRkQTJLU1Zhajc2UUNPY0tCVnhqZlFlWlFiakhVaWVvRHJGNWtnaG1xTDBXSjF5emR6SEstV2VGc0dadkRhbXBGQ0dTa0QzVEk2cVBfa1k2akJNTEdXTE5tenVwbDZ4M1NmcGZjT0huZDlYRHRVN0xuWlVJc082R0dlc2FleWtlRnpZYUNvX0lSbkZJcGsyT296WFpGa1ZDWDfSAboBQVVfeXFMT1RCYzR6Q0cxcV9JMVRfSng1MEhQQWtobDBlWGt1LWlNYVZGVGt6S2hPY0tjcnAxSkx4RWZMR2Z2TU94Y0xtU1hjWmltWHlJYzVLWmlWcTV3WHNDY0FyR2UyaGQ5ZkxROG4yTHh2VUpHZFN6Wno2MXUybXR3cnZEdF85UGZ3Rm1oQlpZT25iQUpSeVNwbTE3d3RtQ0pEczFLTE1PNVNmcU1wVTRFVGRkbnc0OWhfQ1B3dlFn?oc=5",
+      "source": "Middle East Monitor",
+      "published": "2026-12-06 17:24 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796577840.0
+    },
+    {
+      "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5",
+      "source": "NPR",
+      "published": "2026-12-06 17:13 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796577218.0
+    },
+    {
+      "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZnBRUjR2OEFSSG9VU0JNNE5rd3E0NGxfaUxrS0dRSGI2TVIxRVVaUDhyeEdtNFNXNnl3UzBfNmhLMVFvRkg1WU9pTHJIWFlyZ2hLcmNIUnBod0ZJSXIxSFU3ZmlIMThLT0F2azhwT2c4WFpuRXc2bE0tTWg1a0tFWHFpQmxLY01tY3Ffd3hfNTRZQ3hhS3FYdktJV19nbzFYZjl6M1J5eXRKVklUTWNuN2pPVnlWaS10bzZJMVpmUzY?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-06 17:11 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796577060.0
+    },
+    {
+      "title": "The Middle East’s Overlooked Water Security Crisis",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaU9zYmVTeEtDWkdvZ2pFX1c4bUFCY2F6MkR1dDJpMURRQ1hsX3M1ZS1yTnpjUUdWdWJudjZ4WERoWU5FN2RRRnAzaGNJRmdBUDMtWFA5b0YwZTF3RGs2bVBnbG1YUjNNUE90TExHVU1SY1NuWXAwZ0VPMUgwTFZuaE9TV1NWQQ?oc=5",
+      "source": "International Policy Digest",
+      "published": "2026-12-06 16:16 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796573783.0
+    },
+    {
+      "title": "Explosion Rocks Central Riyadh Amid Houthi Threats Against Saudi Landmarks",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOamZfUkJnS2VpYjE1azgyb3JKcWRWeTdJNUt2ZTFUR193S05PSTZ2ajV1eUlfaXFaZmRWQ2pnbUlxVTZIZTJTV210LUJfYWpfNnlXVlhYdGFfX1pjUmlQOHZvLV90NHlkS0NNWUNhNWNjdWhZak5KREZlcVhKOUJMclM2RTM5dDF0c3g5ZXhHN0dVRmlWMEpIYlptd3ZpNUVzOURKVG03Mm5yZHFUTGlDWGJFOXAxLVVPMlE?oc=5",
+      "source": "Kurdistan24",
+      "published": "2026-12-06 15:50 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796572200.0
+    },
+    {
+      "title": "Qatar Central Bank Governor Meets Central Bank of Syria Governor",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUV8xUjhXWVpQQTFHRzZvWlBQLXMzLXJfbG5UelV2T1hLU0ZVcFVYMzExeVUwMzZ1YVB2YzFUZzdFLWVtVm5SSjBpMmtCeHhiOFdyYzAyN3RjMWU0Q0RYNHNPRDNWZl80OWNxR2xFRE5reXpqbTFaMTdRY1hkbVFsQ2NzUkZlVlQxR2RyTzltZkF6dUNReGRrZHUyYi1kVTJwQlRZYQ?oc=5",
+      "source": "Fana News -",
+      "published": "2026-12-06 15:46 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796571972.0
+    },
+    {
+      "title": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3BHS1UzbDFybW1wWG1fb0lwMTdTNzk0V1BtRG5Dd0ZvNXNrSHBVdFRvNXNsb3Y3SzFLNDhqNWdpbUFiV09aS3d3dHJZcEdGMVl6OFliYXNLZGEtR3lyc0FsU3NvN3dfRFg4RlN6NkF1TnBsV2dYRzBObWV6NkNGTEJpNzJYMVpRV0ZlT0w0WHpYejlMYlJVR1RMbjE5YlE5VHVDcnE5bw?oc=5",
+      "source": "Middle East Eye",
+      "published": "2026-12-06 15:36 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796571360.0
+    },
+    {
+      "title": "Middle East conflict: 10 key developments for UAE residents this evening (December 6, 2026)",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelBWeDc4WmVVUGJ6ampGZ2ZLWFBRM3dtWmc3QW1BVjlKaHYzYy1wWE80eTBBUFR6OXdwbkV1NDhTcmFpei1Ub21XZ2g4bDIzSzVGOGpXZlp0MFRWMGx6N0NOQ3pfWTI2UHZJUm9lSEg4aHVqU3FpMjVrTjd5R0NQcHhlN01ZNWk3QjFERGYzYWY4NmQxb2ljN2tiVjdyNm1udUFXdDF6ekp0bjdDUnF3dTRCZzdhOUN0T2Z6ZEN2akFpbmNqajhsaVpNb9IB3gFBVV95cUxPTnRiS2h5cldjSzZPeVdRZWpzMVBTSGhEMm9aQWxsbFc2ZU5vdXMtdjhMd0hDazJEQVRBYWJOdHQ0WTRVaUNWTHNSLXVfd21zeGRXYzdaalFlbDVISHh4ZmpQX2tpTGI4T0JtdlkwTmZBbzlydldlYkxxOFdXQUs5ZVg2WEJieWNwazNsLWNKQl9PNWVLUDVmT2hXN0JUZnlaSW9YeVc5ckp3X0JuQ2kxdkFodm1DcW1kc21CM0pRaWozSEtPZjhRZkhwbUQ5T1VaNnNyR2xvVEhHTF9IV1E?oc=5",
+      "source": "Gulf News",
+      "published": "2026-12-06 14:31 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796567497.0
+    },
+    {
+      "title": "Oil Prices Extend Gains on Escalating Middle East Hostilities",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkhhUjAwdlB6ckdSaEtIT2Q4ODRtdU1aeXZuVy1KZzF4SmZYdVh4RUh2eVl1em5oRURJMVgwcEp3SFJfU25ZU1o2OW9lS1FVQVVaalZwdGJOVlU1eTdoZ2RoV0gtb0VweEpoN0ZYU2NCX21MYTF2M2lESnM1WEJhWHc2VVhpR20yaEtHbFpraVoyMnF6VElF?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-12-06 13:35 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1796564157.0
+    }
+  ],
+  "raw_global_news": [
+    {
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-06 20:23 UTC",
+      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "region": "global",
+      "published_ts": 1796588586.0
+    },
+    {
+      "title": "Israel's Eisenkot says he's formed a government, vote expected this week",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
+      "source": "Axios",
+      "published": "2026-12-06 19:52 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796586750.0
+    },
+    {
+      "title": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-12-06 19:51 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796586709.0
+    },
+    {
+      "title": "US-registered government plane leaves Moscow after brief stop, flight data show",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-06 19:17 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796584642.0
+    },
+    {
+      "title": "Gambian president wins third term in tight election",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-06 18:53 UTC",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "region": "global",
+      "published_ts": 1796583213.0
+    },
+    {
+      "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-06 18:35 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796582100.0
+    },
+    {
+      "title": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
+      "source": "CoinDesk",
+      "published": "2026-12-06 18:06 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796580407.0
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenEtNEtDQUZEQlZKdUlKZ0ROTWJBcko3cEI0cnZKb2FSOUNVNnBQNlZwaWhfcVpnQWxCcC1rdU1Odm5wVF9BN05zSXBmb1BJVjdRa0JNZmlwQUFDYXVjWmxydC0xY0I5RnpGeFE3VDNLQ2ZnV2J5Q2MwVmNUb0JmckZpaVQ4NlVkcTN3UzZvOG5ld9IBlwFBVV95cUxQZUdkS1FEWjUtOWtOZXlhZkZ2S001RnBUNFpINVlsc0hYZnpLd2dKRndEREVFd0lVM09WOUYwMjZVNW5pb3lPNUxLSHdQbEk5Y1JST1RTZVAxMTdJYmZJeFk3QXItbnBSZm9ITVFKMGw3bUgwY2hTVzVISHZucHhqeF9odklTTWNZb1JNQ1diUU1MM2JMeXQw?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06 18:06 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796580392.0
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-06 18:02 UTC",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "region": "global",
+      "published_ts": 1796580164.0
+    },
+    {
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-06 17:49 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796579350.0
+    },
+    {
+      "title": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaWdrMkhhT0VCWnFpWW1XYlpsT21ibmtYdW9sQjFiZHk1YWs3Mmp5WDZqbzZWRC1jTldxanRrckhQdTByQTFQZ1k0SDJ4dlViZ05tRTdkRnlhaXFHU0pNTVRRckpiY01xOVllNWRPT01YeEZIMy1uMk80Z0oxUzlzV0Jn?oc=5",
+      "source": "POLITICO.eu",
+      "published": "2026-12-06 17:38 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796578680.0
+    },
+    {
+      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-06 17:21 UTC",
+      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+      "region": "global",
+      "published_ts": 1796577696.0
+    },
+    {
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-06 17:18 UTC",
+      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "region": "global",
+      "published_ts": 1796577489.0
+    },
+    {
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-06 17:18 UTC",
+      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "region": "global",
+      "published_ts": 1796577488.0
+    },
+    {
+      "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5",
+      "source": "NPR",
+      "published": "2026-12-06 17:13 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796577218.0
+    },
+    {
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-06 16:45 UTC",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "region": "global",
+      "published_ts": 1796575542.0
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-06 16:45 UTC",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "region": "global",
+      "published_ts": 1796575533.0
+    },
+    {
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTJrNzFwVzkxNmZSSC1iZnFoMVdkYU1YRFJNeHZnLUh4UWhsRWlVMWZKVUs4RVYtcU5RQ3FPQzZsTE54U0NnaTJpOVVzU2tMdVlXcGU3OHA2WmhsT3lkSmhSNWJjaXdfeHR5LXhsdHFjLVV1Q1dvS0JpUklVVHlEb1QwaldYdWNTYmhMMXkzQ3RFbjQ?oc=5",
+      "source": "KSL",
+      "published": "2026-12-06 16:23 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796574185.0
+    },
+    {
+      "title": "Putin misled about battlefield situation, says CIA director",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wdkluZ0VtTlVyT3RSZ280aXFZWUpZQTZHMElCMDBQRlgxYjhRZkdPUVF3R1I1OTFsSDFNS0c5UmxjS2laSU14TWN0aHVyRU4xVG1RQld2VnIwb1hDN0p1VE8ySXVXTFJYbHpTM0FaaWdtOUt4M3AyVV9tY191UQ?oc=5",
+      "source": "CNN",
+      "published": "2026-12-06 15:20 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796570407.0
+    },
+    {
+      "title": "Business secretary warns against laws to slow AI development",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-06 14:43 UTC",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "region": "global",
+      "published_ts": 1796568217.0
+    },
+    {
+      "title": "Israeli strike kills Hamas’ military chief and 3 others in Gaza",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
+      "source": "AP News",
+      "published": "2026-12-06 14:43 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796568180.0
+    },
+    {
+      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5",
+      "source": "Fox Business",
+      "published": "2026-12-06 14:29 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796567340.0
+    },
+    {
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-06 14:19 UTC",
+      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+      "region": "global",
+      "published_ts": 1796566773.0
+    },
+    {
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-06 14:08 UTC",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "region": "global",
+      "published_ts": 1796566115.0
+    }
+  ],
+  "ar": {
+    "edition": "النشرة المسائية",
+    "executive_summary": "تصاعد التوتر الأمني الإقليمي في أعقاب هجوم بطائرة مسيرة شنته جماعة الحوثي مباشرة على برج الفيصلية المعالم في الرياض، مما رفع علاوات المخاطر الجيوسياسية عبر أسواق الطاقة ورأس المال في دول مجلس التعاون الخليجي. وعالمياً، استوعبت معنويات الأصول المتقاطعة تحولات هيكلية تشمل إطلاق وول ستريت لتداول الأسهم على مدار 23 ساعة يومياً وموجة صعود كبيرة في سوق العملات الرقمية قادتها عملة البيتكوين عند 46,595 دولاراً.",
+    "risk_radar": {
+      "overall_score": 65,
+      "regime_label": "ضغط وتقلبات جيوسياسية",
+      "summary": "المخاطر الحركية الإقليمية المرتفعة وتغير هياكل الأسواق تدفع نحو وضعية مخاطر متزايدة عبر الأمن الخليجي وفئات الأصول العالمية.",
+      "dimensions": [
+        {
+          "label": "استقرار السعودية ودول الخليج",
+          "score": 45,
+          "status": "Elevated",
+          "rationale": "الهجوم المباشر بطائرة مسيرة حوثية على برج الفيصلية بالرياض يرفع حالة اليقظة الأمنية الفيزيائية والاقتصادية في جميع أنحاء المملكة."
+        },
+        {
+          "label": "جيوسياسات الشرق الأوسط",
+          "score": 75,
+          "status": "High",
+          "rationale": "تصاعد العداء الإقليمي وتشكيلات الائتلاف الإسرائيلي الجديد بقيادة غادي أيزنكوت تشير إلى إلعادة تمركز استراتيجي عميقة."
+        },
+        {
+          "label": "الاقتصاد الكلي العالمي وأسعار الفائدة",
+          "score": 60,
+          "status": "Moderate",
+          "rationale": "الأسواق تتكيف مع ظهور تداول الأسهم الأمريكية لمدة 23 ساعة والتدقيق التنظيمي المستمر المحيط بعمالقة التكنولوجيا."
+        },
+        {
+          "label": "تقلبات الطاقة والسلع",
+          "score": 68,
+          "status": "Elevated",
+          "rationale": "خام برنت يتماسك قرب 91.63 دولاراً للبرميل مدعوماً بمخاوف تعطل الإمدادات في الشرق الأوسط والمخاطر الحركية الإقليمية."
+        }
+      ]
+    },
+    "saudi_gcc_pulse": {
+      "oil_fiscal_signal": "خام برنت عند 91.63 دولاراً للبرميل يدعم براحة متطلبات نقطة التعادل المالية السعودية، على الرغم من بقاء علاوات المخاطر الجيوسياسية مرتفعة في أعقاب الهجمات على البنية التحتية في الرياض.",
+      "sar_liquidity_tone": "ربط الريال بالدولار يظل صلباً للغاية عند 3.7530، مدعوماً باحتياطيات أجنبية قوية وظروف السيولة السيادية الإقليمية المستقرة.",
+      "tadawul_flow_bias": "يشهد مؤشر تداول (تاسي) وصندوق المؤشرات المتداولة لإسيشيوز إم إس سي آي السعودية (KSA عند 35.67 دولاراً) تموضعاً دفاعياً على المدى القريب بينما يستوعب المستثمرون هجوم برج الفيصلية.",
+      "strategic_note": "تستمر مشاريع البنية التحتية ورأس المال لرؤية السعودية 2030 بوتيرة متسارعة، على الرغم من أن الخروقات الأمنية الأخيرة تعزز الضرورة الاستراتيجية للاتصالات الفضائية السيادية المتقدمة ومرونة الدفاع الجوي المحلي."
+    },
+    "what_changed": [
+      "نفذ المتمردون الحوثيون هجوماً مباشراً بطائرة مسيرة على برج الفيصلية البارز في الرياض، مما أثار إدانة دبلوماسية فورية على مستوى دول مجلس التعاون الخليجي.",
+      "نجح غادي أيزنكوت في إبرام اتفاق لتشكيل حكومة إسرائيلية جديدة، مما أطاح ببنيامين نتنياهو.",
+      "بدأت بورصات الأسهم الأمريكية رسمياً نظام التداول الخاص بها على مدار 23 ساعة في اليوم (23/5)، مما أدى إلى تغيير ديناميكيات السيولة الليلية."
+    ],
+    "urgent_alerts": [
+      {
+        "rank": 1,
+        "urgency": "CRITICAL",
+        "headline": "استهداف برج الفيصلية المعلم في الرياض بهجوم مسيرة حوثية",
+        "summary": "ضرب المتمردون الحوثيون المدعومون من إيران عاصمة المملكة العربية السعودية وبرج الفيصلية البارز بطائرة مسيرة في أعقاب تهديدات سابقة. وأدانت الأمانة العامة لمجلس التعاون الخليجي الهجوم فوراً باعتباره عملاً إرهابياً غادراً يتطلب المساءلة الدولية.",
+        "impact": "يؤثر بشكل مباشر على تصورات الأمن المحلي السعودي، ويرفع علاوات مخاطر الحرب الإقليمية، ويسلط الضوء على حماية البنية التحتية الحيوية.",
+        "source_name": "لوس أنجلوس تايمز",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1dBeXJ2N0Ric3NlVzFlNXhRTUdHa0hxWm96bTZGcVFTY0otTnZsYXFLV2k2MWdvSnhpRjZTUkxyUTE5RGx5anRpUlhucWotY2w1eGVOTWh5VEpkekQ1V2t0QjJ5RlROeUZoSUJxcFJNT1d0R1R3SUJOWW5ZbG5TWEl5RHlYMk9JQXJuVl9YTi1Hc2U4ay1EYUFnRGFvcE1NcThzYXlWNnZmUF9uVER1Z3djNmQya2Yz?oc=5"
+      },
+      {
+        "rank": 2,
+        "urgency": "HIGH",
+        "headline": "غادي أيزنكوت يتوصل إلى اتفاق لتشكيل حكومة إسرائيلية جديدة",
+        "summary": "توصل زعيم حزب ياشار الوسطي غادي أيزنكوت إلى اتفاق ائتلافي لتشكيل حكومة طوارئ، مما أطاح فعلياً بالزعيم طويل الأمد بنيامين نتنياهو. ومن المتوقع إجراء تصويت برلماني هذا الأسبوع.",
+        "impact": "يغير مسار السياسة الخارجية والدفاعية الإسرائيلية وسط الصراعات الإقليمية المستمرة متعددة الجبهات.",
+        "source_name": "الجزيرة",
+        "source_url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+      },
+      {
+        "rank": 3,
+        "urgency": "HIGH",
+        "headline": "البورصات الأمريكية تطلق نظام التداول على مدار 23 ساعة يومياً",
+        "summary": "أطلقت ناسداك ونيويورك أركا رسمياً جلسات التداول على مدار 23 ساعة (5 أيام أسبوعياً)، مما وسع نطاق الوصول إلى البورصة الليلية مع احتدام المنافسة المؤسسية على السيولة العالمية.",
+        "impact": "يغير البنية الدقيقة للسوق، وإدارة التقلبات الليلية، وتوزيع السيولة للمحافظ الاستثمارية العالمية.",
+        "source_name": "سي إن بي سي",
+        "source_url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+      },
+      {
+        "rank": 4,
+        "urgency": "ELEVATED",
+        "headline": "وزارة العدل تؤكد عدم وجود أدلة على مخالفات جنائية من قبل إنفيديا أو جنسن هوانغ",
+        "summary": "صرح المدعي العام الأمريكي تود بلانش أن المدعين لم يجدوا أي دليل على ارتكاب شركة إنفيديا أو الرئيس التنفيذي جنسن هوانغ لأي جريمة، رغم استمرار التحقيقات في إفصاحات قطاع الذكاء الاصطناعي.",
+        "impact": "يخفف الضغط التنظيمي الفوري على أسهم التكنولوجيا الكبرى و زخم سوق الذكاء الاصطناعي الأوسع.",
+        "source_name": "سي إن بي سي",
+        "source_url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+      },
+      {
+        "rank": 5,
+        "urgency": "ELEVATED",
+        "headline": "زعيم الأغلبية الديمقراطية في الشيوخ تشاك شومر يعلن تقاعده في 2028",
+        "summary": "أعلن زعيم الأغلبية القادم في مجلس الشيوخ تشاك شومر أنه لن يسعى لإعادة انتخابه في عام 2028، مما يمهد الطريق لانتقال تاريخي للأجيال في قيادة مجلس الشيوخ الأمريكي.",
+        "impact": "يثير مناورات سياسية مبكرة وديناميكيات الانتخابات التمهيدية المفتوحة داخل نيويورك والسياسة الديمقراطية الوطنية.",
+        "source_name": "بي بي سي وورلد",
+        "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "regional_article": {
+      "section_label": "المقال الأول · المملكة العربية السعودية ودول مجلس التعاون الخليجي والشرق الأوسط",
+      "headline": "الحقائق الأمنية والإرادة الدبلوماسية: الخليج يستجيب لتصاعد العدوان الحوثي",
+      "subheadline": "استهداف برج الفيصلية في الرياض يؤكد على إلحاح الدفاع الإقليمي المتكامل والمساءلة الدبلوماسية الحازمة.",
+      "paragraphs": [
+        "يمثل الهجوم المباشر بطائرة مسيرة على برج الفيصلية الشهير في الرياض من قبل المتمردين الحوثيين في اليمن تصعيداً خطيراً في الأعمال العدائية الإقليمية، مما أثار إدانة فورية وصريحة من الأمانة العامة لمجلس التعاون لدول الخليج العربية. لقد أظهرت السلطات السعودية اتزانًا وجاهزية تشغيلية، إلا أن الضربة تسلط الضوء على التهديدات غير المتناظرة المستمرة التي تواجه المراكز الحضرية والبنية التحتية الحيوية في جميع أنحاء شبه الجزيرة العربية. تواصل قيادة الرياض موازنة جدول أعمال التحول الاقتصادي الخاص بها في إطار رؤية 2030 مع الضرورة الملحة للأمن القومي القوي وتعزيز هياكل الدفاع الصاروخي والمسيّر متعدد الطبقات.",
+        "عبر دول مجلس التعاون الخليجي الأوسع، تنسق الدول الأعضاء بشكل وثيق في تدابير الاستخبارات ومكافحة الإرهاب لعزل مراكز التجارة الإقليمية والمراكز المالية عن تقلبات التداعيات. ويأتي هذا الهجوم على خلفية الانخراط الدبلوماسي المستمر حيث تحافظ المسؤولون السعوديون على موقف حازم تجاه طهران، مطالبين بإجراءات أمنية ملموسة وليس مجرد خطابات. وفي الوقت نفسه، تستمر العلاقات الاقتصادية الثنائية في جميع أنحاء المنطقة في التكيف، ويتضح ذلك من خلال الحوارات النشطة للبنوك المركزية من الدوحة إلى دمشق التي تهدف إلى تثبيت ممرات المالية لما بعد الصراع.",
+        "خارجياً، يضيف المشهد السياسي المتغير في إسرائيل -حيث أبرم غادي أيزنكوت اتفاقاً لتشكيل حكومة ائتلافية جديدة- طبقة أخرى من التعقيد الجيوسياسي. وبالنسبة لصانعي السياسات في الخليج، يتطلب التنقل عبر هذه التحديات الأمنية المتزامنة الحفاظ على الاستقلال الإستراتيجي، وتحصين الاتصالات الفضائية السيادية (ساتكوم) وبنية الطيران التحتية (مثل توسيع أسطول طيران الرياض)، وضمان بقاء ممرات تصدير الطاقة بمعزل عن الاحتكاك الإقليمي."
+      ],
+      "key_points": [
+        "ضربة مسيرة حوثية تصيب برج الفيصلية البارز في الرياض، مما يثير إدانة موحدة من مجلس التعاون الخليجي.",
+        "المملكة العربية السعودية تطالب بتحقق أفعال من إيران بدلاً من التأكيدات الدبلوماسية وسط تصاعد التوترات الإقليمية.",
+        "غادي أيزنكوت يبرم ائتلاف حكومي إسرائيلي جديد، مما يغير الحسابات الدبلوماسية الإقليمية."
+      ],
+      "sources": [
+        {
+          "name": "لوس أنجلوس تايمز",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1dBeXJ2N0Ric3NlVzFlNXhRTUdHa0hxWm96bTZGcVFTY0otTnZsYXFLV2k2MWdvSnhpRjZTUkxyUTE5RGx5anRpUlhucWotY2w1eGVOTWh5VEpkekQ1V2t0QjJ5RlROeUZoSUJxcFJNT1d0R1R3SUJOWW5ZbG5TWEl5RHlYMk9JQXJuVl9YTi1Hc2U4ay1EYUFnRGFvcE1NcThzYXlWNnZmUF9uVER1Z3djNmQya2Yz?oc=5"
+        },
+        {
+          "name": "الأمانة العامة لمجلس التعاون الخليجي",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VT2o2M1A5M0NlME5YamxXeDhPTUlJS3JxVXVESGJMeHRidGo3UnlSMFVUSHllRmR6QU1zdGpaeHhDRGpXU29CdXUwVFhHZVh5RFh1UW4xUFo5YmdVemNlcG9sSGY5ZVI4emZBOHlJWlR1alhGOFRiVW5R?oc=5"
+        }
+      ]
+    },
+    "global_article": {
+      "section_label": "المقال الثاني · السياسة العالمية والاقتصاد الكلي",
+      "headline": "تطور البنية الدقيقة للسوق يلتقي بالتحولات الجيوسياسية مع بدء التداول (23/5)",
+      "subheadline": "وول ستريت تبدأ تداول الأسهم على مدار الساعة بينما يتعامل المنظمون العالميون مع التدقيق التكنولوجي والتحولات السياسية.",
+      "paragraphs": [
+        "دخلت الأسواق المالية العالمية عصراً جديداً نهاية هذا الأسبوع مع إطلاق بورصات الأسهم الأمريكية، بما في ذلك ناسداك ونيويورك أركا، رسمياً لجلسات التداول على مدار 23 ساعة في اليوم (5 أيام أسبوعياً). تعكس هذه القفزة الهيكلية نحو أسواق الأسهم المستمرة ضغوطاً تنافسية شديدة للسيولة العالمية والمشاركة الليلية للأفراد. ومع ذلك، يزن المشاركون في السوق أيضاً التطورات التنظيمية، حيث أوضحت وزارة العدل الأمريكية عدم ثبوت أي أدلة على ارتكاب مخالفات جنائية فيما يتعلق بشركة إنفيديا أو الرئيس التنفيذي جنسن هوانغ، مما خفف مؤقتاً من قلق المستثمرين بشأن حوكمة قطاع الذكاء الاصطناعي.",
+        "على الجبهة السياسية، يستعد مجلس الشيوخ الأمريكي لتغيير للأجيال في أعقاب إعلان زعيم الأغلبية القادم تشاك شومر أنه لن يسعى لإعادة انتخابه في عام 2028. يمهد هذا الطريق أمام انتخابات تمهيدية مفتوحة كبرى في نيويورك ويغير الديناميكيات التشريعية على المدى الطويل. وفي الوقت نفسه، تشابكت أيدي الزعماء السياسيين اليمينيين الأوروبيين، بما في ذلك رئيسة وزراء إيطاليا جورجيا ميلوني ومرين لوبان في فرنسا، في روما، مما يشير إلى تصاعد مد التعبئة الشعبوية عبر الاتحاد الأوروبي والتي يمكن أن تعيد تشكيل السياسات التجارية والمالية.",
+        "يظل التمركز عبر الأصول شديد الحساسية تجاه هذه التحولات الكلية والهيكلية المتداخلة. وبينما تستوعب العقود الآجلة للأسهم مخاطر التداول على مدار الساعة وتقييمات قطاع التكنولوجيا، تواصل الأصول الآمنة والسلع مثل الذهب (عند 3,783.30 دولاراً للأوقية) وخام برنت (91.63 دولاراً للبرميل) تسعير الاحتكاك الجيوسياسي المرتفع عبر الشرق الأوسط وأوروبا الشرقية، حيث تشير تقييمات وكالة المخابرات المركزية إلى استمرار سوء الفهم في ساحة المعركة لموسكو."
+      ],
+      "key_points": [
+        "ناسداك ونيويورك أركا تطلقان تداول 23/5، مما يقرب أسواق الأسهم العالمية من عمليات مستمرة على مدار 24 ساعة.",
+        "وزارة العدل تؤكد عدم وجود أدلة على خرق القانون من قبل إنفيديا أو جنسن هوانغ، مما يدعم معنويات التكنولوجيا.",
+        "تشاك شومر يعلن تقاعده في عام 2028، مما يمهد لمعركة خلافة كبرى في مجلس الشيوخ الأمريكي."
+      ],
+      "sources": [
+        {
+          "name": "سي إن بي سي",
+          "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+        },
+        {
+          "name": "بي بي سي وورلد",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    "market_outlook": [
+      {
+        "asset_class": "USD",
+        "benchmark": "DXY at 104.94 pts (-0.09% 1D) | EUR/USD 1.0815 | USD/SAR 3.7530",
+        "main_driver": "تداول الدولار ضمن نطاق محدود وسط توقعات ثابتة لأسعار الفائدة من الفيدرالي وديناميكيات ربط العملة الخليجية المستقرة.",
+        "direction": "Neutral",
+        "watch_next": "قراءات التضخم الأمريكية القادمة والطلب على مزادات الخزانة.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "الدعم 104.50، المقاومة 105.40"
+      },
+      {
+        "asset_class": "Global Stocks",
+        "benchmark": "S&P 500 (^GSPC) 7,297.07 | Nasdaq (^IXIC) 24,186.78",
+        "main_driver": "استيعاب نظام التداول الجديد 23/5 والارتياح تجاه توضيح وزارة العدل بشأن إنفيديا.",
+        "direction": "Neutral",
+        "watch_next": "أحجام السيولة الليلية في ظل هيكل التداول الجديد لمدة 23 ساعة.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "مؤشر إس آند بي 500: الدعم 7,200، المقاومة 7,350"
+      },
+      {
+        "asset_class": "Saudi Stocks (Tadawul)",
+        "benchmark": "TASI / iShares MSCI Saudi ETF (KSA) $35.67 (-0.31%)",
+        "main_driver": "معنويات المستثمرين الدفاعية بعد حادثة برج الفيصلية الأمنية موازنة بدعم مالي قوي للنفط.",
+        "direction": "Neutral",
+        "watch_next": "التحديثات الأمنية المحلية والتدفقات المؤسסية على تداول.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "صندوق KSA ETF: الدعم 35.00 دولاراً، المقاومة 36.50 دولاراً"
+      },
+      {
+        "asset_class": "Crypto",
+        "benchmark": "BTC-USD $46,595 (+7.60%) | ETH-USD $1,449.96 (+9.99%)",
+        "main_driver": "زخم قوي في عطلة نهاية الأسبوع وتدفقات مضاربة على الرغم من مؤشرات التقلب القياسية المرتفعة (BVIV).",
+        "direction": "Bullish",
+        "watch_next": "نسب الرافعة المالية للمشتقات وعمق سيولة عطلة نهاية الأسبوع.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "البيتكوين: الدعم 45,000 دولار، المقاومة 48,000 دولار"
+      },
+      {
+        "asset_class": "Gold",
+        "benchmark": "COMEX Gold Futures (GC=F) $3,783.30/oz",
+        "main_driver": "الطلب على الملاذ الآمن مدعوماً بالتصعيد الجيوسياسي في الشرق الأوسط والضربات الحركية.",
+        "direction": "Bullish",
+        "watch_next": "تدفق العناوين الجيوسياسية من الخليج والبلاد الشامية.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "الدعم 3,750 دولاراً، المقاومة 3,820 دولاراً"
+      },
+      {
+        "asset_class": "Oil",
+        "benchmark": "Brent Crude (BZ=F) $91.63/bbl | WTI Crude (CL=F) $83.15/bbl",
+        "main_driver": "علاوات المخاطر الجيوسياسية من صراعات الشرق الأوسط والتعطيلات المحتملة للبحر والبنية التحتية.",
+        "direction": "Bullish",
+        "watch_next": "بيانات التزام أوبك بلس وتطورات الأمن الإقليمي.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "برنت: الدعم 90.00 دولاراً، المقاومة 93.50 دولاراً"
+      }
+    ],
+    "upcoming_catalysts": [
+      {
+        "timing": "Next 24h",
+        "event": "تقييم السيولة الأولية للسوق في ظل نظام تداول ناسداك ونيويورك 23/5 الليلي الجديد",
+        "focus": "الأسهم العالمية / الدولار الأمريكي",
+        "impact": "High"
+      },
+      {
+        "timing": "This Week",
+        "event": "التصويت البرلماني الإسرائيلي على ائتلاف الحكومة الجديد الذي تشكل بقيادة غادي أيزنكوت",
+        "focus": "جيوسياسات الشرق الأوسط",
+        "impact": "High"
+      },
+      {
+        "timing": "This Week",
+        "event": "مراقبة السوق الشهرية لأوبك بلس وتقييمات أمن الطاقة الإقليمي",
+        "focus": "النفط / دول مجلس التعاون الخليجي",
+        "impact": "High"
+      }
+    ],
+    "analyst_takeaways": [
+      {
+        "title": "تجزئة السيولة الليلية في ظل تداول 23/5",
+        "analysis": "يؤدي انتقال البورصات الأمريكية الرئيسية إلى التداول على مدار 23 ساعة إلى إدخال تحولات هيكلية في طريقة توفير السيولة الليلية، مما قد يخلق ارتفاعات اصطناعية في التقلبات خلال ساعات التداول الآسيوية والأوروبية عندما تكون عمق صانع السوق أقل.",
+        "hidden_risk": "يمكن أن تتكاثر الانهيارات المفاجئة خلال نوافذ السيولة الضعيفة عبر فئات الأصول العالمية قبل افتتاح النقد في نيويورك."
+      },
+      {
+        "title": "علاوات المخاطر الجيوسياسية مقابل سعة الاحتياطي لأوبك بلس",
+        "analysis": "في حين يظل خام برنت مدعوماً قرب 91.63 دولاراً للبرميل بسبب المخاطر الحركية في الخليج، قد تقيم الأسواق بأقل من تقديراتها القدرة الإنتاجية الفائضة لأوبك بلس لتعويض اضطرابات الإمدادات المحلية إذا تصاعدت هجمات البنية التحتية بشكل أكبر.",
+        "hidden_risk": "يمكن أن يؤدي خفض التصعيد الدبلوماسي السريع إلى إطلاق موجة تصفية حادة للمراكز الطويلة في أسواق الطاقة."
+      }
+    ]
+  }
+}
