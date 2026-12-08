@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "06 Dec 2026, 23:24 AST",
-  "updated_at_utc": "2026-12-06 20:24 UTC",
-  "total_editions": 2,
+  "updated_at_riyadh": "08 Dec 2026, 21:43 AST",
+  "updated_at_utc": "2026-12-08 18:43 UTC",
+  "total_editions": 3,
   "editions": [
+    {
+      "edition_id": "2026-12-08-1843-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "08 Dec 2026, 21:43 AST",
+      "generated_at_utc": "2026-12-08 18:43 UTC",
+      "executive_summary": "Regional security stress heightens across the GCC following confirmed Houthi attacks targeting Saudi infrastructure, underpinning Brent crude near $90.18/bbl while global markets digest expanding regulatory enforcement and geopolitical fractures in Europe and Asia.",
+      "top_headline": "Four Injured in Houthi Drone Attack on Saudi Gas Facility",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Oil Bid",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-08-1843-evening.json"
+    },
     {
       "edition_id": "2026-12-06-2024-evening",
       "edition": "Evening Edition",
