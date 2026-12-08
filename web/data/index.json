@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "08 Dec 2026, 21:55 AST",
-  "updated_at_utc": "2026-12-08 18:55 UTC",
-  "total_editions": 4,
+  "updated_at_riyadh": "09 Dec 2026, 01:12 AST",
+  "updated_at_utc": "2026-12-08 22:12 UTC",
+  "total_editions": 5,
   "editions": [
+    {
+      "edition_id": "2026-12-08-2212-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "09 Dec 2026, 01:12 AST",
+      "generated_at_utc": "2026-12-08 22:12 UTC",
+      "executive_summary": "Brent crude climbed to $90.72/bbl amid escalating Middle East security tensions following Houthi threats targeting Riyadh's critical infrastructure, while global markets digested US criminal charges against a Singapore-based executive over diverted Nvidia AI chips.",
+      "top_headline": "Yemen's Houthis Issue Evacuation Warning and Target Riyadh Infrastructure",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Risk",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-08-2212-morning.json"
+    },
     {
       "edition_id": "2026-12-08-1855-evening",
       "edition": "Evening Edition",
