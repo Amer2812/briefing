@@ -1,68 +1,68 @@
 {
   "edition": "Evening Edition",
-  "generated_at_riyadh": "08 Dec 2026, 21:43 AST",
-  "generated_at_utc": "2026-12-08 18:43 UTC",
-  "executive_summary": "Regional security stress heightens across the GCC following confirmed Houthi attacks targeting Saudi infrastructure, underpinning Brent crude near $90.18/bbl while global markets digest expanding regulatory enforcement and geopolitical fractures in Europe and Asia.",
+  "generated_at_riyadh": "08 Dec 2026, 21:55 AST",
+  "generated_at_utc": "2026-12-08 18:55 UTC",
+  "executive_summary": "Regional security tensions remain elevated across the GCC following confirmed Houthi attacks targeting Saudi infrastructure, anchoring Brent crude near $90.34/bbl while global markets digest expanding regulatory enforcement and geopolitical fractures in Europe and Asia.",
   "urgent_alerts": [
     {
       "rank": 1,
       "urgency": "CRITICAL",
-      "headline": "Four Injured in Houthi Drone Attack on Saudi Gas Facility",
-      "summary": "A Houthi drone attack on a gas facility in Saudi Arabia left four individuals injured, following a separate interception of a ballistic missile fired toward Riyadh by the Saudi-led coalition. The persistent strikes highlight acute regional security risks facing core energy infrastructure.",
-      "impact": "Directly elevates geopolitical risk premia across GCC energy markets and reinforces defensive posture across the Kingdom.",
+      "headline": "Saudi-Led Coalition Intercepts Ballistic Missile Fired at Riyadh and Drone Attack on Gas Facility",
+      "summary": "The Saudi-led coalition successfully intercepted a Houthi ballistic missile fired toward Riyadh, following a separate drone attack on a Saudi gas facility that resulted in four injuries. Security forces maintain maximum readiness across all critical energy installations.",
+      "impact": "Directly elevates regional security risk premiums, underpinning Brent crude above $90/bbl and focusing attention on Gulf critical infrastructure defense.",
       "source_name": "The National",
       "source_url": "https://www.thenationalnews.com"
     },
     {
       "rank": 2,
       "urgency": "HIGH",
-      "headline": "DOJ Charges CEO in First Major Case Diverting Nvidia Chips to China",
-      "summary": "The U.S. Department of Justice indicted a corporate executive linked to Singapore-based Megaspeed for conspiring to divert advanced Nvidia semiconductor technology to China. This marks a major escalation in federal enforcement of U.S. high-tech export controls.",
-      "impact": "Signals a harsher compliance environment for global supply chain intermediaries trading dual-use AI hardware.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+      "headline": "US Justice Department Brings First Major Criminal Case Over Nvidia AI Chip Diversion to China",
+      "summary": "Federal prosecutors charged a corporate executive linked to Singapore-based Megaspeed with conspiring to circumvent U.S. export controls and divert advanced Nvidia graphics processing units to China. This marks the first major criminal prosecution of its kind.",
+      "impact": "Signals aggressive enforcement of technology export controls, increasing compliance burdens and legal risks for international supply chains.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
     },
     {
       "rank": 3,
       "urgency": "HIGH",
-      "headline": "Germany's Far-Right AfD Takes Power in Saxony-Anhalt State",
-      "summary": "The Alternative for Germany (AfD) party has assumed leadership of the German state of Saxony-Anhalt, marking the first time a far-right party has led a German state government since World War II. Chancellor Olaf Scholz warned of a profound political turning point.",
-      "impact": "Deepens European political fragmentation, potentially impacting EU fiscal and foreign policy consensus.",
+      "headline": "Germany's Far-Right AfD Takes State Power in Saxony-Anhalt for First Time Since WWII",
+      "summary": "Germany's far-right Alternative for Germany party has successfully taken power in the state of Saxony-Anhalt, marking a historic post-war political milestone. Chancellor Olaf Scholz warned of a profound political turning point for European stability.",
+      "impact": "Deepens European political fragmentation, potentially impacting EU fiscal cohesion and regulatory predictability.",
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
     },
     {
       "rank": 4,
       "urgency": "ELEVATED",
-      "headline": "U.S. Treasury Official Warns Iran Faces Severe Economic Depression",
-      "summary": "U.S. officials stated that heightened economic pressure has pushed Iran into a deep economic depression, warning of devastating responses if Tehran or its proxies lash out against regional forces. The remarks underscore widening macroeconomic warfare.",
-      "impact": "Heightens geopolitical friction points across the Middle East, influencing regional proxy calculations and maritime safety.",
+      "headline": "U.S. Treasury Officials Warn Iran Faces Severe Economic Depression Amid Maximum Pressure",
+      "summary": "Top U.S. Treasury officials highlighted that mounting economic sanctions and ongoing regional conflicts have plunged Iran into a severe domestic economic depression. Washington reiterated warnings of a devastating response to any regional proxy lashing out.",
+      "impact": "Heightens economic pressure on Tehran, increasing the probability of asymmetric regional friction through proxy networks.",
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html"
     },
     {
       "rank": 5,
       "urgency": "ELEVATED",
-      "headline": "Alexandria Ocasio-Cortez Announces 2028 Senate Bid",
-      "summary": "U.S. Representative Alexandria Ocasio-Cortez announced she will run for the Senate seat in 2028 rather than mounting a presidential campaign, aiming to succeed retiring Senate Minority Leader Chuck Schumer. The announcement reshapes progressive leadership dynamics in Washington.",
-      "impact": "Shifts long-term U.S. legislative leadership expectations ahead of the 2028 electoral cycle.",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+      "headline": "Qatar Central Bank Launches Interbank Repo Trading on Bloomberg E-Bond Platform",
+      "summary": "The Qatar Central Bank officially launched interbank repo trading on the Bloomberg E-Bond platform to modernize regional fixed-income liquidity management. The move enhances domestic market transparency and pricing efficiency.",
+      "impact": "Reflects broader GCC financial market modernization and deepening integration with global institutional trading infrastructure.",
+      "source_name": "Securities Finance Times",
+      "source_url": "https://www.securitiesfinancetimes.com"
     }
   ],
   "regional_article": {
     "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
-    "headline": "GCC Energy Infrastructure on High Alert as Cross-Border Attacks Spur Maritime and Crude Re-pricing",
-    "subheadline": "Recent Houthi missile and drone strikes targeting Saudi Arabian facilities elevate security premiums while physical crude markets adjust to tightening supply dynamics.",
+    "headline": "Riyadh Balances Kinetic Security Vigilance with Ambitious Cultural and Economic Transformation",
+    "subheadline": "As regional security challenges test regional defense networks, Saudi Arabia accelerates Vision 2030 mega-projects and financial modernization.",
     "paragraphs": [
-      "Saudi Arabia's defense apparatus successfully intercepted incoming ballistic missile threats over Riyadh while managing localized fallout from a drone strike on a gas facility that resulted in four injuries. Despite these kinetic provocations, the Kingdom's economic engine remains entirely unperturbed, underscored by robust Q3 GDP prints, expanding non-oil sectors, and major cultural advancements such as the unveiling of 12 new monumental public art commissions for Riyadh under Vision 2030 guidelines.",
-      "Across the broader GCC, financial infrastructure continues to modernize rapidly. The Qatar Central Bank recently launched interbank repo trading on Bloomberg E-Bond, enhancing liquidity transparency and interbank depth. Meanwhile, regional sports and diplomatic milestones—including Saudi Arabia's contract extension for national team management following Gulf Cup success—demonstrate institutional continuity and confidence across the Gulf states.",
-      "Externally, the wider Middle East remains heavily pressured by the intersection of stringent U.S. economic containment policies against Iran and ongoing instability in the Levant and Red Sea corridors. With Iranian economic depression reaching acute levels, security experts warn of potential asymmetric escalation risks, prompting regional energy producers and Asian refiners to actively seek alternative routing and shore up physical supply buffers."
+      "Saudi Arabia continues to demonstrate exceptional economic and administrative resilience in the face of renewed regional security friction. Following intercepted Houthi missile and drone attempts targeting critical infrastructure near Riyadh, national defense systems operated with seamless precision, ensuring that energy export facilities and domestic supply chains remained fully operational. Simultaneously, the Kingdom's long-term economic transformation advances unabated, highlighted today by the announcement of twelve monumental public art commissions for Riyadh in partnership with world-renowned sculptors, underscoring the relentless momentum of Vision 2030.",
+      "Across the broader Gulf Cooperation Council, financial market integration and institutional modernization are reaching new milestones. The Qatar Central Bank's launch of interbank repo trading on the Bloomberg E-Bond platform exemplifies the GCC's commitment to deepening domestic debt capital markets and enhancing liquidity transmission mechanisms. Meanwhile, energy markets remain tightly bound to regional developments, with Brent crude holding firm at $90.34 per barrel as Asian refiners seek alternative supply premiums amidst shifting maritime risk calculations.",
+      "Wider Middle Eastern geopolitics continue to cast a long shadow over trade routes and diplomatic engagements. German President Steinmeier's final Middle East tour underscores European efforts to uphold international law and diplomatic channels amid profound regional polarization. However, with U.S. officials noting severe economic contraction inside Iran, regional intelligence services remain on high alert for asymmetric retaliatory actions, ensuring that regional security architecture remains the paramount priority for Gulf policymakers."
     ],
     "key_points": [
-      "Saudi air defenses successfully down Houthi ballistic missiles targeting Riyadh amidst ongoing regional security challenges.",
-      "Brent crude trades firmly at $90.18/bbl as Middle East shipping risks and Mediterranean loading adjustments tighten physical supply.",
-      "GCC financial market integration deepens, highlighted by QCB launching interbank repo trading on Bloomberg E-Bond."
+      "Saudi air defense successfully intercepted Houthi ballistic and drone attacks, protecting critical energy infrastructure.",
+      "Qatar Central Bank launched interbank repo trading on Bloomberg E-Bond to modernize regional fixed-income markets.",
+      "Brent crude holds near $90.34/bbl, providing robust fiscal support for GCC sovereign development budgets."
     ],
     "sources": [
       {
@@ -70,28 +70,28 @@
         "url": "https://www.thenationalnews.com"
       },
       {
-        "name": "The Defense Post",
-        "url": "https://www.thedefensepost.com"
+        "name": "Securities Finance Times",
+        "url": "https://www.securitiesfinancetimes.com"
       },
       {
-        "name": "Bloomberg",
-        "url": "https://www.bloomberg.com"
+        "name": "ARTnews",
+        "url": "https://www.artnews.com"
       }
     ]
   },
   "global_article": {
     "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
-    "headline": "Global Markets Navigate Tech Export Enforcement, European Political Shifts, and AI Security Realities",
-    "subheadline": "U.S. prosecutors bring landmark semiconductor diversion charges as European political stability faces new tests from far-right electoral milestones.",
+    "headline": "Global Markets Navigate Tech Export Crackdowns, European Political Shifts, and Federal Reserve Anticipation",
+    "subheadline": "Wall Street attempts a recovery while regulatory bodies clamp down on advanced semiconductor diversion and artificial intelligence security risks.",
     "paragraphs": [
-      "Global regulatory and geopolitical landscapes shifted dramatically as the U.S. Department of Justice unsealed criminal charges against a corporate CEO for conspiring to illegally divert restricted Nvidia artificial intelligence chips to China through Singaporean intermediaries. This prosecution signals a zero-tolerance policy by Washington toward transshipment loopholes designed to bypass semiconductor restrictions, adding compliance friction for global tech distributors.",
-      "In Europe, political structures faced a historic milestone as Germany's right-wing AfD party captured state-level leadership in Saxony-Anhalt, prompting warnings from Chancellor Olaf Scholz regarding a profound national turning point. Simultaneously, defense officials in Estonia expressed acute concern over NATO's operational readiness to deter potential Russian aggression before 2030, keeping European security risk premia elevated.",
-      "On the macroeconomic front, U.S. equities attempted a rebound led by technology and cyclical sectors, while the U.S. Department of Labor issued a new 401(k) rule to ease litigation risks for employers incorporating alternative assets like private equity. Central bank watchers are also closely monitoring prospective leadership shifts at the Federal Reserve, weighing potential changes to communication frameworks against persistent inflation and growth trade-offs."
+      "Global political and regulatory landscapes experienced significant turbulence as enforcement agencies intensified scrutiny on critical technology supply chains. In the United States, the Department of Justice brought its first criminal prosecution against an executive for conspiring to divert advanced Nvidia artificial intelligence chips through Singapore to China. This enforcement action coincides with growing warnings from artificial intelligence labs, including Anthropic and Microsoft, regarding the capability of advanced models to identify vulnerabilities in internet cryptography, prompting preemptive model usage restrictions and heightened national security oversight.",
+      "In Europe, the political architecture faced a historic shock as the far-right Alternative for Germany (AfD) party formally took state power in Saxony-Anhalt, a post-war first that German Chancellor Olaf Scholz labeled a profound turning point. Meanwhile, financial markets are looking ahead to upcoming central bank decisions, with investors parsing potential shifts in Federal Reserve communication strategies under incoming leadership, even as major stock averages—including the S&P 500 at 7,247 and Nasdaq at 23,988—attempt to snap recent losing streaks.",
+      "Commodity and currency markets reflect these cross-currents, with the US Dollar Index steady at 104.73 and COMEX gold holding near $3,793.20/oz as investors hedge against lingering geopolitical and inflation risks. Global supply chain fragmentation is forcing multinational corporations to reassess capital expenditure and cross-border tech exposure, creating a more bifurcated operating environment for global investors."
     ],
     "key_points": [
-      "DOJ brings first criminal prosecution over illicit diversion of Nvidia AI chips to China via Singapore firm Megaspeed.",
-      "Germany's AfD takes power in Saxony-Anhalt, marking a historic post-WWII political shift for Europe's largest economy.",
-      "U.S. Labor Department issues final rule facilitating alternative asset inclusion in employer-sponsored 401(k) plans."
+      "DOJ files landmark criminal charges over illicit diversion of Nvidia AI chips to China via Singapore.",
+      "Germany's AfD takes state power in Saxony-Anhalt for the first time since WWII, alarming European leaders.",
+      "US equities attempt recovery while gold remains firm near $3,793/oz amid macroeconomic and regulatory uncertainty."
     ],
     "sources": [
       {
@@ -103,148 +103,153 @@
         "url": "https://www.bbc.co.uk"
       },
       {
-        "name": "The New York Times",
-        "url": "https://www.nytimes.com"
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com"
       }
     ]
   },
   "market_outlook": [
     {
       "asset_class": "USD",
-      "benchmark": "DXY at 104.76 pts (+0.11% 1D) | EUR/USD 1.0862 | USD/SAR 3.7542",
-      "main_driver": "Steady safe-haven demand and resilient U.S. economic data keep the dollar index range-bound near 104.76.",
+      "benchmark": "DXY at 104.73 (+0.08%) | EUR/USD 1.0865 | USD/SAR 3.7542",
+      "main_driver": "Steady safe-haven demand balanced against upcoming Federal Reserve policy expectations and European political fragmentation.",
       "direction": "Neutral",
-      "watch_next": "Upcoming U.S. inflation data and Federal Reserve commentary.",
+      "watch_next": "Upcoming Fed communications and US inflation data releases.",
       "conviction": "Medium",
       "time_horizon": "24-72h",
-      "key_levels": "Support 104.50; Resistance 105.20"
+      "key_levels": "Support 104.50, Resistance 105.10"
     },
     {
       "asset_class": "Global Stocks",
-      "benchmark": "S&P 500 at 7,247.44 (+0.34%) | Nasdaq at 23,985.46 (+0.67%)",
-      "main_driver": "Equities attempting a technical recovery from recent sessions, supported by resilient mega-cap tech buying despite export enforcement headlines.",
+      "benchmark": "S&P 500 (^GSPC) 7,247.70 (+0.35%) | Nasdaq (^IXIC) 23,988.31 (+0.68%)",
+      "main_driver": "Bargain hunting in mega-cap technology stocks offset by regulatory headwinds and export control enforcement.",
       "direction": "Bullish",
-      "watch_next": "Corporate guidance updates and tech sector regulatory news flow.",
+      "watch_next": "Tech sector legal developments and institutional portfolio rebalancing.",
       "conviction": "Medium",
       "time_horizon": "24-72h",
-      "key_levels": "S&P 500 Support 7,200; Resistance 7,300"
+      "key_levels": "S&P 500 Support 7,200, Resistance 7,300"
     },
     {
       "asset_class": "Saudi Stocks (Tadawul)",
-      "benchmark": "KSA ETF at 35.48 USD (-0.22%) | TASI regional benchmark",
-      "main_driver": "Equities trading cautiously amid regional geopolitical headlines, offset by strong domestic liquidity and sovereign project catalysts.",
-      "direction": "Neutral",
-      "watch_next": "Aramco operational updates and Q4 Saudi fiscal disclosures.",
+      "benchmark": "TASI / iShares MSCI Saudi ETF (KSA) $35.49 (-0.20%)",
+      "main_driver": "Solid corporate fundamentals and sustained oil fiscal revenues supporting domestic equity sentiment despite regional security noise.",
+      "direction": "Bullish",
+      "watch_next": "Aramco trading updates and non-oil GDP performance indicators.",
       "conviction": "High",
       "time_horizon": "24-72h",
-      "key_levels": "TASI baseline support levels and banking sector capitalization"
+      "key_levels": "KSA ETF Support $35.20, Resistance $36.00"
     },
     {
       "asset_class": "Crypto",
-      "benchmark": "BTC-USD at $47,546.00 (-0.74%) | ETH-USD at $1,437.22",
-      "main_driver": "Consolidation following recent rallies, with altcoins experiencing mild profit-taking amidst tightening institutional surveillance.",
+      "benchmark": "BTC-USD $47,539 (-0.32%) | ETH-USD $1,437.64 (-1.62%)",
+      "main_driver": "Consolidation following recent risk-off moves and macroeconomic liquidity re-pricing.",
       "direction": "Neutral",
-      "watch_next": "Derivatives leverage metrics and macro risk appetite.",
-      "conviction": "Medium",
+      "watch_next": "Institutional ETF flows and broader equity market risk appetite.",
+      "conviction": "Low",
       "time_horizon": "24-72h",
-      "key_levels": "BTC Support $46,000; Resistance $49,000"
+      "key_levels": "BTC Support $46,500, Resistance $49,000"
     },
     {
       "asset_class": "Gold",
-      "benchmark": "COMEX Gold Futures (GC=F) at $3,793.40/oz (+0.23%)",
-      "main_driver": "Sustained central bank buying and safe-haven flows tied to Middle East tensions underpin bullion near historic highs.",
+      "benchmark": "COMEX Gold Futures (GC=F) $3,793.20/oz (+0.22%)",
+      "main_driver": "Persistent Middle Eastern geopolitical risks and central bank diversification demand underpinning safe-haven bullion.",
       "direction": "Bullish",
-      "watch_next": "Geopolitical risk developments and real yield trajectories.",
+      "watch_next": "Geopolitical headlines and US Treasury yield movements.",
       "conviction": "High",
       "time_horizon": "24-72h",
-      "key_levels": "Support $3,750; Resistance $3,820"
+      "key_levels": "Support $3,770, Resistance $3,820"
     },
     {
       "asset_class": "Oil",
-      "benchmark": "Brent Crude at $90.18/bbl (+0.32%) | WTI Crude at $81.83/bbl (+0.29%)",
-      "main_driver": "Active Middle East kinetic risks, tightening Mediterranean loading schedules, and surging regional crude premiums drive prices firmly above $90.",
+      "benchmark": "Brent Crude (BZ=F) $90.34/bbl (+0.50%) | WTI Crude (CL=F) $81.93/bbl (+0.42%)",
+      "main_driver": "Middle East security tensions, physical supply tightness, and Asian refiner demand premiums.",
       "direction": "Bullish",
-      "watch_next": "OPEC+ compliance statements and Red Sea maritime security reports.",
+      "watch_next": "OPEC+ compliance statements and regional security developments.",
       "conviction": "High",
       "time_horizon": "24-72h",
-      "key_levels": "Brent Support $89.00; Resistance $92.50"
+      "key_levels": "Brent Support $89.50, Resistance $92.00"
     }
   ],
   "analyst_takeaways": [
     {
-      "title": "The Decoupling of Physical Energy Premiums and Paper Futures",
-      "analysis": "While Brent crude is officially quoted around $90.18/bbl, physical Mediterranean and Asian delivery premiums reflect much tighter localized scarcity caused by Red Sea and regional transit frictions.",
-      "hidden_risk": "Standard benchmark futures may underprice localized refinery input shocks if Middle East shipping lanes face sustained asymmetric disruptions."
+      "title": "The Decoupling of Tech Compliance and Global Supply Chains",
+      "analysis": "The DOJ's landmark indictment of executives over Nvidia chip diversion to China marks an irreversible shift from administrative export controls to aggressive criminal enforcement. Transnational tech intermediaries in third-party hubs like Singapore and the UAE face intense compliance audits.",
+      "hidden_risk": "Secondary sanctions could unexpectedly ensnare legitimate regional logistics hubs if supply chain provenance cannot be cryptographically verified."
     },
     {
-      "title": "Aggressive Semiconductor Enforcement as a Macro Variable",
-      "analysis": "The DOJ's criminal indictment of executives over Nvidia chip diversion signals that tech supply chains are now treated as matters of national security akin to arms trafficking.",
-      "hidden_risk": "Over-compliance by international logistics firms could inadvertently choke legitimate non-restricted tech trade across Asian and Middle Eastern tech hubs."
+      "title": "Structural Resilience of GCC Fiscal Budgets Amid Geopolitical Noise",
+      "analysis": "Despite kinetic incidents targeting Saudi infrastructure, Brent crude sustaining above $90/bbl guarantees that Vision 2030 capital expenditure remains fully funded without recourse to international debt markets, insulating domestic asset prices.",
+      "hidden_risk": "Markets are currently underpricing the compounding cost of continuous air defense expenditures versus long-term regional deterrence stability."
+    },
+    {
+      "title": "European Political Fragmentation and Sovereign Risk Re-pricing",
+      "analysis": "The AfD's ascent to state power in Saxony-Anhalt signals a structural shift in European domestic politics that will likely paralyze EU-level fiscal consensus and exacerbate internal regulatory friction.",
+      "hidden_risk": "Political instability in core European economies could trigger sudden capital flights toward dollar-denominated and Gulf safe-haven assets."
     }
   ],
   "provider_used": "Gemini gemini-3.5-flash-lite",
-  "edition_id": "2026-12-08-1843-evening",
+  "edition_id": "2026-12-08-1855-evening",
   "risk_radar": {
-    "overall_score": 62,
-    "regime_label": "Geopolitical Stress & Oil Bid",
-    "summary": "Composite risk remains elevated due to active cross-border kinetic threats in Saudi Arabia, persistent Middle East supply risks, and shifting global tech and trade sanctions.",
+    "overall_score": 58,
+    "regime_label": "Geopolitical Stress",
+    "summary": "Composite risk posture reflects localized kinetic friction in the Gulf combined with persistent global regulatory tightening and tech-supply fragmentation.",
     "dimensions": [
       {
         "label": "Saudi & GCC Stability",
-        "score": 42,
-        "status": "Elevated",
-        "rationale": "Direct Houthi drone and ballistic missile attempts on Saudi infrastructure keep domestic security on high alert."
+        "score": 32,
+        "status": "Low",
+        "rationale": "Solid economic buffers and successful air defense intercepts protect core domestic stability despite isolated border threats."
       },
       {
         "label": "Middle East Geopolitics",
-        "score": 75,
+        "score": 68,
         "status": "High",
-        "rationale": "Escalating regional proxy vectors and severe economic pressure on Iran amplify broader security spillovers."
+        "rationale": "Active Houthi targeting of Saudi infrastructure and rising shipping risks maintain high regional security vigilance."
       },
       {
         "label": "Global Macro & Rates",
-        "score": 58,
-        "status": "Moderate",
-        "rationale": "Global equities recover moderately while central banks and regulators clamp down on tech diversion and crypto/crypto-adjacent infrastructure."
+        "score": 60,
+        "status": "Elevated",
+        "rationale": "Markets balance persistent US economic resilience against tightening tech export controls and trade friction."
       },
       {
         "label": "Energy & Commodity Vol",
-        "score": 66,
+        "score": 64,
         "status": "Elevated",
-        "rationale": "Middle East shipping risks, surging regional crude premiums, and upcoming Mediterranean loadings drive energy volatility."
+        "rationale": "Brent holds above $90/bbl driven by Middle Eastern supply risk premiums and tightening physical market balances."
       }
     ]
   },
   "what_changed": [
-    "Confirmed Houthi kinetic attacks targeting Saudi energy and infrastructure facilities resulted in four injuries and successful coalition interdictions.",
-    "Global crude markets reacted with Brent rebounding to $90.18/bbl and WTI to $81.83/bbl as traders price in Middle East shipping risks and surging Mediterranean loading premiums.",
-    "The U.S. DOJ brought its first criminal charges against a foreign CEO for conspiring to divert restricted Nvidia AI chips to China via Singaporean firm Megaspeed."
+    "Confirmed Houthi drone and ballistic missile attacks targeting Saudi infrastructure triggered active coalition interception and kept geopolitical risk premiums firmly embedded in energy markets.",
+    "Brent crude advanced to $90.34/bbl (+0.50%) and WTI reached $81.93/bbl (+0.42%) as traders re-evaluate Middle Eastern shipping and production security.",
+    "The U.S. Department of Justice formally indicted an executive in a landmark criminal prosecution for conspiring to divert Nvidia AI chips to Singapore-based Megaspeed for transit to China."
   ],
   "upcoming_catalysts": [
     {
       "timing": "Next 24h",
-      "event": "U.S. Congressional testimony on advanced AI export controls and chip diversion enforcement",
-      "focus": "Global Stocks / Technology",
+      "event": "U.S. Congressional hearings on artificial intelligence export controls and semiconductor diversion enforcement",
+      "focus": "Global Stocks / Tech Sector",
       "impact": "High"
     },
     {
       "timing": "This Week",
-      "event": "OPEC+ monthly supply and physical market tightness assessment updates",
-      "focus": "Oil / GCC Macro",
+      "event": "OPEC+ Joint Ministerial Monitoring Committee (JMMC) updates and physical crude loading schedules",
+      "focus": "Oil / GCC Economics",
       "impact": "High"
     },
     {
       "timing": "Upcoming Session",
-      "event": "GCC central bank liquidity auctions and regional interbank repo volume data",
-      "focus": "USD / SAR / Regional Liquidity",
-      "impact": "Medium"
+      "event": "U.S. Consumer Price Index (CPI) and macroeconomic inflation prints",
+      "focus": "USD / Global Rates",
+      "impact": "High"
     }
   ],
   "saudi_gcc_pulse": {
-    "oil_fiscal_signal": "Brent crude trading at $90.18/bbl (+0.32%) reinforces robust fiscal positions for Riyadh, supported by tight Middle East crude premiums and resilient physical demand.",
-    "sar_liquidity_tone": "The USD/SAR spot rate remains perfectly pegged at 3.7542 SAR, with regional liquidity anchored by deep capital markets and expanding repo instruments like the QCB Bloomberg E-Bond launch.",
-    "tadawul_flow_bias": "The Tadawul/KSA ETF prints mild softening (-0.22% to $35.48) amid regional headline caution, though domestic momentum remains supported by strong sovereign project pipelines and Vision 2030 developments.",
-    "strategic_note": "Riyadh continues to advance multi-billion-dollar urban and cultural transformations, including 12 new monumental public commissions, while decisively managing regional defense and supply chain integrity."
+    "oil_fiscal_signal": "Brent holding near $90.34/bbl provides robust fiscal headroom for Saudi Arabia's Vision 2030 capital expenditure programs, reinforcing OPEC+ discipline.",
+    "sar_liquidity_tone": "The USD/SAR peg remains flawlessly anchored at 3.7542, supported by strong interbank liquidity and disciplined regional central bank policy alignment.",
+    "tadawul_flow_bias": "Tadawul exhibits selective resilience, with the iShares MSCI Saudi ETF (KSA) trading near $35.49, supported by strong domestic corporate earnings and cultural-infrastructure milestones.",
+    "strategic_note": "Riyadh continues to attract monumental public art commissions, such as the 12 new public installations announced today, balancing aggressive economic transformation with global cultural prominence."
   },
   "grounding_sources": [],
   "raw_market_quotes": [
@@ -252,24 +257,24 @@
       "category": "USD",
       "name": "US Dollar Index (DXY)",
       "symbol": "DXY",
-      "price": 104.756,
+      "price": 104.73,
       "currency": "pts",
-      "change": 0.112,
-      "change_pct": 0.11,
+      "change": 0.086,
+      "change_pct": 0.08,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:43:54.000-0500",
+      "as_of": "2026-12-08T13:55:09.000-0500",
       "provider": "CNBC"
     },
     {
       "category": "USD",
       "name": "EUR/USD",
       "symbol": "EUR/USD",
-      "price": 1.0862,
+      "price": 1.0865,
       "currency": "USD",
-      "change": -0.0009,
-      "change_pct": -0.0828,
+      "change": -0.0006,
+      "change_pct": -0.0552,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:43:00.000-0500",
+      "as_of": "2026-12-08T13:55:00.000-0500",
       "provider": "CNBC"
     },
     {
@@ -281,31 +286,31 @@
       "change": null,
       "change_pct": null,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:43:00.000-0500",
+      "as_of": "2026-12-08T13:55:00.000-0500",
       "provider": "CNBC"
     },
     {
       "category": "Global Stocks",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7247.44,
+      "price": 7247.7,
       "currency": "pts",
-      "change": 24.9,
-      "change_pct": 0.34,
+      "change": 25.16,
+      "change_pct": 0.35,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:43:55.000-0500",
+      "as_of": "2026-12-08T13:55:10.000-0500",
       "provider": "CNBC"
     },
     {
       "category": "Global Stocks",
       "name": "Nasdaq Composite",
       "symbol": "^IXIC",
-      "price": 23985.456,
+      "price": 23988.314,
       "currency": "pts",
-      "change": 159.421,
-      "change_pct": 0.67,
+      "change": 162.279,
+      "change_pct": 0.68,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:43:55.000-0500",
+      "as_of": "2026-12-08T13:55:10.000-0500",
       "provider": "CNBC"
     },
     {
@@ -336,84 +341,84 @@
       "category": "Saudi Stocks",
       "name": "iShares MSCI Saudi ETF",
       "symbol": "KSA",
-      "price": 35.48,
+      "price": 35.49,
       "currency": "USD",
-      "change": -0.08,
-      "change_pct": -0.22,
+      "change": -0.07,
+      "change_pct": -0.2,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:42:45.645-0500",
+      "as_of": "2026-12-08T13:54:58.460-0500",
       "provider": "CNBC"
     },
     {
       "category": "Crypto",
       "name": "Bitcoin (BTC)",
       "symbol": "BTC-USD",
-      "price": 47546.0,
+      "price": 47539.0,
       "currency": "USD",
       "change": null,
-      "change_pct": -0.743307725058313,
+      "change_pct": -0.3187827519998904,
       "five_day_pct": null,
-      "as_of": "2026-12-08 18:43 UTC",
+      "as_of": "2026-12-08 18:53 UTC",
       "provider": "CoinGecko"
     },
     {
       "category": "Crypto",
       "name": "Ethereum (ETH)",
       "symbol": "ETH-USD",
-      "price": 1437.22,
+      "price": 1437.64,
       "currency": "USD",
       "change": null,
-      "change_pct": -2.192731130649685,
+      "change_pct": -1.6236004848441978,
       "five_day_pct": null,
-      "as_of": "2026-12-08 18:43 UTC",
+      "as_of": "2026-12-08 18:54 UTC",
       "provider": "CoinGecko"
     },
     {
       "category": "Crypto",
       "name": "Solana (SOL)",
       "symbol": "SOL-USD",
-      "price": 60.99,
+      "price": 60.68,
       "currency": "USD",
       "change": null,
-      "change_pct": 0.8914873437936895,
+      "change_pct": 1.2066397042397325,
       "five_day_pct": null,
-      "as_of": "2026-12-08 18:43 UTC",
+      "as_of": "2026-12-08 18:54 UTC",
       "provider": "CoinGecko"
     },
     {
       "category": "Gold",
       "name": "Gold Futures (COMEX)",
       "symbol": "GC=F",
-      "price": 3793.4,
+      "price": 3793.2,
       "currency": "USD/oz",
-      "change": 8.6,
-      "change_pct": 0.23,
+      "change": 8.4,
+      "change_pct": 0.22,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:33:52.000-0500",
+      "as_of": "2026-12-08T13:45:04.000-0500",
       "provider": "CNBC"
     },
     {
       "category": "Oil",
       "name": "Brent Crude",
       "symbol": "BZ=F",
-      "price": 90.18,
+      "price": 90.34,
       "currency": "USD/bbl",
-      "change": 0.29,
-      "change_pct": 0.32,
+      "change": 0.45,
+      "change_pct": 0.5,
       "five_day_pct": null,
-      "as_of": "2026-12-08T19:33:52.000+0100",
+      "as_of": "2026-12-08T19:45:08.000+0100",
       "provider": "CNBC"
     },
     {
       "category": "Oil",
       "name": "WTI Crude",
       "symbol": "CL=F",
-      "price": 81.83,
+      "price": 81.93,
       "currency": "USD/bbl",
-      "change": 0.24,
-      "change_pct": 0.29,
+      "change": 0.34,
+      "change_pct": 0.42,
       "five_day_pct": null,
-      "as_of": "2026-12-08T13:33:49.000-0500",
+      "as_of": "2026-12-08T13:45:08.000-0500",
       "provider": "CNBC"
     }
   ],
@@ -426,6 +431,24 @@
       "summary": "",
       "region": "regional",
       "published_ts": 1796754150.0
+    },
+    {
+      "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08 18:21 UTC",
+      "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
+      "region": "regional",
+      "published_ts": 1796754093.0
+    },
+    {
+      "title": "US government accuses executive of diverting Nvidia AI chips to China",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08 18:20 UTC",
+      "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
+      "region": "regional",
+      "published_ts": 1796754045.0
     },
     {
       "title": "El Anatsui, Ugo Rondinone, and Monika Sosnowska Among 12 New Monumental Public Commissions for Riyadh",
@@ -527,22 +550,13 @@
       "published_ts": 1796748792.0
     },
     {
-      "title": "How much will Lebanon pay for Hezbollah’s gamble?",
-      "link": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08 16:31 UTC",
-      "summary": "Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can.",
+      "title": "Official exchange rates on selected date | Bank of Russia",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5",
+      "source": "Центральный Банк России",
+      "published": "2026-12-08 16:29 UTC",
+      "summary": "",
       "region": "regional",
-      "published_ts": 1796747513.0
-    },
-    {
-      "title": "Inside one family’s fight against the US’s third-country deportations",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08 16:27 UTC",
-      "summary": "Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa.",
-      "region": "regional",
-      "published_ts": 1796747272.0
+      "published_ts": 1796747387.0
     },
     {
       "title": "Ian Machado Garry hopes UFC Saudi Arabia knockout win impressed Dana White, but ‘he controls the narrative’",
@@ -592,7 +606,7 @@
     {
       "title": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1E1SmdWY0dXZUY1WnNZcGhEYk9wTHBFM1pjYkVaMWhyVEpESkQ2eVBNN0NISW5jSXRpYXhVMmN2UVQxWW9SWG1TSkFsRkU1c0JEbXR4MUJFTWFHOTlvUmZ6X01FMkVlb1VqSTcyR2VhS0RNR2xLb0JNc0c2MnJySDhqYkl3bmk2Q3JTUEpCWURpRnZ6dUdnSXVDb21GaTB3eWcxRE1NNE1jbVRocUY0cnRWSQ?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-08 13:59 UTC",
       "summary": "",
       "region": "regional",
@@ -624,35 +638,35 @@
       "summary": "",
       "region": "regional",
       "published_ts": 1796734800.0
-    },
-    {
-      "title": "Saudi Arabia can buy Houthi containment in Caracas",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0xxTVZ5ZGVIbFp6V1UwSE9wd043eUgzV245ajUyZnVXLVdTdXc0NGFxVjRQUUgwQkt1QVRWVmpDMTdwZERxUHpCLWU1UnpKTDJ4TjFuNW9CYTBGeGVXRHNmYmdkbW4tdWc2SzVoX1dNTEZnTjVlLUtqdGxYUmo0bDh5VHBwRkU5TWJCaDhkZFg0akI5YndCNQ?oc=5",
-      "source": "Washington Examiner",
-      "published": "2026-12-08 13:00 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1796734800.0
     }
   ],
   "raw_global_news": [
     {
+      "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+      "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-08 18:47 UTC",
+      "summary": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
+      "region": "global",
+      "published_ts": 1796755656.0
+    },
+    {
       "title": "Anthropic restricts Claude AI models from being used to break cryptography",
       "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
       "source": "CNBC Top News",
-      "published": "2026-12-08 18:36 UTC",
-      "summary": "",
+      "published": "2026-12-08 18:46 UTC",
+      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
       "region": "global",
-      "published_ts": 1796754998.0
+      "published_ts": 1796755598.0
     },
     {
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "source": "CNBC Top News",
-      "published": "2026-12-08 18:25 UTC",
+      "published": "2026-12-08 18:44 UTC",
       "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
       "region": "global",
-      "published_ts": 1796754340.0
+      "published_ts": 1796755482.0
     },
     {
       "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
@@ -664,13 +678,22 @@
       "published_ts": 1796754224.0
     },
     {
-      "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-      "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-      "source": "CNBC Top News",
-      "published": "2026-12-08 18:17 UTC",
-      "summary": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+      "source": "AP News",
+      "published": "2026-12-08 18:22 UTC",
+      "summary": "",
       "region": "global",
-      "published_ts": 1796753876.0
+      "published_ts": 1796754120.0
+    },
+    {
+      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
+      "source": "AP News",
+      "published": "2026-12-08 18:07 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796753220.0
     },
     {
       "title": "Stocks making the biggest moves midday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
@@ -684,7 +707,7 @@
     {
       "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
+      "source": "BBC World",
       "published": "2026-12-08 17:54 UTC",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "region": "global",
@@ -693,7 +716,7 @@
     {
       "title": "World on borrowed time with AI safety, Microsoft warns",
       "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
+      "source": "BBC World",
       "published": "2026-12-08 17:47 UTC",
       "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
       "region": "global",
@@ -734,6 +757,15 @@
       "summary": "",
       "region": "global",
       "published_ts": 1796749680.0
+    },
+    {
+      "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-08 17:05 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1796749500.0
     },
     {
       "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
@@ -781,15 +813,6 @@
       "published_ts": 1796748756.0
     },
     {
-      "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks — Live Updates",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYW82VEp5UXFiVzI0bElmVjdvYnBNZld0U1Q1cHZrd19Idk5tR2c5UmJpQzVIVk5rSlVVdEJ4aEJ5c1Q4eWJuUl83dTdzbmJJcDQ1NGNkVkIzOWtJVXBObHdnMThxTzRINnpONnJQZDQtMVZvZ2FEZDdGak1Ib0JVWHNRZ1kyWm8?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-08 16:52 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1796748720.0
-    },
-    {
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
       "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -808,13 +831,13 @@
       "published_ts": 1796748110.0
     },
     {
-      "title": "Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0FyMzRaWnpiOXI5TkN4RXFoN2xYLXVkMkU5aXNlN1dPSkVXRjFWcDRHbng0MWNpYWVzeEZJYWc2bVFFSUMxTmRnQURNMUZpa3NnMjFVSl9DSURuSkstZEZGMWUtemY1NXBVc2RDUUM0elpKU19KZ3J2dkxSbFRvVV9vUFlQTjJRNVVCbElxb25Mdmw1eWc?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-08 16:40 UTC",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq wobble as chip stocks lose ground, bitcoin falls",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08 16:24 UTC",
       "summary": "",
       "region": "global",
-      "published_ts": 1796748047.0
+      "published_ts": 1796747066.0
     },
     {
       "title": "Convicted murderer escapes Belgian prison after swapping clothes with daughter",
@@ -833,131 +856,115 @@
       "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
       "region": "global",
       "published_ts": 1796745905.0
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-08 15:59 UTC",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "region": "global",
-      "published_ts": 1796745564.0
-    },
-    {
-      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-      "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published": "2026-12-08 15:47 UTC",
-      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-      "region": "global",
-      "published_ts": 1796744825.0
     }
   ],
+  "audio_script": "Good evening. It is 21 hours and 55 minutes local time in Riyadh on Monday, December 8, 2026. We begin our evening briefing with heightened security focus across the GCC following a Houthi drone and missile attack targeting Saudi infrastructure, which has prompted robust defense responses from the Saudi-led coalition and kept Brent crude supported at 90 dollars and 34 cents per barrel. WTI trades at 81 dollars and 93 cents, while COMEX gold remains elevated at 3,793 dollars and 20 cents per ounce amid ongoing safe-haven flows. In global political developments, Germany faces a profound political turning point as the far-right AfD takes state power in Saxony-Anhalt for the first time since World War Two, while US prosecutors bring landmark charges against an executive for diverting Nvidia AI chips to China. Across financial markets, the US Dollar Index holds steady at 104.73, EUR/USD trades near 1.0865, and US equities recover ground with the S&P 500 at 7,247 points and the Nasdaq at 23,988. Cryptocurrencies face minor pressure with Bitcoin at 47,539 dollars and Ethereum at 1,437 dollars. The number one risk to watch next is potential escalation in maritime shipping lanes and critical energy infrastructure across the Middle East.",
   "ar": {
     "edition": "النشرة المسائية",
-    "executive_summary": "تصاعد التوتر الأمني الإقليمي عبر دول مجلس التعاون الخليجي في أعقاب الهجمات الحوثية المؤكدة التي استهدفت البنية التحتية السعودية، مما يدعم استقرار خام برنت قرب مستويات 90.18 دولاراً للبرميل، بينما تستوعب الأسواق العالمية التوسع في إنفاذ اللوائح التنظيمية والتشققات الجيوسياسية في أوروبا وآسيا.",
+    "executive_summary": "لا تزال التوترات الأمنية الإقليمية مرتفعة في مختلف دول مجلس التعاون الخليجي في أعقاب الهجمات الحوثية المؤكدة التي استهدفت البنية التحتية السعودية، مما أثبت استقرار خام برنت بالقرب من 90.34 دولاراً للبرميل، بينما تستوعب الأسواق العالمية تشديداً متصاعداً للرقابة التنظيمية وتصدعات جيوسياسية في كل من أوروبا وآسيا.",
+    "audio_script": "مساء الخير. الوقت الآن الحادية عشرة وخمس وخمسون دقيقة بتوقيت العاصمة الرياض، من يوم الاثنين الثامن من ديسمبر كانون الأول لعام ألفين وستة وعشرين. نبدأ نشرتنا المسائية بالتركيز الأمني المكثف عبر دول مجلس التعاون الخليجي في أعقاب هجوم بطائرات مسيرة وصواريخ استهدف البنية التحتية السعودية، وهو ما دفع التحالف العربي بقيادة المملكة إلى ردود دفاعية حازمة وأبقى خام برنت مدعوماً عند مستوى تسعين دولاراً وأربع وثلاثين سنتاً للبرميل. يتداول خام تكساس الأميركي عند واحد وثمانين دولاراً وثلاث وتسعين سنتاً، بينما يظل الذهب في بورصة كوميكس مرتفعاً عند ثلاثة آلاف وسبعمائة وثلاثة وتسعين دولاراً وعشرين سنتاً للأونصة وسط التدفقات المستمرة نحو الملاذات الآمنة. وعلى صعيد التطورات السياسية العالمية، تواجه ألمانيا نقطة تحول سياسية عميقة مع صعود حزب البديل من أجل ألمانيا اليميني المتطرف إلى السلطة الحكومية في ولاية ساكسونيا أنهالت لأول مرة منذ الحرب العالمية الثانية، في حين يوجه المدعون الفيدراليون في الولايات المتحدة اتهامات تاريخية لمسؤول تنفيذي بتحويل شرائح الذكاء الاصطناعي من إنتاج شركة إنفيديا إلى الصين. وفي الأسواق المالية، يستقر مؤشر الدولار الأميركي عند 104.73 نقطة، ويتداول زوج اليورو مقابل الدولار قرب 1.0865، بينما تسترد الأسهم الأميركية خسائرها ليبلغ مؤشر ستاندرد آند بورز 500 مستوى 7247 نقطة ونازداك 23988 نقطة. وتواجه العملات المشفرة ضغوطاً طفيفة حيث يتداول البيتكوين عند 47539 دولاراً والإيثريوم عند 1437 دولاراً. ويظل المخاطر الرئيسية التي يجب مراقبتها هي التصعيد المحتمل في ممرات الملاحة البحرية والبنى التحتية للطاقة الحيوية في الشرق الأوسط.",
     "risk_radar": {
-      "overall_score": 62,
-      "regime_label": "ضغوط جيوسياسية وزخم شرائي للنفط",
-      "summary": "لا تزال المخاطر المركبة مرتفعة بسبب التهديدات الحركية العابرة للحدود في المملكة العربية السعودية، ومخاطر الإمدادات المستمرة في الشرق الأوسط، وتحولات العقوبات العالمية المتعلقة بالتكنولوجيا والتجارة.",
+      "overall_score": 58,
+      "regime_label": "Geopolitical Stress",
+      "summary": "يعكس وضع المخاطر المركب احتكاكاً حركياً محلياً في منطقة الخليج مقترناً بتشديد تنظيمي عالمي مستمر وتجزؤ في سلاسل الإمداد التقنية.",
       "dimensions": [
         {
           "label": "استقرار السعودية والخليج",
-          "score": 42,
-          "status": "Elevated",
-          "rationale": "المحاولات المباشرة بالطائرات المسيرة والصواريخ البالستية التي تستهدف البنية التحتية السعودية تبقي الأمن المحلي في حالة تأهب قصوى."
+          "score": 32,
+          "status": "Low",
+          "rationale": "تحمي الصدامات الاقتصادية القوية والاعتراضات الناجحة للدفاع الجوي الاستقرار المحلي الأساسي على الرغم من التهديدات الحدودية المعزولة."
         },
         {
           "label": "جيوسياسات الشرق الأوسط",
-          "score": 75,
+          "score": 68,
           "status": "High",
-          "rationale": "تتصاعد أدوات الوكيل الإقليمي والضغوط الاقتصادية الشديدة على إيران لتضخم التداعيات الأمنية الأوسع نطاقاً."
+          "rationale": "تحافظ الاستهدافات الحوثية النشطة للبنية التحتية السعودية ومخاطر الشحن المتصاعدة على اليقظة الأمنية الإقليمية العالية."
         },
         {
           "label": "الاقتصاد الكلي العالمي وأسعار الفائدة",
-          "score": 58,
-          "status": "Moderate",
-          "rationale": "تشهد الأسهم العالمية تعافياً معتدلاً بينما تشدد البنوك المركزية والجهات التنظيمية الخناق على تحويل التكنولوجيا والبنية التحتية للعملات المشفرة والقطاعات المرتبطة بها."
+          "score": 60,
+          "status": "Elevated",
+          "rationale": "توازن الأسواق بين المرونة الاقتصادية الأميركية المستمرة وضوابط تصدير التكنولوجيا المشددة واحتكاكات التجارة."
         },
         {
           "label": "تقلبات الطاقة والسلع",
-          "score": 66,
+          "score": 64,
           "status": "Elevated",
-          "rationale": "مخاطر الشحن في الشرق الأوسط، والارتفاع الحاد في علاوات الخام الإقليمية، وشحنات البحر الأبيض المتوسط المرتقبة تدفع نحو تقلبات أسواق الطاقة."
+          "rationale": "يحافظ برنت على مستوياته فوق 90 دولاراً للبرميل مدفوعاً بعلاوات مخاطر الإمداد في الشرق الأوسط وتوازن الأسواق الفعلية المشدد."
         }
       ]
     },
     "saudi_gcc_pulse": {
-      "oil_fiscal_signal": "تداول خام برنت عند 90.18 دولاراً للبرميل (+0.32%) يعزز المراكز المالية القوية للرياض، مدعوماً بعلاوات شحن الخام الضيقة في الشرق الأوسط والطلب الفعلي المرن.",
-      "sar_liquidity_tone": "يظل سعر صرف الدولار مقابل الريال السعودي مثبتماً تماماً عند 3.7542 ريال، مع ارتكاز السيولة الإقليمية على أسواق مالية عميقة وتوسيع أدوات إعادة الشراء (الريبو) مثل إطلاق منصة السندات الإلكترونية لبنك قطر المركزي على بلومبرغ.",
-      "tadawul_flow_bias": "يسجل صندوق مؤشر تداول/السعودية تراجعاً طفيفاً بنسبة (-0.22% إلى 35.48 دولاراً) وسط الحذر الإقليمي للأنباء، في حين يظل الزخم المحلي مدعوماً بخطط المشاريع السيادية القوية وتطورات رؤية السعودية 2030.",
-      "strategic_note": "تواصل الرياض المضي قدماً في عمليات التحول العمراني والثقافي متعددة مليارات الدولارات، بما في ذلك 12 تكليفاً فنياً عاماً جديداً وضخماً، بينما تدير بحزم أمن المنطقة وسلامة سلاسل الإمداد."
+      "oil_fiscal_signal": "يوفر استقرار خام برنت بالقرب من 90.34 دولاراً للبرميل حيزاً مالياً قوياً لبرامج الإنفاق الرأسمالي لرؤية السعودية 2030، مما يعزز انضباط منظمة أوبك بلس.",
+      "sar_liquidity_tone": "يظل ربط الريال بالدولار الأميركي مثبتاً بدقة عند 3.7542، مدعوماً بسيولة مصرفية قوية بين البنوك وتوافق منضبط في سياسات البنوك المركزية الإقليمية.",
+      "tadawul_flow_bias": "يظهر السوق السعودي (تداول) مرونة انتقائية، حيث يتداول صندوق إي شارلز إم إس سي آي السعودي (KSA) قرب 35.49 دولاراً، بدعم من أرباح الشركات المحلية القوية وإنجازات البنية التحتية الثقافية.",
+      "strategic_note": "تواصل الرياض استقطاب تكليفات الفن العام الهائلة، مثل التركيبات الفنية الاثنتي عشرة الجديدة التي أُعلن عنها اليوم، مما يحقق التوازن بين التحول الاقتصادي العدواني والبروز الثقافي العالمي."
     },
     "what_changed": [
-      "أسفرت الهجمات الحوثية الحركية المؤكدة التي استهدفت مرافق الطاقة والبنية التحتية السعودية عن وقوع أربعة إصابات ونجاح عمليات الاعتراض لقوات التحالف.",
-      "تفاعلت أسواق الخام العالمية مع ارتداد برنت إلى 90.18 دولاراً للبرميل وخام غرب تكساس الوسيط إلى 81.83 دولاراً للبرميل، حيث يسعر المتداولون مخاطر الشحن في الشرق الأوسط وارتفاع علاوات التحميل في البحر المتوسط.",
-      "وجهت وزارة العدل الأمريكية أول تهم جنائية ضد الرئيس التنفيذي لشركة أجنبية بتهمة التآمر لتحويل رقائق الذكاء الاصطناعي المقيدة التابعة لشركة إنفيديا إلى الصين عبر شركة 'ميغاسبيد' المقيمة في سنغافورة."
+      "أدت الهجمات المؤكدة بالطائرات المسيرة والصواريخ البالستية الحوثية التي استهدفت البنية التحتية السعودية إلى عمليات اعتراض نشطة من التحالف وأبقت علاوات المخاطر الجيوسياسية مترسخة بقوة في أسواق الطاقة.",
+      "ارتفع خام برنت إلى 90.34 دولاراً للبرميل بنسبة (+0.50%) وبلغ خام تكساس 81.93 دولاراً للبرميل بنسبة (+0.42%) مع إعادة المتداولين تقييم أمن الشحن والإنتاج في الشرق الأوسط.",
+      "وجهت وزارة العدل الأميركية اتهامات رسمية لمسؤول تنفيذي في محاكمة جنائية تاريخية بتهمة التآمر لتحويل شرائح الذكاء الاصطناعي من إنتاج شركة إنفيديا إلى شركة ميغاسبيد ومقرها سنغافورة بغرض تمريرها إلى الصين."
     ],
     "urgent_alerts": [
       {
         "rank": 1,
         "urgency": "CRITICAL",
-        "headline": "إصابة أربعة أشخاص في هجوم بطائرة مسيرة على منشأة غاز سعودية",
-        "summary": "أسفر هجوم بطائرة مسيرة استهدف منشأة غاز في المملكة العربية السعودية عن إصابة أربعة أفراد، وذلك في أعقاب عملية اعتراض منفصلة لصاروخ باليستي أُطلق باتجاه الرياض من قبل التحالف الذي تقوده السعودية. تؤكد الضربات المستمرة على المخاطر الأمنية الإقليمية الحادة التي تواجه البنية التحتية الأساسية للطاقة.",
-        "impact": "يرفع بشكل مباشر علاوات المخاطر الجيوسياسية عبر أسواق الطاقة الخليجية ويعزز الوضع الدفاعي في جميع أنحاء المملكة.",
+        "headline": "التحالف بقيادة السعودية يعترض صاروخاً بالستياً استهدف الرياض وهجوماً بطائرة مسيرة على منشأة غاز",
+        "summary": "ترض التحالف بقيادة السعودية بنجاح صاروخاً بالستياً حوثياً أُطلق باتجاه الرياض، وذلك في أعقاب هجوم منفصل بطائرة مسيرة استهدف منشأة غاز سعودية وأسفر عن وقوع أربع إصابات. وتحافظ قوات الأمن على أقصى درجات الجاهزية في جميع منشآت الطاقة الحيوية.",
+        "impact": "يرفع بصورة مباشرة علاوات مخاطر الأمن الإقليمي، مما يدعم خام برنت فوق 90 دولاراً للبرميل ويوجه الانتباه نحو دفاعات البنية التحتية الحيوية في الخليج.",
         "source_name": "The National",
         "source_url": "https://www.thenationalnews.com"
       },
       {
         "rank": 2,
         "urgency": "HIGH",
-        "headline": "وزارة العدل الأمريكية تتهم رئيساً تنفيذياً في قضية رئيسية لتحويل رقائق إنفيديا إلى الصين",
-        "summary": "وجهت وزارة العدل الأمريكية اتهامات لمسؤول تنفيذي للشركات مرتبط بشركة 'ميغاسبيد' ومقرها سنغافورة لتخلفه عن التآمر وتحويل تكنولوجيا أشباه الموصلات المتقدمة التابعة لشركة إنفيديا إلى الصين. ويمثل هذا تصعيداً كبيراً في الإنفاذ الفيدرالي لضوابط تصدير التكنولوجيا المتقدمة الأمريكية.",
-        "impact": "يؤشر إلى بيئة امتثال أكثر صرامة لوسطاء سلاسل الإمداد العالمية الذين يتاجرون بأجهزة الذكاء الاصطناعي ذات الاستخدام المزدوج.",
-        "source_name": "CNBC",
-        "source_url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        "headline": "وزارة العدل الأميركية تفتح أول قضية جنائية كبرى بشأن تحويل شرائح الذكاء الاصطناعي التابعة لإنفيديا إلى الصين",
+        "summary": "وجه المدعون الفيدراليون تهمة إلى مسؤول تنفيذي مرتبط بشركة ميغاسبيد في سنغافورة بالتآمر للالتفاف على ضوابط التصدير الأميركية وتحويل وحدات معالجة الرسومات المتقدمة من إنتاج إنفيديا إلى الصين. ويمثل هذا أول مقاضاة جنائية رئيسية من نوعها.",
+        "impact": "يؤشر إلى فرض رقابة صارمة على ضوابط تصدير التكنولوجيا، مما يرفع أعباء الامتثال والمخاطر القانونية لسلاسل الإمداد الدولية.",
+        "source_name": "Al Jazeera",
+        "source_url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
       },
       {
         "rank": 3,
         "urgency": "HIGH",
-        "headline": "حزب البديل من أجل ألمانيا اليميني المتطرف يتولى السلطة في ولاية ساكسونيا أنهالت",
-        "summary": "تولى حزب البديل من أجل ألمانيا (AfD) قيادة ولاية ساكسونيا أنهالت الألمانية، وهي المرة الأولى التي يقود فيها حزب يميني متطرف حكومة ولاية ألمانية منذ الحرب العالمية الثانية. وحذر المستشار أولاف شولتس من نقطة تحول سياسية عميقة.",
-        "impact": "يعمق التفتت السياسي الأوروبي، مما قد يؤثر على توافق الآراء بشأن السياسة المالية والخارجية للاتحاد الأوروبي.",
+        "headline": "حزب البديل الألماني اليميني المتطرف يتولى السلطة في ولاية ساكسونيا أنهالت لأول مرة منذ الحرب العالمية الثانية",
+        "summary": "نجح حزب البديل من أجل ألمانيا اليميني المتطرف في تولي السلطة في ولاية ساكسونيا أنهالت، مسجلاً محطة سياسية تاريخية في حقبة ما بعد الحرب. وقد حذر المستشار أولاف شولتز من نقطة تحول سياسية عميقة للاستقرار الأوروبي.",
+        "impact": "يعمق التشتت السياسي الأوروبي، مع احتمالية التأثير على التماسك المالي للاتحاد الأوروبي وقابليته للتنبؤ التنظيمي.",
         "source_name": "BBC World",
         "source_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
       },
       {
         "rank": 4,
         "urgency": "ELEVATED",
-        "headline": "مسؤول في الخزانة الأمريكية يحذر من مواجهة إيران ركوداً اقتصادياً حاداً",
-        "summary": "صرح مسؤولون أمريكيون بأن الضغوط الاقتصادية المتزايدة دفعت إيران إلى ركود اقتصادي عميق، محذرين من ردود مدمرة إذا قامت طهران أو وكلاؤها بالرد ضد القوات الإقليمية. وتؤكد التصريحات على اتساع رقعة الحرب الاقتصادية الكلية.",
-        "impact": "يزيد من حدة نقاط الاحتكاك الجيوسياسي في جميع أنحاء الشرق الأوسط، مما يؤثر على حسابات الوكلاء الإقليميين وسلامة الملاحة البحرية.",
+        "headline": "مسؤولو الخزانة الأميركية يحذرون من أن إيران تواجه كساداً اقتصادياً حاداً وسط سياسة الضغط الأقصى",
+        "summary": "أكد كبار مسؤولي الخزانة الأميركية أن العقوبات الاقتصادية المتصاعدة والصراعات الإقليمية المستمرة قد أدخلت إيران في كساد اقتصادي محلي حاد. وجددت واشنطن تحذيراتها من رد مدمر على أي تحرك إقليمي من قبل الأذرع الوكيلة.",
+        "impact": "يزيد من الضغط الاقتصادي على طهران، مما يرفع احتمالية الاحتكاك الإقليمي غير المتماثل عبر شبكات الوكلاء.",
         "source_name": "CNBC",
         "source_url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html"
       },
       {
         "rank": 5,
         "urgency": "ELEVATED",
-        "headline": "ألكساندريا أوكاسيو كورتيز تعلن ترشحها لمجلس الشيوخ لعام 2028",
-        "summary": "أعلنت عضوة مجلس النواب الأمريكي ألكساندريا أوكاسيو كورتيز أنها ستترشح لمقعد مجلس الشيوخ في عام 2028 بدلاً من خوض سباق الرئاسة، بهدف خلافة زعيم الأقلية المتراجع في مجلس الشيوخ تشاك شومر. ويعيد هذا الإعلان تشكيل ديناميات القيادة التقدمية في واشنطن.",
-        "impact": "يغير توقعات القيادة التشريعية الأمريكية على المدى الطويل قبيل دورة الانتخابات لعام 2028.",
-        "source_name": "BBC World",
-        "source_url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+        "headline": "مصرف قطر المركزي يطلق تداول اتفاقيات إعادة الشراء بين البنوك على منصة بلومبرغ للسندات الإلكترونية",
+        "summary": "أطلق مصرف قطر المركزي رسمياً تداول اتفاقيات إعادة الشراء (الريبو) بين البنوك على منصة بلومبرغ للسندات الإلكترونية لتحديث إدارة سيولة الدخل الثابت الإقليمي. ويعزز هذا الإجراء شفافية السوق المحلية وكفاءة التسعير.",
+        "impact": "يعكس تحديث الأسواق المالية الخليجية الأوسع نطاقاً وتعميق اندماجها مع البنية التحتية للتداول المؤسسي العالمي.",
+        "source_name": "Securities Finance Times",
+        "source_url": "https://www.securitiesfinancetimes.com"
       }
     ],
     "regional_article": {
-      "section_label": "المقال 1 · السعودية، دول مجلس التعاون الخليجي والشرق الأوسط",
-      "headline": "البنية التحتية للطاقة الخليجية في حالة تأهب قصوى وسط هجمات عابرة للحدود تدفع لإعادة تسعير الشحن والخام",
-      "subheadline": "الضربات الصاروخية والمسيرات الحوثية الأخيرة التي تستهدف المنشآت السعودية ترفع علاوات الأمان بينما تتكيف أسواق الخام الفعلية مع ديناميات الإمداد المتقلصة.",
+      "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
+      "headline": "الرياض توازن بين اليقظة الأمنية الحركية والتحول الثقافي والاقتصادي الطموح",
+      "subheadline": "في الوقت الذي تختبر فيه التحديات الأمنية شبكات الدفاع الإقليمية، تسارع المملكة العربية السعودية في تنفيذ مشاريع رؤية 2030 الكبرى والتحديث المالي.",
       "paragraphs": [
-        "نجح الجهاز الدفاعي للمملكة العربية السعودية في اعتراض التهديدات الصاروخية البالستية القادمة فوق الرياض، بينما تعامل مع التداعيات المحلية لهجوم بطائرة مسيرة على منشأة غاز أسفر عن وقوع أربعة إصابات. وعلى الرغم من هذه الاستفزازات الحركية، يظل المحرك الاقتصادي للمملكة بمنأى تام عن الاضطرابات، مدعوماً بقراءات الناتج المحلي الإجمالي القوية للربع الثالث، والقطاعات غير النفطية المتنامية، والتطورات الثقافية الكبرى مثل الكشف عن 12 تكليفاً فنياً عاماً جديداً وضخماً للرياض في إطار إرشادات رؤية 2030.",
-        "وعبر دول مجلس التعاون الخليجي الأوسع، تواصل البنية التحتية المالية تحديثها السريع. فقد أطلق بنك قطر المركزي مؤخراً تداول اتفاقيات إعادة الشراء (الريبو) بين البنوك على منصة السندات الإلكترونية لبلومبرغ، مما يعزز شفافية السيولة وعمق السوق بين المصارف. وفي الوقت نفسه، تُظهر الإنجازات الرياضية والدبلوماسية الإقليمية - بما في ذلك تمديد عقد المنتخب السعودي لكرة القدم عقب النجاح في كأس الخليج - استمرارية مؤسسية وثقة عبر الدول الخليجية.",
-        "على الصعيد الخارجي، لا يزال الشرق الأوسط يواجه ضغوطاً شديدة بسبب تقاطع سياسات الاحتواء الاقتصادي الأمريكي الصارمة ضد إيران وعدم الاستقرار المستمر في ممرات الشام والبحر الأحمر. ومع بلوغ الركود الاقتصادي الإيراني مستويات حادة، يحذر خبراء الأمن من مخاطر التصعيد غير المتماثل المحتمل، مما دفع منتجي الطاقة الإقليميين والمصافي الآسيوية إلى البحث بنشاط عن مسارات بديلة وتعزيز مخازن الإمداد الفعلية."
+        "تواصل المملكة العربية السعودية إظهار مرونة اقتصادية وإدارية استنائية في مواجهة الاحتكاكات الأمنية الإقليمية المتجددة. ففي أعقاب محاولات الصواريخ والطائرات المسيرة الحوثية التي اعترضتها منظومات الدفاع الوطني بدقة متناهية لحماية البنية التحتية الحيوية قرب الرياض، ظلت منشآت تصدير الطاقة وسلاسل الإمداد المحلية تعمل بكامل طاقتها التشغيلية. وفي الوقت ذاته، يمضي التحول الاقتصادي طويل الأجل للمملكة دون هبوط، وقد تجلى ذلك اليوم في الإعلان عن اثنتي عشرة تكليفاً للفن العام الضخم في الرياض بشراكة مع نحاتين عالميي الشهيرة، مما يؤكد الزخم المتواصل لرؤية 2030.",
+        "وعلى مستوى دول مجلس التعاون الخليجي الأوسع، تسجل عملية التكامل في الأسواق المالية والتحديث المؤسسي محطات جديدة. ويمثل إطلاق مصرف قطر المركزي لتداولات اتفاقيات إعادة الشراء بين البنوك على منصة بلومبرغ للسندات الإلكترونية مثالاً واضحاً على التزام دول المجلس بتعميق أسواق رأس المال الديناميكي المحلي وتعزيز آليات انتقال السيولة. من جهة أخرى، تظل أسواق الطاقة مرتبطة ارتباطاً وثيقاً بالتطورات الإقليمية، حيث يستقر خام برنت بقوة عند 90.34 دولاراً للبرميل مع بحث المصافي الآسيوية عن علاوات إمداد بديلة وسط تغير حسابات المخاطر البحرية.",
+        "ولا تزال جيوسياسات الشرق الأوسط الأوسع تلقي بظلال كثيفة على طرق التجارة والجهود الدبلوماسية. وتؤكد جولة الرئيس الألماني شتاينماير الأخيرة في الشرق الأوسط على المساعي الأوروبية لدعم القانون الدولي وقنوات الدبلوماسية وسط استقطاب إقليمي عميق. ومع إشارة المسؤولين الأميركيين إلى انكماش اقتصادي حاد داخل إيران، تظل أجهزة الاستخبارات الإقليمية في حالة تأهب قصوى تحسباً لأي أعمال انتقامية غير متماثلة، مما يجعل البنية الأمنية الإقليمية الأولوية المطلقة لصناع السياسات الخليجيين."
       ],
       "key_points": [
-        "الدفاعات الجوية السعودية تسقط بنجاح الصواريخ البالستية الحوثية التي تستهدف الرياض وسط التحديات الأمنية الإقليمية المستمرة.",
-        "خام برنت يتداول بقوة عند 90.18 دولاراً للبرميل نظراً لأن مخاطر الشحن في الشرق الأوسط وتعديلات التحميل في البحر المتوسط تضيق الإمدادات الفعلية.",
-        "توسيع التكامل في الأسواق المالية الخليجية، بارزاً في إطلاق بنك قطر المركزي تداول اتفاقيات إعادة الشراء بين البنوك على منصة السندات الإلكترونية لبلومبرغ."
+        "الدفاع الجوي السعودي اعترض بنجاح هجمات بالستية وطائرات مسيرة حوثية، محصناً البنية التحتية للطاقة الحيوية.",
+        "مصرف قطر المركزي يطلق تداول اتفاقيات إعادة الشراء على منصة بلومبرغ لتحديث أسواق الدخل الثابت الإقليمية.",
+        "خام برنت يستقر قرب 90.34 دولاراً للبرميل، مما يوفر دعماً مالياً قوياً لموازنات التنمية السيادية الخليجية."
       ],
       "sources": [
         {
@@ -965,28 +972,28 @@
           "url": "https://www.thenationalnews.com"
         },
         {
-          "name": "The Defense Post",
-          "url": "https://www.thedefensepost.com"
+          "name": "Securities Finance Times",
+          "url": "https://www.securitiesfinancetimes.com"
         },
         {
-          "name": "Bloomberg",
-          "url": "www.bloomberg.com"
+          "name": "ARTnews",
+          "url": "https://www.artnews.com"
         }
       ]
     },
     "global_article": {
-      "section_label": "المقال 2 · السياسة العالمية والاقتصاد الكلي",
-      "headline": "الأسواق العالمية تتنقل عبر إنفاذ تصدير التكنولوجيا، التحولات السياسية الأوروبية، وواقع أمن الذكاء الاصطناعي",
-      "subheadline": "الادعاءات الأمريكية توجه تهماً تاريخية بتحويل أشباه الموصلات بينما تواجه الاستقرار السياسي الأوروبي اختبارات جديدة من محطات انتخابية يمينية متطرفة.",
+      "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
+      "headline": "الأسواق العالمية تتعامل مع قيود تصدير التكنولوجيا، والتحولات السياسية الأوروبية، وترقب الاحتياطي الفيدرالي",
+      "subheadline": "وول ستريت تحاول التعافي بينما تشدد الهيئات التنظيمية قبضتها على تهريب أشباه الموصلات المتقدمة ومخاطر أمن الذكاء الاصطناعي.",
       "paragraphs": [
-        "تغير المشهدان التنظيمي والجيوسياسي العالمي بشكل دراماتيكي مع كشف وزارة العدل الأمريكية عن تهم جنائية ضد رئيس تنفيذي لشركة بتهمة التآمر لتحويل رقائق الذكاء الاصطناعي المقيدة التابعة لشركة إنفيديا بشكل غير قانوني إلى الصين عبر وسطاء في سنغافورة. تشير هذه الملاحقة القضائية إلى سياسة عدم التسامح مطلقاً من قبل واشنطن تجاه ثغرات الشحن العابر المصممة لتجاوز قيود أشباه الموصلات، مما يضيف احتكاك امتثال لموزعي التكنولوجيا العالمية.",
-        "في أوروبا، واجهت الهياكل السياسية محطة تاريخية حيث سيطر حزب البديل من أجل ألمانيا اليميني على قيادة ولاية ساكسونيا أنهالت، مما دفع بتحذيرات من المستشار أولاف شولتس بشأن نقطة تحول وطنية عميقة. وفي الوقت نفسه، أعرب مسؤولو الدفاع في إستونيا عن قلق بالغ حيال الجاهزية التشغيلية لحلف الناتو لردع العدوان الروسي المحتمل قبل عام 2030، مما يبقي علاوات المخاطر الأمنية الأوروبية مرتفعة.",
-        "على صعيد الاقتصاد الكلي، حاولت الأسهم الأمريكية تحقيق انتعاش بقيادة التكنولوجيا والقطاعات الدورية، بينما أصدرت وزارة العمل الأمريكية قاعدة جديدة لخطة التقاعد (401k) لتخفيف مخاطر التقاضي لأصحاب العمل الذين يدمجون الأصول البديلة مثل الملكية الخاصة. كما يراقب متابعو البنوك المركزية عن كثب التحولات القياسية المرتقبة في الاحتياطي الفيدرالي، موازنين بين التغييرات المحتملة في أطر الاتصال والتضخم المستمر ومقايضات النمو."
+        "شهدت المشاهد السياسية والتنظيمية العالمية اضطرابات كبيرة مع تكثيف وكالات إنفاذ القانون لتدقيقها على سلاسل الإمداد التكنولوجية الحيوية. ففي الولايات المتحدة، رفعت وزارة العدل أول قضية جنائية ضد مسؤول تنفيذي بتهمة التآمر لتهريب شرائح الذكاء الاصطناعي المتقدمة من إنتاج شركة إنفيديا عبر سنغافورة إلى الصين. ويتزامن هذا الإجراء التنظيمي مع تحذيرات متزايدة من مختبرات الذكاء الاصطناعي، بما في ذلك أنثروبيك ومايكروسوفت، بشأن قدرة النماذج المتقدمة على تحديد ثغرات أمن شبكات الإنترنت، مما دفع إلى فرض قيود استباقية على استخدام النماذج ورفع مستوى الرقابة الأمنية الوطنية.",
+        "وفي أوروبا، واجه الهيكل السياسي صدمة تاريخية مع تولي حزب البديل من أجل ألمانيا اليميني المتطرف السلطة رسمياً في ولاية ساكسونيا أنهالت، وهي المرة الأولى في حقبة ما بعد الحرب التي وصفها المستشار الألماني أولاف شولتز بنقطة تحول عميقة. وفي غضون ذلك، تتطلع الأسواق المالية إلى قرارات البنوك المركزية المرتقبة، حيث يحلل المستثمرون التغيرات المحتملة في استراتيجيات التواصل للاحتياطي الفيدرالي تحت القيادة القادمة، حتى مع محاولة متوسطات الأسهم الرئيسية -بما في ذلك مؤشر ستاندرد آند بورز 500 عند 7247 ومؤشر نازداك عند 23988- كسر سلسلة الخسائر الأخيرة.",
+        "تعكس أسواق السلع الأساسية والعملات هذه التيارات المتباينة، حيث يستقر مؤشر الدولار الأميركي عند 104.73 نقطة، بينما يحافظ الذهب في بورصة كوميكس على مستوياته بالقرب من 3793.20 دولاراً للأونصة مع تحوط المستثمرين ضد المخاطر الجيوسياسية والتضخمية المستمرة. وتجبر عملية تجزؤ سلاسل الإمداد العالمية الشركات متعددة الجنسيات على إعادة تقييم الإنفاق الرأسمالي والتعرض للتكنولوجيا عبر الحدود، مما يخلق بيئة تشغيلية أكثر انقساماً للمستثمرين العالميين."
       ],
       "key_points": [
-        "وزارة العدل توجه أول ملاحقة جنائية بشأن التحويل غير القانوني لرقائق الذكاء الاصطناعي من إنفيديا إلى الصين عبر شركة ميغاسبيد السغافورية.",
-        "حزب البديل الألماني يتولى السلطة في ساكسونيا أنهالت، مشكلاً تحولاً سياسياً تاريخياً في حقبة ما بعد الحرب العالمية الثانية لأكبر اقتصاد في أوروبا.",
-        "وزارة العمل الأمريكية تصدر قاعدة نهائية تسهل تضمين الأصول البديلة في خطط التقاعد (401k) التي يرعاها أصحاب العمل."
+        "وزارة العدل الأميركية تسجل اتهامات جنائية تاريخية بشأن التهريب غير القانوني لشرائح إنفيديا الذكية إلى الصين عبر سنغافورة.",
+        "حزب البديل الألماني يتولى السلطة في ولاية ساكسونيا أنهالت لأول مرة منذ الحرب العالمية الثانية، مما أثار قلق القادة الأوروبيين.",
+        "الأسهم الأميركية تحاول التعافي بينما يظل الذهب قوياً قرب 3793 دولاراً للأونصة وسط ضبابية اقتصادية وتنظيمية."
       ],
       "sources": [
         {
@@ -998,103 +1005,108 @@
           "url": "https://www.bbc.co.uk"
         },
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com"
         }
       ]
     },
     "market_outlook": [
       {
         "asset_class": "USD",
-        "benchmark": "مؤشر الدولار عند 104.76 نقطة (+0.11% ليوم واحد) | اليورو/الدولار 1.0862 | الدولار/الريال 3.7542",
-        "main_driver": "الطلب المستقر على الملاذ الآمن والبيانات الاقتصادية الأمريكية المرنة تبقي مؤشر الدولار ضمن نطاق محدود قرب 104.76.",
+        "benchmark": "DXY at 104.73 (+0.08%) | EUR/USD 1.0865 | USD/SAR 3.7542",
+        "main_driver": "طلب مستقر على الملاذات الآمنة موازن بتوقعات سياسة الاحتياطي الفيدرالي المرتقبة والتشتت السياسي الأوروبي.",
         "direction": "Neutral",
-        "watch_next": "بيانات التضخم الأمريكية المرتقبة وتعليقات الاحتياطي الفيدرالي.",
+        "watch_next": "مراسلات الاحتياطي الفيدرالي القادمة وإصدارات بيانات التضخم الأميركية.",
         "conviction": "Medium",
         "time_horizon": "24-72h",
-        "key_levels": "الدعم 104.50؛ المقاومة 105.20"
+        "key_levels": "الدعم 104.50، المقاومة 105.10"
       },
       {
         "asset_class": "Global Stocks",
-        "benchmark": "مؤشر إس آند بي 500 عند 7,247.44 (+0.34%) | ناسداك عند 23,985.46 (+0.67%)",
-        "main_driver": "تحاول الأسهم تعافياً تقنياً من الجلسات الأخيرة، مدعومة بعمليات الشراء المرنة لشركات التكنولوجيا الكبرى على الرغم من عناوين إنفاذ التصدير.",
+        "benchmark": "S&P 500 (^GSPC) 7,247.70 (+0.35%) | Nasdaq (^IXIC) 23,988.31 (+0.68%)",
+        "main_driver": "عمليات اقتناص الصفقات في أسهم التكنولوجيا الكبرى موازنة بالرياح المعاكسة التنظيمية وإنفاذ قيود التصدير.",
         "direction": "Bullish",
-        "watch_next": "تحديثات التوجيهات للشركات وتدفق أخبار تنظيم قطاع التكنولوجيا.",
+        "watch_next": "التطورات القانونية لقطاع التكنولوجيا وإعادة توازن المحافظ المؤسسية.",
         "conviction": "Medium",
         "time_horizon": "24-72h",
-        "key_levels": "دعم إس آند بي 500 عند 7,200؛ المقاومة 7,300"
+        "key_levels": "دعم ستاندرد آند بورز 500 عند 7200، المقاومة 7300"
       },
       {
         "asset_class": "Saudi Stocks (Tadawul)",
-        "benchmark": "صندوق مؤشر السعودية عند 35.48 دولاراً (-0.22%) | مؤشر الأسهم السعودية الرئيسي (تاسي)",
-        "main_driver": "الأسهم تتداول بحذر وسط عناوين الأخبار الجيوسياسية الإقليمية، مدعومة بسيولة محلية قوية ومحفزات المشاريع السيادية.",
-        "direction": "Neutral",
-        "watch_next": "تحديثات أرامكو التشغيلية والإفصاحات المالية السعودية للربع الرابع.",
+        "benchmark": "TASI / iShares MSCI Saudi ETF (KSA) $35.49 (-0.20%)",
+        "main_driver": "أساسيات الشركات القوية والإيرادات المالية النفطية المستدامة التي تدعم معنويات الأسهم المحلية على الرغم من الضوضاء الأمنية الإقليمية.",
+        "direction": "Bullish",
+        "watch_next": "تحديثات تداول أرامكو ومؤشرات أداء الناتج المحلي غير النفطي.",
         "conviction": "High",
         "time_horizon": "24-72h",
-        "key_levels": "مستويات الدعم الأساسية لتاسي ورسملة القطاع المصرفي"
+        "key_levels": "دعم صندوق KSA عند 35.20 دولاراً، المقاومة 36.00 دولاراً"
       },
       {
         "asset_class": "Crypto",
-        "benchmark": "البتكوين/الدولار عند 47,546.00 دولاراً (-0.74%) | الإيثريوم/الدولار عند 1,437.22 دولاراً",
-        "main_driver": "استقرار الأسعار عقب المكاسب الأخيرة، مع تعرض العملات المشفرة البديلة لعمليات جني أرباح خفيفة وسط تشديد الرقابة المؤسسية.",
+        "benchmark": "BTC-USD $47,539 (-0.32%) | ETH-USD $1,437.64 (-1.62%)",
+        "main_driver": "مرحلة تجميع في أعقاب التحركات الأخيرة لتجنب المخاطر وإعادة تسعير السيولة للاقتصاد الكلي.",
         "direction": "Neutral",
-        "watch_next": "مقاييس الرافعة المالية للمشتقات ورغبة المخاطرة الكلية.",
-        "conviction": "Medium",
+        "watch_next": "تدفقات صناديق الاستثمار المتداولة المؤسسية وشهية المخاطر العامة في أسواق الأسهم.",
+        "conviction": "Low",
         "time_horizon": "24-72h",
-        "key_levels": "دعم البتكوين 46,000 دولار؛ المقاومة 49,000 دولار"
+        "key_levels": "دعم البيتكوين 46500 دولار، المقاومة 49000 دولار"
       },
       {
         "asset_class": "Gold",
-        "benchmark": "عقود الذهب الآجلة في كومكس (GC=F) عند 3,793.40 دولاراً للأوقية (+0.23%)",
-        "main_driver": "الشراء المستمر من البنوك المركزية وتدفقات الملاذ الآمن المرتبطة بتوترات الشرق الأوسط تدعم المعدن النفيس قرب مستويات قياسية.",
+        "benchmark": "COMEX Gold Futures (GC=F) $3,793.20/oz (+0.22%)",
+        "main_driver": "المخاطر الجيوسياسية المستمرة في الشرق الأوسط وطلب تنويع البنوك المركزية الذي يدعم المعدن النفيس.",
         "direction": "Bullish",
-        "watch_next": "تطورات المخاطر الجيوسياسية ومسارات العوائد الحقيقية.",
+        "watch_next": "العناوين الجيوسياسية وحركات عوائد سندات الخزانة الأميركية.",
         "conviction": "High",
         "time_horizon": "24-72h",
-        "key_levels": "الدعم 3,750 دولاراً؛ المقاومة 3,820 دولاراً"
+        "key_levels": "الدعم 3770 دولاراً، المقاومة 3820 دولاراً"
       },
       {
         "asset_class": "Oil",
-        "benchmark": "خام برنت عند 90.18 دولاراً للبرميل (+0.32%) | خام غرب تكساس الوسيط عند 81.83 دولاراً للبرميل (+0.29%)",
-        "main_driver": "المخاطر الحركية النشطة في الشرق الأوسط، وتضييق جداول التحميل في البحر المتوسط، والارتفاع الحاد في علاوات الخام الإقليمية تدفع الأسعار بقوة فوق 90 دولاراً.",
+        "benchmark": "Brent Crude (BZ=F) $90.34/bbl (+0.50%) | WTI Crude (CL=F) $81.93/bbl (+0.42%)",
+        "main_driver": "التوترات الأمنية في الشرق الأوسط، وشح الإمدادات الفعلية، وعلاوات طلب المصافي الآسيوية.",
         "direction": "Bullish",
-        "watch_next": "بيانات امتثال أوبك بلس وتقارير الأمن البحري في البحر الأحمر.",
+        "watch_next": "بيانات التزام أوبك بلس والتطورات الأمنية الإقليمية.",
         "conviction": "High",
         "time_horizon": "24-72h",
-        "key_levels": "دعم برنت 89.00 دولاراً؛ المقاومة 92.50 دولاراً"
+        "key_levels": "دعم برنت 89.50 دولاراً، المقاومة 92.00 دولاراً"
       }
     ],
     "upcoming_catalysts": [
       {
         "timing": "Next 24h",
-        "event": "شهادة أمام الكونغرس الأمريكي بشأن ضوابط تصدير الذكاء الاصطناعي المتقدم وإنفاذ تحويل الرقائق",
-        "focus": "الأسهم العالمية / التكنولوجيا",
+        "event": "جلسات الكونغرس الأميركي بشأن قيود تصدير الذكاء الاصطناعي وإنفاذ عقوبات أشباه الموصلات",
+        "focus": "Global Stocks / Tech Sector",
         "impact": "High"
       },
       {
         "timing": "This Week",
-        "event": "تحديثات تقييم الإمدادات الشهرية لأوبك بلس وضيق السوق الفعلي",
-        "focus": "النفط / الاقتصاد الكلي الخليجي",
+        "event": "تحديثات اللجنة الوزارية المشتركة لمراقبة إنتاج أوبك بلس (JMMC) وجداول تحميل الخام الفعلي",
+        "focus": "Oil / GCC Economics",
         "impact": "High"
       },
       {
         "timing": "Upcoming Session",
-        "event": "مزادات سيولة البنوك المركزية الخليجية وبيانات حجم إعادة الشراء بين المصارف الإقليمية",
-        "focus": "الدولار / الريال / السيولة الإقليمية",
-        "impact": "Medium"
+        "event": "بيانات مؤشر أسعار المستهلكين الأميركي (CPI) وقراءات التضخم للاقتصاد الكلي",
+        "focus": "USD / Global Rates",
+        "impact": "High"
       }
     ],
     "analyst_takeaways": [
       {
-        "title": "انفصال علاوات الطاقة الفعلية عن العقود الآجلة الورقية",
-        "analysis": "بينما يتم تسعير خام برنت رسمياً قرب 90.18 دولاراً للبرميل، تعكس علاوات التسليم الفعلية في البحر المتوسط وآسيا شحاً محلياً أشد ناتجاً عن احتكاكات العبور في البحر الأحمر والمنطقة.",
-        "hidden_risk": "قد تقلل عقود المؤشرات الآجلة القياسية من تسعير صدمات مدخلات المصافي المحلية إذا واجهت خطوط الشحن في الشرق الأوسط تعطيلات غير متماثلة ومستمرة."
+        "title": "فك ارتباط الامتثال التكنولوجي وسلاسل الإمداد العالمية",
+        "analysis": "يمثل اتهام وزارة العدل التاريخي للمسؤولين التنفيذيين بشأن تهريب شرائح إنفيديا إلى الصين تحولاً لا رجعة فيه من ضوابط التصدير الإدارية إلى الإنفاذ الجنائي العدواني. وتواجه جهات الوساطة التكنولوجية عبر الوطنية في مراكز الطرف الثالث مثل سنغافورة والإمارات عمليات تدقيق امتثال مكثفة.",
+        "hidden_risk": "قد توقع العقوبات الثانوية عن غير قصد مراكز الخدمات اللوجستية الإقليمية الشرعية في حال تعذر التحقق من مصدر سلسلة الإمداد عبر التشفير."
       },
       {
-        "title": "الإنفاذ العدواني لأشباه الموصلات كمتغير للاقتصاد الكلي",
-        "analysis": "تشير لوائح الاتهام الجنائية لوزارة العدل الأمريكية ضد التنفيذيين بشأن تحويل رقائق إنفيديا إلى التعامل مع سلاسل إمداد التكنولوجيا باعتبارها مسألة أمن قومي شبيهة بتهريب الأسلحة.",
-        "hidden_risk": "قد يؤدي الإفراط في الامتثال من قبل شركات الخدمات اللوجستية الدولية إلى خنق التجارة التكنولوجية غير المقيدة والمشروعة عبر مراكز التكنولوجيا الآسيوية والشرق أوسطية عن غير قصد."
+        "title": "المرونة الهيكلية للموازنات المالية الخليجية وسط الضوضاء الجيوسياسية",
+        "analysis": "على الرغم من الأحداث الحركية التي تستهدف البنية التحتية السعودية، فإن استقرار خام برنت فوق 90 دولاراً للبرميل يضمن تمويل الإنفاق الرأسمالي لرؤية 2030 بالكامل دون اللجوء إلى أسواق الدين الدولية، مما يعزل أسعار الأصول المحلية.",
+        "hidden_risk": "تقلل الأسواق حالياً من شأن التكلفة المركبة لنفقات الدفاع الجوي المستمرة مقابل الاستقرار طويل الأجل للردع الإقليمي."
+      },
+      {
+        "title": "التشتت السياسي الأوروبي وإعادة تسعير المخاطر السيادية",
+        "analysis": "يشير صعود حزب البديل إلى السلطة في ساكسونيا أنهالت إلى تحول هيكلي في السياسة المحلية الأوروبية والذي من المرجح أن يشلل الإجماع المالي على مستوى الاتحاد الأوروبي ويفاقم الاحتكاك التنظيمي الداخلي.",
+        "hidden_risk": "قد يؤدي عدم الاستقرار السياسي في اقتصاديات أوروبا الأساسية إلى تدفقات رأس مال مفاجئة نحو أصول الملاذ الآمن المقومة بالدولار وفي الخليج."
       }
     ]
   }
