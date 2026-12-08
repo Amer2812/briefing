@@ -31,7 +31,7 @@ def build_mime_message(
 
     msg = MIMEMultipart("alternative")
     msg["Subject"] = subject
-    msg["From"] = f"Intel Briefing <{sender}>"
+    msg["From"] = f"News Briefing <{sender}>"
     msg["To"] = ", ".join(recipients)
     msg["Date"] = email.utils.formatdate(localtime=True)
     msg["Message-ID"] = email.utils.make_msgid()

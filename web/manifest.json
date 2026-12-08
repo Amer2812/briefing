@@ -1,7 +1,7 @@
 {
-  "name": "Riyadh Intel Desk",
-  "short_name": "Intel Desk",
-  "description": "Saudi Arabia, GCC & Global Markets AI Intelligence Dashboard",
+  "name": "News",
+  "short_name": "News",
+  "description": "Saudi Arabia, GCC & Global Markets Daily Briefing",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f5f2eb",

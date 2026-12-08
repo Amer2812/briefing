@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Riyadh Intel Desk — Saudi, GCC &amp; Global Markets Dashboard</title>
+  <title>News — Saudi, GCC &amp; Global Markets Briefing</title>
   <meta
     name="description"
-    content="Automated AI geopolitical and cross-asset intelligence platform tracking Saudi Arabia, GCC, Middle East, global macroeconomics, and live markets on a 3x daily Riyadh schedule."
+    content="Automated AI geopolitical and cross-asset briefing platform tracking Saudi Arabia, GCC, Middle East, global macroeconomics, and live markets on a 3x daily Riyadh schedule."
   />
   <meta name="theme-color" content="#141923" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Intel Desk" />
+  <meta name="apple-mobile-web-app-title" content="News" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,7 +19,7 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
   <!-- Sticky Top Masthead -->
@@ -27,9 +27,9 @@
     <div class="container masthead-inner">
       <div class="brand-group">
         <a href="#top" class="brand-title" id="brand-home">
-          <span class="brand-mark" aria-hidden="true">RI</span>
+          <span class="brand-mark" aria-hidden="true">N</span>
           <span class="brand-text">
-            <span class="brand-name" data-i18n="brandName">Riyadh Intel Desk</span>
+            <span class="brand-name" data-i18n="brandName">News</span>
             <span class="brand-sub" data-i18n="brandSub">Saudi · GCC · Global Markets</span>
           </span>
         </a>
@@ -131,7 +131,7 @@
           <span class="kicker" id="edition-kicker">LOADING EDITION</span>
           <span class="mono-meta" id="edition-timestamps">--</span>
         </div>
-        <h1 class="hero-title" id="edition-title">Intelligence Briefing</h1>
+        <h1 class="hero-title" id="edition-title">Briefing</h1>
         <p class="hero-summary" id="executive-summary">Loading synthesized briefing…</p>
 
         <!-- What Changed Since Last Briefing -->
@@ -186,7 +186,7 @@
       <div class="section-header">
         <div>
           <div class="kicker" data-i18n="articlesKicker">IN-DEPTH ANALYSIS</div>
-          <h2 class="section-title" data-i18n="articlesTitle">Regional &amp; Global Intelligence Articles</h2>
+          <h2 class="section-title" data-i18n="articlesTitle">Regional &amp; Global Briefing Articles</h2>
         </div>
         <div class="filter-bar" role="group" aria-label="Article layout view">
           <button type="button" class="filter-btn active" data-article-view="split" data-i18n="viewSplit">Side by Side</button>
@@ -266,7 +266,7 @@
     <section class="section-block" id="wire">
       <div class="section-header">
         <div>
-          <div class="kicker" data-i18n="wireKicker">SOURCE INTELLIGENCE</div>
+          <div class="kicker" data-i18n="wireKicker">LIVE SOURCES</div>
           <h2 class="section-title" data-i18n="wireTitle">Live News Wire Explorer</h2>
         </div>
         <div class="filter-bar" role="group" aria-label="Filter raw wire region">
@@ -298,7 +298,7 @@
 
   <!-- Pinned / Saved Items Slide-Over Drawer -->
   <div class="drawer-backdrop" id="pins-backdrop" hidden></div>
-  <aside class="pins-drawer" id="pins-drawer" aria-label="Saved intelligence items" hidden>
+  <aside class="pins-drawer" id="pins-drawer" aria-label="Saved items" hidden>
     <div class="drawer-head">
       <div>
         <div class="kicker" data-i18n="drawerKicker">PERSONAL BRIEF</div>
@@ -316,6 +316,6 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="./app.js?v=3" defer></script>
+  <script src="./app.js?v=4" defer></script>
 </body>
 </html>

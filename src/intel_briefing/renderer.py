@@ -32,7 +32,7 @@ def _safe_url(url: str) -> str:
 
 def render_subject(report: BriefingReport) -> str:
     """Build a crisp, scan-friendly email subject line anchored in Riyadh time."""
-    return f"Intel Briefing · {report.edition} — {report.generated_at_riyadh}"
+    return f"Briefing · {report.edition} — {report.generated_at_riyadh}"
 
 
 def _urgency_colors(urgency: str) -> tuple[str, str, str]:
@@ -287,7 +287,7 @@ def render_html(report: BriefingReport) -> str:
           <tr>
             <td style="background-color:#0F172A;padding:24px 28px;border-bottom:4px solid #D97706;">
               <div style="font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#FBBF24;">
-                INTELLIGENCE BRIEFING · SAUDI / GCC &amp; GLOBAL MARKETS
+                BRIEFING · SAUDI / GCC &amp; GLOBAL MARKETS
               </div>
               <h1 style="margin:6px 0 6px 0;font-size:24px;font-weight:800;color:#FFFFFF;line-height:1.25;">
                 {_esc(report.edition)}
@@ -398,7 +398,7 @@ def _render_article_text(article: BriefingArticle) -> str:
 def render_plain_text(report: BriefingReport) -> str:
     """Render a clean, readable plain-text version of the briefing."""
     lines: list[str] = [
-        f"INTELLIGENCE BRIEFING — {report.edition.upper()}",
+        f"BRIEFING — {report.edition.upper()}",
         f"Riyadh: {report.generated_at_riyadh} | UTC: {report.generated_at_utc}",
         "=" * 72,
         "",

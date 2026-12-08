@@ -1,4 +1,4 @@
-name: Intelligence Briefing
+name: Briefing
 
 on:
   schedule:
@@ -33,7 +33,7 @@ concurrency:
 
 jobs:
   briefing:
-    name: Generate & Publish Intelligence Briefing
+    name: Generate & Publish Briefing
     runs-on: ubuntu-latest
     timeout-minutes: 10
 

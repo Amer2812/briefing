@@ -9,8 +9,8 @@
 
   const I18N = {
     en: {
-      pageTitle: "Riyadh Intel Desk — Saudi, GCC & Global Markets Dashboard",
-      brandName: "Riyadh Intel Desk",
+      pageTitle: "News — Saudi, GCC & Global Markets Briefing",
+      brandName: "News",
       brandSub: "Saudi · GCC · Global Markets",
       langToggle: "العربية",
       savedBtn: "Saved",
@@ -36,7 +36,7 @@
       filterHigh: "High",
       filterElevated: "Elevated",
       articlesKicker: "IN-DEPTH ANALYSIS",
-      articlesTitle: "Regional & Global Intelligence Articles",
+      articlesTitle: "Regional & Global Briefing Articles",
       viewSplit: "Side by Side",
       viewRegional: "Article 1: Saudi/GCC/ME",
       viewGlobal: "Article 2: Global",
@@ -52,7 +52,7 @@
       catalystsKicker: "LOOKAHEAD · 24–72H",
       catalystsTitle: "Upcoming Catalyst Calendar",
       archiveTitle: "Recent Briefing Archive",
-      wireKicker: "SOURCE INTELLIGENCE",
+      wireKicker: "LIVE SOURCES",
       wireTitle: "Live News Wire Explorer",
       wireRegional: "Saudi / GCC / ME",
       wireGlobal: "Global Wire",
@@ -114,8 +114,8 @@
       noArNotice: "Arabic translation is not available for this older archived edition; showing English.",
     },
     ar: {
-      pageTitle: "مكتب الرياض الاستخباراتي — لوحة السعودية والخليج والأسواق العالمية",
-      brandName: "مكتب الرياض الاستخباراتي",
+      pageTitle: "الأخبار — نشرة السعودية والخليج والأسواق العالمية",
+      brandName: "الأخبار",
       brandSub: "السعودية · الخليج · الأسواق العالمية",
       langToggle: "EN",
       savedBtn: "المحفوظات",
@@ -561,7 +561,7 @@
     const r = activeReport();
     if (!r) return;
 
-    const editionName = r.edition || "Intelligence Briefing";
+    const editionName = r.edition || "Briefing";
     $("edition-kicker").textContent =
       state.lang === "ar"
         ? `${editionName} · توقيت الرياض`
