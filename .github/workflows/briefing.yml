@@ -101,7 +101,7 @@ jobs:
   deploy-pages:
     name: Deploy Dashboard to GitHub Pages
     needs: briefing
-    if: ${{ inputs.dry_run != true }}
+    if: ${{ inputs.dry_run != true && github.event.repository.private == false }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

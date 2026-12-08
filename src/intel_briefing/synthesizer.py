@@ -33,6 +33,7 @@ OPENAI_API_URL = "https://api.openai.com/v1/chat/completions"
 
 GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
     "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest",
     "gemini-flash-latest",
     "gemini-2.5-flash",
 )
@@ -415,7 +416,8 @@ def _call_gemini(
         generation_config["responseMimeType"] = "application/json"
 
     LOGGER.info("Calling Gemini model=%s (google_search=%s)", model, use_grounding)
-    response = post_json(url, payload, headers=headers, timeout=timeout, retries=2)
+    retry_count = 0 if use_grounding else 4
+    response = post_json(url, payload, headers=headers, timeout=timeout, retries=retry_count)
     raw_text, grounding_sources = _extract_gemini_text_and_grounding(response)
     data = extract_json_object(raw_text)
     label = f"Gemini {model} (Google Search grounding)" if use_grounding else f"Gemini {model}"
