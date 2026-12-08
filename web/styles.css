@@ -1747,9 +1747,231 @@ kbd {
   left: 22px;
 }
 
+/* Top 3-Minute Voice Briefing Player */
+.audio-bar {
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  background-color: var(--bg-surface);
+}
+
+.audio-main-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: center;
+}
+
+.audio-transport {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.audio-play-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  border: none;
+  background-color: var(--ink-primary);
+  color: var(--bg-surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.audio-play-btn:hover {
+  background-color: var(--accent-editorial);
+  color: #ffffff;
+}
+
+.audio-play-btn:active {
+  transform: scale(0.96);
+}
+
+.audio-play-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.audio-mini-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-subtle);
+  color: var(--ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.audio-mini-btn:hover {
+  background-color: var(--bg-inset);
+  color: var(--ink-primary);
+}
+
+.audio-mini-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.audio-center {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.audio-meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.audio-kicker-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.audio-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+
+.audio-eq span {
+  width: 3px;
+  border-radius: 2px;
+  background-color: var(--accent-editorial);
+  animation: eqPulse 0.9s ease-in-out infinite;
+}
+
+.audio-eq span:nth-child(1) {
+  height: 6px;
+  animation-delay: 0s;
+}
+
+.audio-eq span:nth-child(2) {
+  height: 12px;
+  animation-delay: 0.2s;
+}
+
+.audio-eq span:nth-child(3) {
+  height: 8px;
+  animation-delay: 0.4s;
+}
+
+@keyframes eqPulse {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.audio-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--bg-inset);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.audio-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background-color: var(--accent-editorial);
+  transition: width 0.25s ease;
+}
+
+.audio-caption {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.audio-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.audio-tool-btn {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.audio-voice-select {
+  max-width: 155px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  font-size: 12px;
+}
+
+.audio-transcript {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-hairline);
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  line-height: 1.78;
+  color: var(--ink-secondary);
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.audio-sentence {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 1px 3px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.audio-sentence:hover {
+  background-color: var(--bg-inset);
+}
+
+.audio-sentence.active {
+  background-color: var(--accent-editorial-soft);
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+[dir="rtl"] .audio-mini-btn svg {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 960px) {
+  .audio-main-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .audio-caption {
+    white-space: normal;
+  }
+  .audio-voice-select {
+    max-width: 145px;
+  }
+}
+
 /* Print / PDF Stylesheet */
 @media print {
   .masthead,
+  .audio-bar,
   .filter-bar,
   .pin-btn,
   .pins-drawer,

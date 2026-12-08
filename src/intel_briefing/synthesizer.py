@@ -115,6 +115,7 @@ Use Google Search grounding (if enabled) to verify breaking developments from th
 Return a single JSON object with EXACTLY this structure:
 {{
   "executive_summary": "2-3 crisp sentences capturing the dominant geopolitical, Saudi/GCC, and cross-asset macro regime right now.",
+  "audio_script": "A natural, radio-anchor spoken news briefing lasting 2 to 3 minutes maximum (STRICTLY 240 to 360 words). Open warmly with the edition time in Riyadh, smoothly narrate the biggest urgent alerts, key Saudi/GCC and global events, a crisp cross-asset market wrap (Dollar, global and Saudi stocks, crypto, gold, oil), and the #1 risk to watch next. Write purely for spoken audio: conversational yet authoritative sentences, zero markdown, zero bullet points, zero raw tickers like ^GSPC or URLs.",
   "risk_radar": {{
     "overall_score": 58,
     "regime_label": "Short 2-4 word regime label (e.g., Risk-Off Caution, Selective Risk-On, Geopolitical Stress, Macro Equilibrium)",
@@ -701,6 +702,9 @@ def build_report_from_payload(
         else []
     )
 
+    raw_audio = str(payload.get("audio_script") or "").strip()
+    audio_script = _cap_audio_script(raw_audio, max_words=390)
+
     return BriefingReport(
         edition=edition,
         edition_id=build_edition_id(generated_at_utc, edition),
@@ -721,7 +725,22 @@ def build_report_from_payload(
         raw_market_quotes=raw_market_quotes,
         raw_regional_news=list(raw_regional_news or []),
         raw_global_news=list(raw_global_news or []),
+        audio_script=audio_script,
     )
+
+
+def _cap_audio_script(text: str, *, max_words: int = 390) -> str:
+    """Keep spoken anchor summary clean and strictly within a 3-minute budget."""
+    cleaned = re.sub(r"[*_`#]+", "", text or "")
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    words = cleaned.split()
+    if len(words) <= max_words:
+        return cleaned
+    truncated = " ".join(words[:max_words])
+    last_end = max(truncated.rfind("."), truncated.rfind("؟"), truncated.rfind("!"))
+    if last_end > len(truncated) // 2:
+        return truncated[: last_end + 1].strip()
+    return truncated.rstrip(",;:") + "."
 
 
 def _gemini_model_candidates(primary_model: str) -> list[str]:
@@ -852,6 +871,7 @@ STRICT RULES:
 2. Translate all human-readable prose fields into sharp, idiomatic Arabic:
    - edition (e.g., "النشرة الصباحية", "نشرة منتصف اليوم", "النشرة المسائية")
    - executive_summary, what_changed
+   - audio_script (natural Arabic radio-anchor spoken summary under 3 minutes, ~220-320 words, written smoothly for spoken voice with zero markdown or raw symbols)
    - risk_radar.regime_label, risk_radar.summary, risk_radar.dimensions[].label, risk_radar.dimensions[].rationale
    - saudi_gcc_pulse (all 4 fields)
    - urgent_alerts[].headline, summary, impact, source_name
@@ -875,6 +895,7 @@ def _extract_translatable_subset(report: BriefingReport) -> dict[str, Any]:
     keys = (
         "edition",
         "executive_summary",
+        "audio_script",
         "risk_radar",
         "saudi_gcc_pulse",
         "what_changed",

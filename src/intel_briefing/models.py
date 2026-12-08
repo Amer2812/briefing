@@ -180,6 +180,7 @@ class BriefingReport:
     raw_market_quotes: list[MarketQuote] = field(default_factory=list)
     raw_regional_news: list[NewsItem] = field(default_factory=list)
     raw_global_news: list[NewsItem] = field(default_factory=list)
+    audio_script: str = ""
     ar: dict[str, Any] | None = None
 
     def to_dict(self) -> dict[str, Any]:
