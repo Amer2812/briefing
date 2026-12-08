@@ -19,7 +19,7 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=5" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
 </head>
 <body>
   <!-- Sticky Top Masthead -->
@@ -102,7 +102,6 @@
     <!-- Section Jump Nav -->
     <nav class="section-nav" aria-label="Dashboard sections">
       <div class="container section-nav-inner">
-        <a href="#audio-briefing" class="nav-link" data-i18n="navAudio">Voice Summary</a>
         <a href="#overview" class="nav-link" data-i18n="navOverview">Overview &amp; Risk</a>
         <a href="#alerts" class="nav-link" data-i18n="navAlerts">Top 5 Alerts</a>
         <a href="#articles" class="nav-link" data-i18n="navArticles">Deep Dives</a>
@@ -124,65 +123,6 @@
   <main class="container main-content" id="top">
     <!-- Loading / Error Banner -->
     <div id="status-banner" class="status-banner" hidden></div>
-
-    <!-- Top 3-Minute Voice Briefing Player -->
-    <section class="sheet audio-bar" id="audio-briefing" aria-label="Voice news summary">
-      <div class="audio-main-row">
-        <div class="audio-transport">
-          <button type="button" id="audio-play-btn" class="audio-play-btn" aria-label="Play voice briefing">
-            <svg id="audio-icon-play" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path d="M6.2 4.3a1 1 0 0 1 1.5-.86l8.6 5.2a1 1 0 0 1 0 1.72l-8.6 5.2a1 1 0 0 1-1.5-.86V4.3Z"/>
-            </svg>
-            <svg id="audio-icon-pause" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" hidden>
-              <rect x="5" y="4" width="3.5" height="12" rx="1"/>
-              <rect x="11.5" y="4" width="3.5" height="12" rx="1"/>
-            </svg>
-          </button>
-          <button type="button" id="audio-prev-btn" class="audio-mini-btn" title="Previous sentence" aria-label="Previous sentence">
-            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M5.5 5v10M14.5 5.5 8.5 10l6 4.5V5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <button type="button" id="audio-next-btn" class="audio-mini-btn" title="Next sentence" aria-label="Next sentence">
-            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M14.5 5v10M5.5 5.5l6 4.5-6 4.5V5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <button type="button" id="audio-stop-btn" class="audio-mini-btn" title="Stop audio" aria-label="Stop audio">
-            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <rect x="5.5" y="5.5" width="9" height="9" rx="1.5"/>
-            </svg>
-          </button>
-        </div>
-
-        <div class="audio-center">
-          <div class="audio-meta-top">
-            <span class="audio-kicker-wrap">
-              <span class="kicker" data-i18n="audioKicker">VOICE SUMMARY · MAX 3 MIN</span>
-              <span class="audio-eq" id="audio-eq" aria-hidden="true" hidden>
-                <span></span><span></span><span></span>
-              </span>
-            </span>
-            <span class="mono-meta" id="audio-time-readout">0:00 / ~2:30</span>
-          </div>
-          <div class="audio-progress-track" id="audio-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-            <div class="audio-progress-fill" id="audio-progress-fill" style="width:0%"></div>
-          </div>
-          <div class="audio-caption" id="audio-caption">Press Play to listen to a concise audio summary of today's briefing.</div>
-        </div>
-
-        <div class="audio-tools">
-          <button type="button" id="audio-speed-btn" class="icon-btn audio-tool-btn" title="Playback speed">1.0×</button>
-          <label class="audio-voice-wrap" for="audio-voice-select">
-            <span class="sr-only">Voice</span>
-            <select id="audio-voice-select" class="control-select audio-voice-select" title="Select voice"></select>
-          </label>
-          <button type="button" id="audio-transcript-btn" class="icon-btn audio-tool-btn" data-i18n="audioTranscriptBtn">Transcript</button>
-        </div>
-      </div>
-
-      <div class="audio-transcript" id="audio-transcript" hidden></div>
-    </section>
 
     <!-- Hero: Executive Overview + AI Risk Radar -->
     <section class="hero-grid" id="overview">
@@ -376,6 +316,6 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="./app.js?v=5" defer></script>
+  <script src="./app.js?v=6" defer></script>
 </body>
 </html>
