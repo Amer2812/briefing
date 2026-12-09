@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "09 Dec 2026, 01:12 AST",
-  "updated_at_utc": "2026-12-08 22:12 UTC",
-  "total_editions": 5,
+  "updated_at_riyadh": "09 Dec 2026, 21:41 AST",
+  "updated_at_utc": "2026-12-09 18:41 UTC",
+  "total_editions": 6,
   "editions": [
+    {
+      "edition_id": "2026-12-09-1841-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "09 Dec 2026, 21:41 AST",
+      "generated_at_utc": "2026-12-09 18:41 UTC",
+      "executive_summary": "Brent crude traded lower at $89.81/bbl following retaliatory strikes by the Saudi-led coalition against Houthi positions after infrastructure was targeted in Riyadh. Meanwhile, global markets braced for the Federal Reserve's final rate decision of the year, with DXY holding steady near 104.77 and Bitcoin surging past $50,000.",
+      "top_headline": "Saudi-Led Coalition Launches Retaliatory Strikes After Houthi Missile Hits Riyadh Skyscraper",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Rate Watch",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-09-1841-evening.json"
+    },
     {
       "edition_id": "2026-12-08-2212-morning",
       "edition": "Morning Edition",
