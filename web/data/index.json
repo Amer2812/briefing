@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "09 Dec 2026, 21:41 AST",
-  "updated_at_utc": "2026-12-09 18:41 UTC",
-  "total_editions": 6,
+  "updated_at_riyadh": "10 Dec 2026, 23:33 AST",
+  "updated_at_utc": "2026-12-10 20:33 UTC",
+  "total_editions": 7,
   "editions": [
+    {
+      "edition_id": "2026-12-10-2033-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "10 Dec 2026, 23:33 AST",
+      "generated_at_utc": "2026-12-10 20:33 UTC",
+      "executive_summary": "Global financial markets reeled under a severe risk-off sell-off as the US Dollar Index surged to 105.69 and Wall Street plummeted amid sticky inflation and intensifying AI sector jitters. Simultaneously, Middle East tensions remained elevated following recent retaliatory strikes and regional security incidents, while Brent crude held steady near $90.00/bbl.",
+      "top_headline": "US State Department Reaffirms Defense Commitments to Saudi Arabia Following Riyadh Attack",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Risk-Off",
+      "critical_alerts": 1,
+      "bullish_markets": 2,
+      "bearish_markets": 3,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-10-2033-evening.json"
+    },
     {
       "edition_id": "2026-12-09-1841-evening",
       "edition": "Evening Edition",
