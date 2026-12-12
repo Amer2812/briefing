@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "10 Dec 2026, 23:33 AST",
-  "updated_at_utc": "2026-12-10 20:33 UTC",
-  "total_editions": 7,
+  "updated_at_riyadh": "12 Dec 2026, 23:23 AST",
+  "updated_at_utc": "2026-12-12 20:23 UTC",
+  "total_editions": 8,
   "editions": [
+    {
+      "edition_id": "2026-12-12-2023-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "12 Dec 2026, 23:23 AST",
+      "generated_at_utc": "2026-12-12 20:23 UTC",
+      "executive_summary": "Global financial markets navigate heightened growth and bank-stock jitters while the US Dollar Index holds firm at 105.49, even as Trump avoids a government shutdown with a three-month stopgap spending bill. Concurrently, Middle East security remains under severe strain following Houthi drone interceptions over Saudi Arabia and Aden, alongside complex regional diplomatic shifts under Israel's new leadership.",
+      "top_headline": "Houthi Drones Fired Toward Saudi Arabia and Aden Intercepted",
+      "risk_score": 58,
+      "regime_label": "Geopolitical Stress & Macro Caution",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-12-2023-evening.json"
+    },
     {
       "edition_id": "2026-12-10-2033-evening",
       "edition": "Evening Edition",
