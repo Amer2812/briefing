@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "12 Dec 2026, 23:23 AST",
-  "updated_at_utc": "2026-12-12 20:23 UTC",
-  "total_editions": 8,
+  "updated_at_riyadh": "13 Dec 2026, 22:42 AST",
+  "updated_at_utc": "2026-12-13 19:42 UTC",
+  "total_editions": 9,
   "editions": [
+    {
+      "edition_id": "2026-12-13-1942-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "13 Dec 2026, 22:42 AST",
+      "generated_at_utc": "2026-12-13 19:42 UTC",
+      "executive_summary": "Global financial markets navigate persistent growth concerns and geopolitical stress as the US Dollar Index holds firm at 105.49, even as severe Middle East security flare-ups challenge regional stability. Simultaneous security escalations in the Gulf, including intercepted Houthi drones over Riyadh and reports of tanker incidents in the Strait of Hormuz, heighten risk premia across energy and asset classes.",
+      "top_headline": "Houthi Drone Intercepted Over Riyadh Amid Renewed Regional Volatility",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Caution",
+      "critical_alerts": 2,
+      "bullish_markets": 4,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-13-1942-evening.json"
+    },
     {
       "edition_id": "2026-12-12-2023-evening",
       "edition": "Evening Edition",
