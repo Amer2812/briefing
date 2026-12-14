@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "13 Dec 2026, 22:42 AST",
-  "updated_at_utc": "2026-12-13 19:42 UTC",
-  "total_editions": 9,
+  "updated_at_riyadh": "15 Dec 2026, 00:57 AST",
+  "updated_at_utc": "2026-12-14 21:57 UTC",
+  "total_editions": 10,
   "editions": [
+    {
+      "edition_id": "2026-12-14-2157-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "15 Dec 2026, 00:57 AST",
+      "generated_at_utc": "2026-12-14 21:57 UTC",
+      "executive_summary": "Global financial markets face mounting downward pressure as equity indices retreat amid persistent growth concerns and strengthening US dollar momentum. Simultaneously, acute security escalations in the Gulf—highlighted by intercepted drone threats over Riyadh and reported tanker incidents in the Strait of Hormuz—keep energy risk premia elevated.",
+      "top_headline": "Iran Claims Four Tankers Ablaze in Strait of Hormuz After Striking Mines",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Risk-Off",
+      "critical_alerts": 2,
+      "bullish_markets": 2,
+      "bearish_markets": 2,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-14-2157-morning.json"
+    },
     {
       "edition_id": "2026-12-13-1942-evening",
       "edition": "Evening Edition",
