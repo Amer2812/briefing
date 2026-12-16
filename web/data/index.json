@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "16 Dec 2026, 03:54 AST",
-  "updated_at_utc": "2026-12-16 00:54 UTC",
-  "total_editions": 11,
+  "updated_at_riyadh": "16 Dec 2026, 18:47 AST",
+  "updated_at_utc": "2026-12-16 15:47 UTC",
+  "total_editions": 12,
   "editions": [
+    {
+      "edition_id": "2026-12-16-1547-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "16 Dec 2026, 18:47 AST",
+      "generated_at_utc": "2026-12-16 15:47 UTC",
+      "executive_summary": "Saudi Arabia continues to demonstrate strategic institutional execution with the Public Investment Fund (PIF) orchestrating a landmark consolidation of Electronic Arts and Savvy Games Group, even as elevated regional hostilities persist following repeated Houthi missile interceptions over Riyadh airspace. Brent crude has pushed aggressively higher to $85.40/bbl (+2.68%) on heightened Gulf maritime and transit risk premia, providing substantial fiscal cushion to the Kingdom. Meanwhile, cross-asset macro dynamics show extreme divergence, as a resilient US Dollar Index (106.40) and rebounding US equities contrast sharply with steep liquidations across crypto assets and a sharp 2.4% pullback in gold.",
+      "top_headline": "Saudi Air Defenses Intercept Houthi Cruise Missile Targeting Riyadh Airspace",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Dollar Squeeze",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-flash-latest",
+      "path": "history/2026-12-16-1547-evening.json"
+    },
     {
       "edition_id": "2026-12-16-0054-morning",
       "edition": "Morning Edition",
