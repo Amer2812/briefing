@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "16 Dec 2026, 18:47 AST",
-  "updated_at_utc": "2026-12-16 15:47 UTC",
-  "total_editions": 12,
+  "updated_at_riyadh": "17 Dec 2026, 02:19 AST",
+  "updated_at_utc": "2026-12-16 23:19 UTC",
+  "total_editions": 13,
   "editions": [
+    {
+      "edition_id": "2026-12-16-2319-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "17 Dec 2026, 02:19 AST",
+      "generated_at_utc": "2026-12-16 23:19 UTC",
+      "executive_summary": "Brent crude extends its aggressive rally past $86.50/bbl on heightened Middle East maritime transit risks and a surprise US crude draw, bolstering fiscal cushions for the Kingdom even as regional security remains elevated following a deadly Israeli artillery strike on UN peacekeepers in Syria. Meanwhile, cross-asset sentiment shows a divergence as global equities rebound—led by the S&P 500 near 6,974 and Nasdaq near 23,448—while the US Dollar Index holds firm at 106.59 and crypto assets experience sustained liquidations.",
+      "top_headline": "Israeli Artillery Fire Kills Four UN Peacekeepers in Southern Syria",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Energy Volatility",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-16-2319-morning.json"
+    },
     {
       "edition_id": "2026-12-16-1547-evening",
       "edition": "Evening Edition",
