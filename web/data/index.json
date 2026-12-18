@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "18 Dec 2026, 19:37 AST",
-  "updated_at_utc": "2026-12-18 16:37 UTC",
-  "total_editions": 16,
+  "updated_at_riyadh": "18 Dec 2026, 23:55 AST",
+  "updated_at_utc": "2026-12-18 20:55 UTC",
+  "total_editions": 17,
   "editions": [
+    {
+      "edition_id": "2026-12-18-2055-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "18 Dec 2026, 23:55 AST",
+      "generated_at_utc": "2026-12-18 20:55 UTC",
+      "executive_summary": "Brent crude holds above $90/bbl supported by ongoing Middle East tanker attacks and fresh U.S. sanctions targeting Iranian energy trade, reinforcing fiscal buffers for the Kingdom while lifting the DXY index. Meanwhile, global equities extend their risk-on streak led by Nasdaq gains, even as central banks grapple with divergent interest rate trajectories heading into 2027.",
+      "top_headline": "Brent Futures Hold Above $90/bbl Amid Gulf Tanker Attacks and New U.S. Sanctions",
+      "risk_score": 58,
+      "regime_label": "Geopolitical Stress & Selective Risk-On",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-18-2055-evening.json"
+    },
     {
       "edition_id": "2026-12-18-1637-evening",
       "edition": "Evening Edition",
