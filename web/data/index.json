@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "17 Dec 2026, 23:55 AST",
-  "updated_at_utc": "2026-12-17 20:55 UTC",
-  "total_editions": 15,
+  "updated_at_riyadh": "18 Dec 2026, 19:37 AST",
+  "updated_at_utc": "2026-12-18 16:37 UTC",
+  "total_editions": 16,
   "editions": [
+    {
+      "edition_id": "2026-12-18-1637-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "18 Dec 2026, 19:37 AST",
+      "generated_at_utc": "2026-12-18 16:37 UTC",
+      "executive_summary": "Brent crude has crossed the $90/bbl threshold following escalating Middle East tanker attacks and Houthi claims of strikes on Saudi infrastructure, bolstering regional fiscal buffers while driving safety flows into the US dollar. Concurrently, global risk assets continue to extend gains—led by strong showings in the S&P 500 and Nasdaq—even as central bankers signal that AI-driven economic demand may keep interest rates elevated.",
+      "top_headline": "Brent Futures Breach $90/bbl as Gulf Tanker Attacks Intensify",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Selective Risk-On",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-18-1637-evening.json"
+    },
     {
       "edition_id": "2026-12-17-2055-evening",
       "edition": "Evening Edition",
