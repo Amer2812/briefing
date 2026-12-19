@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "19 Dec 2026, 13:27 AST",
-  "updated_at_utc": "2026-12-19 10:27 UTC",
-  "total_editions": 18,
+  "updated_at_riyadh": "19 Dec 2026, 18:40 AST",
+  "updated_at_utc": "2026-12-19 15:40 UTC",
+  "total_editions": 19,
   "editions": [
+    {
+      "edition_id": "2026-12-19-1540-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "19 Dec 2026, 18:40 AST",
+      "generated_at_utc": "2026-12-19 15:40 UTC",
+      "executive_summary": "Brent crude holds firm at $90.02/bbl amid persistent Houthi claims targeting Saudi energy infrastructure, while global equities extend a resilient year-end tech-led rally. Concurrently, heightened tensions surrounding maritime choke points and IRGC scrutiny of ship-to-ship crude transfers reinforce elevated geopolitical risk premiums across Middle Eastern logistics and energy corridors.",
+      "top_headline": "Yemeni Houthis Claim Multiple Missile Strikes on Jazan Power Facilities",
+      "risk_score": 58,
+      "regime_label": "Geopolitical & Macro Stress",
+      "critical_alerts": 1,
+      "bullish_markets": 5,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-19-1540-evening.json"
+    },
     {
       "edition_id": "2026-12-19-1027-midday",
       "edition": "Midday Edition",
