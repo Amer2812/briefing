@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "19 Dec 2026, 18:40 AST",
-  "updated_at_utc": "2026-12-19 15:40 UTC",
-  "total_editions": 19,
+  "updated_at_riyadh": "19 Dec 2026, 23:00 AST",
+  "updated_at_utc": "2026-12-19 20:00 UTC",
+  "total_editions": 20,
   "editions": [
+    {
+      "edition_id": "2026-12-19-2000-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "19 Dec 2026, 23:00 AST",
+      "generated_at_utc": "2026-12-19 20:00 UTC",
+      "executive_summary": "Brent crude holds firm at $90.02/bbl and WTI at $81.60/bbl as Houthi strikes target power facilities in Saudi Arabia's Jazan region alongside escalating shipping attacks in Middle Eastern waterways. Meanwhile, global equities extend their resilient year-end tech-led rally and gold futures consolidate at $3,675.10/oz amid heightened geopolitical friction across Europe and the Middle East.",
+      "top_headline": "Houthis Claim Strikes on Power Stations in Saudi Arabia's Jazan Region",
+      "risk_score": 64,
+      "regime_label": "Geopolitical Stress & Oil Firmness",
+      "critical_alerts": 1,
+      "bullish_markets": 5,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-19-2000-evening.json"
+    },
     {
       "edition_id": "2026-12-19-1540-evening",
       "edition": "Evening Edition",
