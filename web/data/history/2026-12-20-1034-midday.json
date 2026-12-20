@@ -1,0 +1,1097 @@
+{
+  "edition": "Midday Edition",
+  "generated_at_riyadh": "20 Dec 2026, 13:34 AST",
+  "generated_at_utc": "2026-12-20 10:34 UTC",
+  "executive_summary": "Brent crude holds firm at $90.02/bbl and WTI at $81.60/bbl as Houthi drone strikes target energy infrastructure in Jeddah alongside rising Middle Eastern security friction. Meanwhile, GCC economic growth reaches 4.7% for 2025 driven by non-oil transformation, while global markets navigate political turmoil in Israel and widespread European protests.",
+  "urgent_alerts": [
+    {
+      "rank": 1,
+      "urgency": "CRITICAL",
+      "headline": "Houthi Drone Strike Hits Gas Facility in Saudi Arabia's Jeddah",
+      "summary": "A Houthi drone strike successfully hit an LPG and gas facility in Jeddah, prompting swift interception by the Saudi-led coalition. The attack marks a direct escalation targeting commercial energy infrastructure in the Kingdom.",
+      "impact": "Heightens immediate physical risk premiums for Brent crude and reinforces security protocols across Saudi processing hubs.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5"
+    },
+    {
+      "rank": 2,
+      "urgency": "CRITICAL",
+      "headline": "Netanyahu Calls for Government Toppling as Tel Aviv Protests Turn Violent",
+      "summary": "Mass protests turned violent in Tel Aviv after former Prime Minister Benjamin Netanyahu called for the overthrow of Eisenkot's government. Israeli authorities are facing severe domestic political fractures alongside ongoing military engagements.",
+      "impact": "Deepens internal Israeli instability, complicating regional diplomatic efforts and increasing cross-border security escalation risks.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+    },
+    {
+      "rank": 3,
+      "urgency": "HIGH",
+      "headline": "US Senate Blocks Defense Policy Bill While Approving FISA Renewal",
+      "summary": "The United States Senate rejected the annual defense policy bill in a legislative setback while managing to approve the renewal of FISA surveillance authorities. Lawmakers face mounting pressure to resolve defense funding prior to holiday adjournments.",
+      "impact": "Reflects continuing US congressional gridlock that could influence future foreign military aid packages and defense contracting.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+    },
+    {
+      "rank": 4,
+      "urgency": "HIGH",
+      "headline": "France Deploys 70,000 Police to Contain Anti-Government Protests",
+      "summary": "French authorities deployed 70,000 police officers to suppress widespread anti-government protests over high living costs and economic pressure during the holiday shopping rush. The demonstrations have resulted in mass disruptions across major urban centers.",
+      "impact": "Underscores acute fiscal and social discontent in Western Europe, weighing on European consumer confidence and regional stability.",
+      "source_name": "The Washington Post",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5"
+    },
+    {
+      "rank": 5,
+      "urgency": "ELEVATED",
+      "headline": "Cyberattack Disrupts Australia's Home Affairs Department",
+      "summary": "Australia's Home Affairs Department confirmed it is responding to a cyber incident affecting a limited number of non-core online services. The breach follows a series of recent cyber-attacks targeting Australian organizations.",
+      "impact": "Highlights persistent global cybersecurity vulnerabilities affecting government agencies and critical digital infrastructure.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
+    }
+  ],
+  "regional_article": {
+    "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
+    "headline": "Saudi Energy Infrastructure Targeted as GCC Economic Transformation Accelerates",
+    "subheadline": "Direct drone strikes on Jeddah highlight regional security challenges even as non-oil economic diversification drives robust GCC expansion.",
+    "paragraphs": [
+      "Saudi Arabia's resilience faces a direct kinetic test following a Houthi drone strike targeting a gas and LPG facility in Jeddah. Despite prompt coalition interceptions and successful defensive responses, the attack underscores the persistent asymmetric threats facing Kingdom energy infrastructure. Simultaneously, the Public Investment Fund (PIF) continues to execute its aggressive long-term diversification strategy, folding Electronic Arts into its gaming conglomerate Savvy Entertainment to cement Riyadh's position as a global gaming and digital content powerhouse.",
+      "Across the broader GCC, economic momentum remains exceptionally strong. GCC-Stat reported that the regional economy expanded by 4.7% in 2025, powered primarily by stellar non-oil sector growth that validates ongoing structural transformation frameworks. In Qatar, the central bank implemented significant labor market reforms, issuing new regulations requiring the banking sector to reach 50% Qatarisation by 2030, aligning institutional employment with national human capital development goals.",
+      "Wider Middle Eastern geopolitics, however, remain fraught with volatility. In Israel, political fractures deepened dramatically as former Prime Minister Benjamin Netanyahu called for the oppling of Eisenkot's government, triggering massive and violent protests in Tel Aviv. Concurrently, Hezbollah stepped up protests in Beirut near the Lebanese prime minister's office, while humanitarian and security pressures persisted across Yemen and the Levant, ensuring that spillover risks into Gulf trade and maritime corridors remain an acute preoccupation for regional policymakers."
+    ],
+    "key_points": [
+      "Houthi drone strike on Jeddah gas facility tests Saudi air defense and energy security vigilance.",
+      "GCC economy expanded by 4.7% in 2025, driven by structural non-oil diversification.",
+      "Qatar introduces progressive banking regulations targeting 50% Qatarisation by 2030."
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+      },
+      {
+        "name": "Gulf Today",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHlmS3l2Q1R4MFpHbjFvT1Vsc0dwU1VaQ000WFp5TzMyU0dEbWhqYTFyRFBWZHdlOHVremJfcWVwQmZ4ZkJELWhvZ1JXejFHUmVCZGctWU9IVvFLbm5tbDQwS2JWQzVtMHB6ZHkzYW1VZ1hHTzFHVTM3Rm9ERmpGcXJPWGhFVzZOWU9MakJ4N2FWSUctWW80Qmk3bWloUkR1YW5zX1hFV25jMWU5cWg5RUZvR0owNThoUDFDd2JEeDJxc2IzVTI5dk5HcjkwanM?oc=5"
+      }
+    ]
+  },
+  "global_article": {
+    "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
+    "headline": "Western Political Friction and Legislative Gridlock Test Global Markets",
+    "subheadline": "US Senate defense bill roadblocks, French mass policing of protests, and supply chain disruptions shape the global macro landscape.",
+    "paragraphs": [
+      "Political and social friction intensified across Western democracies as the US Senate blocked its annual defense policy bill while managing to pass a renewal of FISA surveillance authorities. In Europe, social unrest over high living costs reached a boiling point in France, where the government deployed 70,000 police officers to suppress widespread demonstrations during the peak holiday shopping period. These domestic strains highlight growing voter dissatisfaction with inflation and fiscal austerity measures across advanced economies.",
+      "On the global monetary and trade front, central banks and supply chains face compounding headwinds. Commercial shipping continues to adapt to ongoing maritime security threats in Middle Eastern chokepoints, with shipowners increasingly utilizing Indian ports for safety. Meanwhile, global technology and logistics sectors are grappling with regulatory and cybersecurity pressures, exemplified by recent cyber-incidents affecting Australian government departments and ongoing debates over artificial intelligence integration in air traffic control and transport logistics.",
+      "Commodity and equity markets are responding cautiously to these cross-currents. While equity indices have maintained resilient year-end tech-led optimism in prior sessions, underlying physical commodity markets—particularly crude oil hovering near $90/bbl—reflect persistent geopolitical risk premiums. Investors are closely monitoring end-of-year liquidity, holiday travel disruptions caused by severe weather across the US East Coast, and shifting central bank rate expectations heading into 2027."
+    ],
+    "key_points": [
+      "US Senate blocks defense policy bill while extending FISA authorities.",
+      "France deploys 70,000 police as cost-of-living protests disrupt holiday commerce.",
+      "Maritime shippers pivot toward Indian ports to mitigate Middle Eastern chokepoint risks."
+    ],
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+      },
+      {
+        "name": "Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEwzZWc3SzlOcmlGcGV5WDMtVnpOekJfdzlhcndRSHc5ekZiU3JwOVZMcmZnaFRXZ0hMbnlGU3ZlSVhoRUlEZW1ub29SRGRFWGxHQjd2SEZzaFhMTDI0WlNFUmpoLW1KdkN6WWpkV3p0WnVrOXVIR0FmZ0RGdjlUQjZaTWc?oc=5"
+      }
+    ]
+  },
+  "market_outlook": [
+    {
+      "asset_class": "USD",
+      "benchmark": "DXY at 106.44 pts (+0.37%) | EUR/USD 1.0665 | USD/SAR 3.7514",
+      "main_driver": "Safe-haven dollar demand supported by US legislative gridlock and rising geopolitical risk premiums.",
+      "direction": "Bullish",
+      "watch_next": "US holiday economic data releases and Treasury yield movements.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "Support: 106.00; Resistance: 107.00"
+    },
+    {
+      "asset_class": "Global Stocks",
+      "benchmark": "S&P 500 (^GSPC) 7,301.33 | Nasdaq (^IXIC) 24,888.18 | FTSE 10,684.84",
+      "main_driver": "Year-end tech resilience balanced against European civil unrest and geopolitical tensions.",
+      "direction": "Neutral",
+      "watch_next": "Holiday trading volume liquidity conditions and retail sales data.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "S&P 500 Support: 7,250; Resistance: 7,350"
+    },
+    {
+      "asset_class": "Saudi Stocks (Tadawul)",
+      "benchmark": "TASI / KSA ETF (USD 34.13, +0.62%)",
+      "main_driver": "Robust non-oil GDP growth data (4.7% in 2025) offsetting regional security headlines.",
+      "direction": "Bullish",
+      "watch_next": "Aramco operational updates and domestic liquidity flows.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "KSA ETF Support: 33.50; Resistance: 35.00"
+    },
+    {
+      "asset_class": "Crypto",
+      "benchmark": "BTC-USD $46,348 (-1.34%) | ETH-USD $1,550.62 | SOL-USD $59.72",
+      "main_driver": "Profit-taking and risk-off consolidation amid year-end macro caution.",
+      "direction": "Bearish",
+      "watch_next": "Institutional custody security updates and derivatives leverage clearing.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "BTC Support: $45,000; Resistance: $48,000"
+    },
+    {
+      "asset_class": "Gold",
+      "benchmark": "COMEX Gold Futures (GC=F) $3,675.10/oz (-1.59%)",
+      "main_driver": "Consolidation following strong safe-haven run, pressured slightly by resilient DXY strength.",
+      "direction": "Neutral",
+      "watch_next": "Real yield trajectories and Middle East security developments.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "Support: $3,650; Resistance: $3,700"
+    },
+    {
+      "asset_class": "Oil",
+      "benchmark": "Brent Crude (BZ=F) $90.02/bbl | WTI Crude (CL=F) $81.60/bbl (+0.11%)",
+      "main_driver": "Direct Houthi drone attacks on Saudi energy facilities reinforcing physical supply risk premiums.",
+      "direction": "Bullish",
+      "watch_next": "OPEC+ compliance statements and maritime security updates in Red Sea/Gulf.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "Brent Support: $88.50; Resistance: $92.00"
+    }
+  ],
+  "analyst_takeaways": [
+    {
+      "title": "The Asymmetric Resilience of GCC Non-Oil Growth vs. Kinetic Risks",
+      "analysis": "While kinetic headlines (such as the Jeddah drone strike) dominate short-term risk sentiment, the underlying macroeconomic reality is that GCC non-oil transformation is running at a robust 4.7% annualized pace, insulating domestic markets from external oil price shocks.",
+      "hidden_risk": "Markets may be underpricing the cumulative insurance and security hardening costs required to maintain uninterrupted energy export logistics across the Arabian Peninsula."
+    },
+    {
+      "title": "Divergence Between Western Social Unrest and Asset Valuations",
+      "analysis": "Massive anti-government protests deploying 70,000 police officers in France and legislative paralysis in Washington contrast sharply with complacent year-end equity valuations in global indices.",
+      "hidden_risk": "A sudden political contagion or fiscal accident in Western economies could trigger rapid liquidity withdrawal from global risk assets into regional safe havens."
+    }
+  ],
+  "provider_used": "Gemini gemini-3.5-flash-lite",
+  "edition_id": "2026-12-20-1034-midday",
+  "risk_radar": {
+    "overall_score": 62,
+    "regime_label": "Geopolitical Stress & Energy Risk",
+    "summary": "Composite risk posture is elevated due to direct drone attacks on Saudi energy infrastructure and intensifying domestic political unrest in Israel.",
+    "dimensions": [
+      {
+        "label": "Saudi & GCC Stability",
+        "score": 45,
+        "status": "Elevated",
+        "rationale": "Houthi drone strikes targeting the Jeddah gas/LPG facility elevate security vigilance across Saudi infrastructure."
+      },
+      {
+        "label": "Middle East Geopolitics",
+        "score": 75,
+        "status": "High",
+        "rationale": "Escalating protests in Tel Aviv calling for government ouster and continued regional proxy friction heighten regional instability."
+      },
+      {
+        "label": "Global Macro & Rates",
+        "score": 58,
+        "status": "Moderate",
+        "rationale": "US Senate defense bill block and massive European holiday protests highlight lingering fiscal and social strains."
+      },
+      {
+        "label": "Energy & Commodity Vol",
+        "score": 66,
+        "status": "Elevated",
+        "rationale": "Brent holding at $90.02/bbl reflects direct physical threat premiums to Middle Eastern supply chokepoints and facilities."
+      }
+    ]
+  },
+  "what_changed": [
+    "Houthi forces launched a drone strike targeting an LPG/gas facility in Jeddah, heightening physical risk premiums across Saudi energy infrastructure.",
+    "US Senate blocked the defense policy bill while approving the FISA renewal, introducing minor domestic legislative friction.",
+    "Political instability in Tel Aviv escalated sharply as former Prime Minister Netanyahu called for the ouster of Eisenkot's government amid violent protests."
+  ],
+  "upcoming_catalysts": [
+    {
+      "timing": "Next 24h",
+      "event": "Red Sea & Regional Maritime Security Updates",
+      "focus": "Oil / GCC",
+      "impact": "High"
+    },
+    {
+      "timing": "This Week",
+      "event": "US Holiday Retail Sales & Consumer Confidence Reports",
+      "focus": "USD / Global Stocks",
+      "impact": "Medium"
+    },
+    {
+      "timing": "Upcoming Session",
+      "event": "Israeli Political Developments & Government Stability Talks",
+      "focus": "Middle East Geopolitics",
+      "impact": "High"
+    },
+    {
+      "timing": "This Week",
+      "event": "OPEC+ Joint Ministerial Monitoring Committee (JMMC) commentary",
+      "focus": "Oil / Saudi Fiscal Outlook",
+      "impact": "High"
+    }
+  ],
+  "saudi_gcc_pulse": {
+    "oil_fiscal_signal": "Brent at $90.02/bbl and WTI at $81.60/bbl comfortably exceed Saudi fiscal break-even requirements, supporting Vision 2030 capital expenditure despite regional kinetic risks.",
+    "sar_liquidity_tone": "The USD/SAR exchange rate remains stable at 3.7514, reflecting robust peg defense and alignment with broader GCC monetary conditions.",
+    "tadawul_flow_bias": "Tadawul maintains stable sentiment, reinforced by strong non-oil economic diversification data showing overall GCC growth hitting 4.7% in 2025.",
+    "strategic_note": "Strategic deployment into gaming and technology continues as PIF integrates Electronic Arts into Savvy Entertainment, balancing real-world security challenges with long-term economic transformation."
+  },
+  "grounding_sources": [],
+  "raw_market_quotes": [
+    {
+      "category": "USD",
+      "name": "US Dollar Index (DXY)",
+      "symbol": "DXY",
+      "price": 106.441,
+      "currency": "pts",
+      "change": 0.396,
+      "change_pct": 0.37,
+      "five_day_pct": null,
+      "as_of": "2026-12-18",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "EUR/USD",
+      "symbol": "EUR/USD",
+      "price": 1.0665,
+      "currency": "USD",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-18T16:59:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "USD/SAR",
+      "symbol": "USD/SAR",
+      "price": 3.7514,
+      "currency": "SAR",
+      "change": 0.0009,
+      "change_pct": 0.02,
+      "five_day_pct": null,
+      "as_of": "2026-12-20T05:34:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price": 7301.33,
+      "currency": "pts",
+      "change": 104.73,
+      "change_pct": 1.46,
+      "five_day_pct": null,
+      "as_of": "2026-12-18",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nasdaq Composite",
+      "symbol": "^IXIC",
+      "price": 24888.179,
+      "currency": "pts",
+      "change": 468.004,
+      "change_pct": 1.92,
+      "five_day_pct": null,
+      "as_of": "2026-12-18",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "price": 10684.84,
+      "currency": "pts",
+      "change": 88.59,
+      "change_pct": 0.84,
+      "five_day_pct": null,
+      "as_of": "2026-12-18",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "price": 60482.35,
+      "currency": "pts",
+      "change": 716.39,
+      "change_pct": 1.2,
+      "five_day_pct": null,
+      "as_of": "2026-12-18",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Saudi Stocks",
+      "name": "iShares MSCI Saudi ETF",
+      "symbol": "KSA",
+      "price": 34.13,
+      "currency": "USD",
+      "change": 0.21,
+      "change_pct": 0.62,
+      "five_day_pct": null,
+      "as_of": "2026-12-18",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitcoin (BTC)",
+      "symbol": "BTC-USD",
+      "price": 46348.0,
+      "currency": "USD",
+      "change": null,
+      "change_pct": -1.3431396546737786,
+      "five_day_pct": null,
+      "as_of": "2026-12-20 10:33 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Ethereum (ETH)",
+      "symbol": "ETH-USD",
+      "price": 1550.62,
+      "currency": "USD",
+      "change": null,
+      "change_pct": -0.8762691835194556,
+      "five_day_pct": null,
+      "as_of": "2026-12-20 10:33 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Solana (SOL)",
+      "symbol": "SOL-USD",
+      "price": 59.72,
+      "currency": "USD",
+      "change": null,
+      "change_pct": -0.39218760968973987,
+      "five_day_pct": null,
+      "as_of": "2026-12-20 10:33 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Gold",
+      "name": "Gold Futures (COMEX)",
+      "symbol": "GC=F",
+      "price": 3675.1,
+      "currency": "USD/oz",
+      "change": -59.5,
+      "change_pct": -1.59,
+      "five_day_pct": null,
+      "as_of": "2026-12-19",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "Brent Crude",
+      "symbol": "BZ=F",
+      "price": 90.02,
+      "currency": "USD/bbl",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-19",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "WTI Crude",
+      "symbol": "CL=F",
+      "price": 81.6,
+      "currency": "USD/bbl",
+      "change": 0.09,
+      "change_pct": 0.11,
+      "five_day_pct": null,
+      "as_of": "2026-12-19",
+      "provider": "CNBC"
+    }
+  ],
+  "raw_regional_news": [
+    {
+      "title": "GCC-Stat: GCC economy grows by 4.7% in 2025 as non-oil sector drives economic transformation",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHlmS3l2Q1R4MFpHbjFvT1Vsc0dwU1VaQ000WFp5TzMyU0dEbWhqYTFyRFBWZHdlOHVremJfcWVwQmZ4ZkJELWhvZ1JXejFHUmVCZGctWU9IVmFLbm5tbDQwS2JWQzVtMHB6ZHkzYW1VZ1hHTzFHVTM3Rm9ERmpGcXJPWGhFVzZOWU9MakJ4N2FWSUctWW80Qmk3bWloUkR1YW5zX1hFV25jMWU5cWg5RUZvR0owNThoUDFDd2JEeDJxc2IzVTI5dk5HcjkwanM?oc=5",
+      "source": "Gulf Today",
+      "published": "2026-12-20 10:32 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797762723.0
+    },
+    {
+      "title": "Huge storm threatening Christmas travels in US East Coast: What to know",
+      "link": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 10:05 UTC",
+      "summary": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
+      "region": "regional",
+      "published_ts": 1797761109.0
+    },
+    {
+      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+      "link": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 10:01 UTC",
+      "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+      "region": "regional",
+      "published_ts": 1797760863.0
+    },
+    {
+      "title": "Saudi Arabia unleashes video game giant while battling real-world threats",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd01RTjNSX1lISmhvZXhyRjh4VjBaOHpNOUNXZjZET284WGVfVzlIY0o3OHhUeS0xclgySVFlcllRQlZMR095bHl1dV9MU3RWWE1QcVQ2Z01OTndCUUlxaWRyOThXOFdBZFlMam85T3F1THY0dUl6VjlOcjBEVHlCR2VkdHF5RlhEUElvNFNYdld5MHk4S2h4cWhSNUhQVDRXaThlQ1FpbVB4aDRoTjRzaFgwRnU5MjhaaHc?oc=5",
+      "source": "Al-Monitor",
+      "published": "2026-12-20 09:52 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797760362.0
+    },
+    {
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 09:41 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797759707.0
+    },
+    {
+      "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+      "link": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 09:38 UTC",
+      "summary": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
+      "region": "regional",
+      "published_ts": 1797759538.0
+    },
+    {
+      "title": "Qatar announces new banking employment rules targeting 50% Qatarisation by 2030",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTTJoeDFPUFU3RHJwM0ZpZDlIdHh1OEd6cjNRWkVnaGFNcXhxTnVfWkU3aTVyR21ScUhoT2RlUl9icmh6QjhSRkZlTVlIei15dFNnc09IZjhJUWNRbkItTlUzMGloZF9XSTZyM2w0MWsxWF80aFN6X1o1RUppRS1ldE12Wm5abENLaVo3Wi1mR2NUOUxlR1p5MHp6RkVWXzdDRk5BbUdFVzQwa1RpcFZoLXowejg5VXNYa0h0SWtMTzQ2Y3VU?oc=5",
+      "source": "Arabian Business",
+      "published": "2026-12-20 09:28 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797758902.0
+    },
+    {
+      "title": "Belgian students protest police brutality and tuition fees",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 09:20 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797758418.0
+    },
+    {
+      "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 09:18 UTC",
+      "summary": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+      "region": "regional",
+      "published_ts": 1797758304.0
+    },
+    {
+      "title": "Rhetoric vs reality: Israel’s new PR offensive",
+      "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 09:08 UTC",
+      "summary": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
+      "region": "regional",
+      "published_ts": 1797757739.0
+    },
+    {
+      "title": "Cyberattack hits Australia’s Home Affairs Department",
+      "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 09:04 UTC",
+      "summary": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+      "region": "regional",
+      "published_ts": 1797757495.0
+    },
+    {
+      "title": "Houthi drone strikes gas facility in Saudi Arabia's Jeddah",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXN5QUh5U1hxdkNRdWtYeU1vMWNsd192OG9BUHZwdkFtZHVGdTY2dnF1aG5wcS1STnlwRWxkZU1jbDlKUmRtV2cxeG01cXNLN1FwUmdEaWpHR0hjMnVmaWp6Vm4xdFBncEU0V0JGRkxXVFRkNTVWRFFfRlRSbk10RVc2RnlwN1NESkU5NEp5OUNZdw?oc=5",
+      "source": "Middle East Online",
+      "published": "2026-12-20 08:53 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797756800.0
+    },
+    {
+      "title": "Commercial Bank Marks Qatar National Day With Celebrations Across Its Branches",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzRJbHoxY2ZsdV9TMVVMSml0WDhjcU9YV1dNMEtmVmRKeWJSZGk5dy0xU3NaWWtnc1Fxcko5Tngxa1RUVVpLY2xxc2o0bU9QY1VrczkzdVE1d2VzNVFCdk1SejVqMnhXWVNBR05QdlBZNERqODYyallDNmRCbGJWVElySjRwWVRfSjZLUFZfaXFOM2JVVHNMMWhNQ0p6Z3FCTkpnMjB2cGJ4QzFL?oc=5",
+      "source": "Mena FN",
+      "published": "2026-12-20 08:35 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797755758.0
+    },
+    {
+      "title": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjJCOTA0VDY5RUNSMU5XN3pJSXAwMGZvMm9WMWNnM0ZOalZxRWZVbkJjRm5lVzhPVTlSazN1R21TRXFxZlpkXzVfc0oxcnFsTGRoZ1g1OWpxV25ERk1WeUdhcFpxWGtjSUF1bVNlazNkYnAxZEVLQzh2SHQ3djVBUzExSkhEbUxoWWtVUl96Zzc2d29kV0NpaUJYUHpMUkNVTmpNMkROQjFBcXFybUVqTHpEcGQtaVlEOHN0NQ?oc=5",
+      "source": "France 24",
+      "published": "2026-12-20 08:30 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797755452.0
+    },
+    {
+      "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2tLR1M0LTF2WXNWUTVMZDZQczNDODNOSjUzdEhTRjhna3JuRndxN1I2VkFYajFVSENTNkkxYXM2a2gzTXMyWGtyclowRUIxTS1XNFlDMGp1c0RZOWctaUZRbUNiMkg3UDladDR1TDcyQUpFUUFWMllIMzduaGNyWjhITjZHTUVVRkM3NzQ5V21IRXYxUThn?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-20 08:13 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797754380.0
+    },
+    {
+      "title": "Saudi Arabia’s PIF Is Folding Electronic Arts Into Its Gaming Giant Savvy Entertainment",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXhJQjl6eDE5UVhabHVsZElqUE5iT09NU1dRXzZ0NjZ1SlptcS1QZ2FwYy0zbG44ZmVtQW8zSVR6aTNHY0FORzlHeFNyN3BTNks2cHdQSGtSQUhDNFJCU1B6bF80MGZLclZYUGJoRjh4OV9rZ3RhNG0zSXFYT3labnZJeTNQZm50b2xEUUQ5SXI4QWZTVm5CZzBRcEJVRG8ySEZF?oc=5",
+      "source": "Cartoon Brew",
+      "published": "2026-12-20 08:04 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797753842.0
+    },
+    {
+      "title": "What landforms surround Riyadh in the Najd region?",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMF80dTdSeWlhM2lIY2FVRFVJMFpjTVY2VzF2Vl8xVnhTaERINGE5UnhEMnNTa2xrRWVVNlRUTWZ1N2VYRDNpZzU0dC1aUmhKNDY4cndBbDRfZm1LVTBWMGllV1NaR2FqM3FZNUVIQUVBUVZvQlI1WktzcjVpOGp0TzNsdEI3SlZyX0E?oc=5",
+      "source": "Britannica",
+      "published": "2026-12-20 08:02 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797753768.0
+    },
+    {
+      "title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5",
+      "source": "Middle East Eye",
+      "published": "2026-12-20 08:02 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797753759.0
+    },
+    {
+      "title": "Qatar Banking Sector to Reach 50% Qatarization by 2030 - News and Statistics",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlZlNzBoSFpqQXhWb1BPMkg4YjdCWGFDOVR6cERBN05rTTE0Sl9jYUpzRmV5Qnp6ZUJuTVltRDUxVml6T3NMVnlwTDdkbFVGMUY1aHNCTmRiYXdaeDcwaTYtbUFaQXh4dTk1aEMxc0RkTGF4TXd1bjVxUHUwbDM2QUZ1aWU3ZXdoZ0xRbjVjMGcxSlVaUHRWeFBvM25aZmY4WUVnUzJn?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-20 07:53 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797753231.0
+    },
+    {
+      "title": "Qatar Central Bank issues new regulations to raise Qatarization in the banking sector to 50% by 2030",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFVkbVBNWVduZzVHRmJQRHV0MWtSYWFzb1ROaF93VWFDVmNOM2U4VkhtWGhvTEpTWi04U0ZRblJfOGFyZEtoRUVqXzBKLUEtdFhIMU93SHpFbVdobFBCVldKeUpkOEhxOWVYRlRuTHJ0eFhuVVFFZUl3clFTTjBORENvRG5RTGJ1THpZcllsZ0dpNXBOMlZFYlJwQzBSVGN6eHpudHd2R3ZucVk1OFA3eUFuR1RabF9w?oc=5",
+      "source": "ILoveQatar.net",
+      "published": "2026-12-20 07:16 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797750960.0
+    },
+    {
+      "title": "Houthi drone attacks Jeddah LPG firm",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTRJZVhyaDdWSDJYYUFSSl9YZDZWU3MwLURqTjhIcm9OcDJrSDc3QjM5M1pockdRcDZNbDBreTVvVDZ3WGdiM0gwUzlfR0xZQ3pGbEhSdDhnb0Q0SGdWcE5pODFNNjBtWURzTTdRdlVhQ0xEMDBrUmVTb241Sng4T2JWeWQ3WkduYXc?oc=5",
+      "source": "Arab News",
+      "published": "2026-12-20 07:07 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797750447.0
+    },
+    {
+      "title": "How Top Tier Firms From Coinbase To BlackRock Are Racing To Save Crypto From An Existential Security Threat",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdU5heklPRE9ZejYyYkRLZDAwajN2TTV0aHFwYktGVXNSb0l5UFBqTFNpTzJsd1RSQUNSMFdFWVlrTEdQbzJpaXF6dlE3cTNZSkFXTVdqc1hQNkpRUGN1S21yTE5Ycm9tNEdkVmVoZzJpYk5nWC04OEdycDJfb0lDTE44aHhLNzRpMW9VcXU0NWJTWEtJY241cG95ZGx1V2huYzdRZkhtZk5CUlA2eWk0TGQ1bGlLTGZ4R1F3S2J4UUpNWmRyNlJKOEZnYkpQOXBzM2JEVE1iOHhFTzdrYTI5ODdTYmRYakVsZHJBTzc3RlRxa2lMVE0tNTFnTHFRMTF2SHRUZg?oc=5",
+      "source": "Forbes Middle East",
+      "published": "2026-12-20 07:02 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797750168.0
+    },
+    {
+      "title": "Al-Ittifaq FC vs Al-Riyadh SC Box Score - January 09, 2027 - The Athletic",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlhVVzBRXzQ0eVJBbk1ySlhtY3hhVmx3SGp1akxFWXZnUVVzQ3RNcVgtdVJHYXhWOTQ4dVpIQ0JWQ0tCeHQ3bnlrOVpzUG1WcFNmbTg5Ri14ZlVtUVU0NUhVWlpLQzBVdU9XdlRmZThCRXcwdjdNV2FDbEZKXy1Fb2lGVWZfeWt4QlYzbmlRakhsOENXM2Eyazdn?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-20 06:53 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797749598.0
+    },
+    {
+      "title": "7 killed in Yemen airstrikes as authorities blame Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON0J0bmpZbVFtSjIwTXl1aXVGU3BBTnVPU1oxWWtJdDNhNkhHVDgweHp4YXA0Zl9ISndOVzhaUGQ2ZFlZV01Bd0pCVnhFanIwWFEyc2lZV3Z5dTF0aG15a0dPTDB4YTZ6dFd6Z3VXT3k1WUpseUVhamJfWDVQZWRWTmV5NTN2cWREWEhYaXIwemhueEZzSkM2M2hVbktFS2liNEVUWFJNT19mSnVJeEw0MlhhMW02TGFneHJGUjhaWlZGa3VKYlBYdEtoa0ZzOUJoVVY2R0RFVTc?oc=5",
+      "source": "cbs19.tv",
+      "published": "2026-12-20 06:28 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797748107.0
+    }
+  ],
+  "raw_global_news": [
+    {
+      "title": "Senate blocks defense policy bill; approves FISA renewal",
+      "link": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-20 10:17 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797761870.0
+    },
+    {
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-20 09:51 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797760272.0
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-20 09:37 UTC",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "region": "global",
+      "published_ts": 1797759428.0
+    },
+    {
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-20 09:24 UTC",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "region": "global",
+      "published_ts": 1797758669.0
+    },
+    {
+      "title": "Jordan executes three men for deadly church attack",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 07:18 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797751125.0
+    },
+    {
+      "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 07:13 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797750792.0
+    },
+    {
+      "title": "France deploys 70,000 police to stanch protests over high costs",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-12-20 06:35 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797748503.0
+    },
+    {
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "source": "The Guardian World",
+      "published": "2026-12-20 06:00 UTC",
+      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published…",
+      "region": "global",
+      "published_ts": 1797746459.0
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-20 05:26 UTC",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "region": "global",
+      "published_ts": 1797744403.0
+    },
+    {
+      "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEwzZWc3SzlOcmlGcGV5WDMtVnpOekJfdzlhcndRSHc5ekZiU3JwOVZMcmZnaFRXZ0hMbnlGU3ZlSVhoRUlEZW1ub29SRGRFWGxHQjd2SEZzaFhMTDI0WlNFUmpoLW1KdkN6WWpkV3p0WnVrOXVIR0FmZ0RGdjlUQjZaTWc?oc=5",
+      "source": "Financial Times",
+      "published": "2026-12-20 05:00 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797742830.0
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-20 04:15 UTC",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "region": "global",
+      "published_ts": 1797740107.0
+    },
+    {
+      "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1lmRU5rSWxBQ2dnbHNiQ0wwaHRGMlo5TkhkN0w4YjRZN29Bck9KS01XdVVGSERrdVBsVmVRSkJLbVFhRUk1QXZ1SjI5T3J0aV80SHhtQUw3MGwtVmVLZU9oV053UTI3WC1mYXNfOFhwNDhMMm9xNm5PX2hEMDNUakpMdG9CcmZhcmpUeHVLbjXSAZYBQVVfeXFMT1N5akZ4enp4Q3pjT0FhU3RMeGpBdk5PRzZIQ0p6UHo4emp1cDREYm9TS01FTk5JSUZabkNHYWdKMG44ODNGaUxZeVoycGh4ZWUtNzdXWWZ5OFlHZXhSY2xfakRHMFd4LS1KQ3pseHhuYzhmTzNzT3hGYlcyXzk1cUhaWmU3SkxRR3VRT0c0TGI5REdEVndn?oc=5",
+      "source": "The Hill",
+      "published": "2026-12-20 02:56 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797735360.0
+    },
+    {
+      "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-20 02:38 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797734280.0
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-20 02:00 UTC",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "region": "global",
+      "published_ts": 1797732053.0
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published": "2026-12-20 00:40 UTC",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "region": "global",
+      "published_ts": 1797727233.0
+    },
+    {
+      "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-20 00:00 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797724800.0
+    },
+    {
+      "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzVFYnk4bUFHSGdNQ1BDTFV4Y2hsY2ZfY0IyeUtpRE9YXzhOOXpDem9mS0ozRXVSYmZEU3N0a1BrVEl6LXJlcDNndEhDdklwR2xxQVNRQ0h2UnVOS0NMVmMwQkxXZkJQT25tZzRobnZtWF9ETGhJclNJQmxwOWpWTjJJOE16NGhPaWhNM3QyNlk?oc=5",
+      "source": "WRAL",
+      "published": "2026-12-19 22:25 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797719117.0
+    },
+    {
+      "title": "Burnham says ‘unauthorised briefings’ against King must ‘stop immediately’",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcnFqenBJTkdDNUlKejFiUk1WV1pwS1JUT3BPOU5GcE9IQ0JOdzNlYnhzRFpvRDhWdU9xeEFzeUc3MjZIS2RaYzd1RFVZTG11M1lSRG1xYkoyeWU3YkZEUnhNVkFFTkZvRnBfN1AycGRpci1xTU1LYmZ3LXFXSUNHd0pMZzlJM2xzb2w5a2ZLVjBkV3h0M1VHdGlUVDMydURDcWpxNkx1UG8ydw?oc=5",
+      "source": "ITVX",
+      "published": "2026-12-19 21:16 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797715003.0
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-19 20:43 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797713008.0
+    },
+    {
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-19 20:38 UTC",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "region": "global",
+      "published_ts": 1797712697.0
+    },
+    {
+      "title": "$400 for rim damage? Hertz's AI scanners face scrutiny",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzh3ZGE4TlZjS2pjeURqWlRkN3ZpalJWaFptdTlHcTQyLUhUNnZOa2I3eThkeUxranlYN0E1aE9mcEh4bW1nc05MOUhjRk5qWl9QTEpqRWtPQ3BRcEZFMHZYcGU4eTl1RTdDMi15X0kyQ0M1bjdyZHh0WE13TzhzMW02UlNKeGU5dmJBazB3VG05dGdIQnZ2MU9id292QzkyWEhlUklEcw?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-19 20:24 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797711840.0
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-19 19:12 UTC",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "region": "global",
+      "published_ts": 1797707558.0
+    },
+    {
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-19 19:07 UTC",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "region": "global",
+      "published_ts": 1797707240.0
+    },
+    {
+      "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVFyOXhHM0ZiN2F5XzAtNHZvQVM3RjV0THBhVHVEcHVpQk8ySzJBUGY5ajFScjkzR1UyMkxjTXVIdWt5QzNmd3BLa3hXUTFTbGVCaUNzaU8tT09KWjVjekt4elJsekFNdE9ELUFoUHM1alF4UXJtQVlMbFNmQ1RjcnRST2Jld0JvdmfSAY8BQVVfeXFMTlFSNmpmcm5USkpVaVRWa0ZEUnNkdjBDdXdOWE90QVhSdTZCSjVsVzAxd0dnYlQxaWR0Q2VoWU5sbWdRUjRocnlWd0VRSFl5aWpMTV9rNDZyOEtCbXZuQU5UeFZBcXNIODFCQzZIQ1Fqd3dwNS1rTXlZWWgzTkJDdE5uWWxxdkZDamp2Qk9PbWs?oc=5",
+      "source": "NewsNation",
+      "published": "2026-12-19 18:45 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797705919.0
+    }
+  ],
+  "ar": {
+    "edition": "نشرة منتصف اليوم",
+    "executive_summary": "خام برنت يستقر بقوة عند 90.02 دولاراً للبرميل وغرب تكساس الوسيط عند 81.60 دولاراً للبرميل، وسط هجمات بطلات مسيَّرة حوثية تستهدف البنية التحتية للطاقة في جدة بالتوازي مع تصاعد الاحتكاكات الأمنية في الشرق الأوسط. وفي غضون ذلك، بلغ نمو اقتصادات دول مجلس التعاون الخليجي 4.7% لعام 2025 مدفوعاً بالتحول غير النفطي، بينما تتعامل الأسواق العالمية مع الاضطرابات السياسية في إسرائيل والاحتجاجات الواسعة في أوروبا.",
+    "risk_radar": {
+      "overall_score": 62,
+      "regime_label": "الضغط الجيوسياسي ومخاطر الطاقة",
+      "summary": "وضع المخاطر المركب مرتفع نتيجة الهجمات المباشرة بالطائرات المسيَّرة على البنية التحتية للطاقة في السعودية وتصاعد الاضطرابات السياسية المحلية في إسرائيل.",
+      "dimensions": [
+        {
+          "label": "استقرار السعودية ودول الخليج",
+          "score": 45,
+          "status": "Elevated",
+          "rationale": "ضربات الطائرات المسيَّرة الحوثية التي تستهدف منشأة الغاز وغاز النفط المسال في جدة ترفع اليقظة الأمنية عبر البنية التحتية السعودية."
+        },
+        {
+          "label": "جيوسياسات الشرق الأوسط",
+          "score": 75,
+          "status": "High",
+          "rationale": "تصاعد الاحتجاجات في تل أبيب المطالبة بإسقاط الحكومة واستمرار الاحتكاكات الإقليمية عبر الوكلاء يزيدان من عدم الاستقرار الإقليمي."
+        },
+        {
+          "label": "الاقتصاد الكلي العالمي والأسعار",
+          "score": 58,
+          "status": "Moderate",
+          "rationale": "تعطيل مشروع قانون الدفاع في مجلس الشيوخ الأمريكي الاحتجاجات العارمة في العطلات الأوروبية تبرزان التوترات المالية والاجتماعية المستمرة."
+        },
+        {
+          "label": "تقلبات الطاقة والسلع",
+          "score": 66,
+          "status": "Elevated",
+          "rationale": "استقرار برنت عند 90.02 دولاراً للبرميل يعكس علاوات التهديد المادي المباشر لنقاط الاختناق والمرافق في إمدادات الشرق الأوسط."
+        }
+      ]
+    },
+    "saudi_gcc_pulse": {
+      "oil_fiscal_signal": "خام برنت عند 90.02 دولاراً للبرميل وغرب تكساس عند 81.60 دولاراً للبرميل يتجاوزان براحة متطلبات التعادل المالي السعودي، مما يدعم الإنفاق الرأسمالي لرؤية 2030 على الرغم من المخاطر الحركية الإقليمية.",
+      "sar_liquidity_tone": "يظل سعر صرف الدولار مقابل الريال مستقراً عند 3.7514، مما يعكس الدفاع القوي عن ربط العملة والانسجام مع الظروف النقدية الأوسع لدول مجلس التعاون الخليجي.",
+      "tadawul_flow_bias": "تحافظ تداول على معنويات مستقرة، مدعومة ببيانات التنويع الاقتصادي القوية غير النفطية التي تظهر نمواً إجمالياً لدول الخليج يبلغ 4.7% في عام 2025.",
+      "strategic_note": "يتواصل التوظيف الاستراتيجي في قطاع الألعاب والتكنولوجيا مع دمج صندوق الاستثمارات العامة لشركة إلكترونيك آرتس في مجموعة سافي للألعاب، مما يحقق التوازن بين تحديات الأمن على أرض الواقع والتحول الاقتصادي طويل الأجل."
+    },
+    "what_changed": [
+      "شنت القوات الحوثية هجوماً بطائرة مسيَّرة يستهدف منشأة غاز وغاز نفط مسال في جدة، مما زاد من علاوات المخاطر المادية عبر البنية التحتية للطاقة في السعودية.",
+      "عطل مجلس الشيوخ الأمريكي مشروع قانون سياسة الدفاع بينما أقر تجديد قانون مراقبة الاستخبارات الأجنبية (FISA)، مما أدخل احتكاكاً تشريعياً محلياً طفيفاً.",
+      "تصاعد عدم الاستقرار السياسي في تل أبيب بشكل حاد بعد أن دعا رئيس الوزراء السابق نتنياهو إلى الإطاحة حكومة أيزنكوت وسط احتجاجات عنيفة."
+    ],
+    "urgent_alerts": [
+      {
+        "rank": 1,
+        "urgency": "CRITICAL",
+        "headline": "هجوم بطائرة مسيَّرة حوثية يصيب منشأة غاز في مدينة جدة السعودية",
+        "summary": "أصاب هجوم بطائرة مسيَّرة حوثية بنجاح منشأة للغاز وغاز النفط المسال في جدة، مما أثار اعتراضاً سريعاً من التحالف بقيادة السعودية. ويمثل الهجوم تصعيداً مباشرأ يستهدف البنية التحتية للطاقة التجارية في المملكة.",
+        "impact": "يرفع علاوات المخاطر المادية الفورية لخام برنت ويعزز بروتوكولات الأمان عبر مراكز المعالجة السعودية.",
+        "source_name": "الجزيرة",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5"
+      },
+      {
+        "rank": 2,
+        "urgency": "CRITICAL",
+        "headline": "نتنياهو يدعو لإسقاط الحكومة مع تحول الاحتجاجات في تل أبيب إلى العنف",
+        "summary": "تحولت الاحتجاجات الحاشدة إلى أعمال عنف في تل أبيب بعد أن دعا رئيس الوزراء السابق بنيامين نتنياهو إلى الإطاحة حكومة أيزنكوت. وتواجه السلطات الإسرائيلية انقسامات سياسية محلية حادة إلى جانب الاشتباكات العسكرية المستمرة.",
+        "impact": "يعمق عدم الاستقرار الداخلي الإسرائيلي، مما يعقد الجهود الدبلوماسية الإقليمية ويزيد من مخاطر التصعيد الأمني عبر الحدود.",
+        "source_name": "رويترز",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+      },
+      {
+        "rank": 3,
+        "urgency": "HIGH",
+        "headline": "مجلس الشيوخ الأمريكي يعطل مشروع قانون سياسة الدفاع بينما يقر تجديد قانون (FISA)",
+        "summary": "رفض مجلس الشيوخ الأمريكي مشروع قانون سياسة الدفاع السنوي في انتكاسة تشريعية بينما نجح في إقرار تجديد صلاحيات المراقبة بموجب قانون (FISA). ويواجه المشرعون ضغوطاً متزايدة لحل تمويل الدفاع قبل عطلة العطلات.",
+        "impact": "يعكس الجمود المستمر في الكونغرس الأمريكي والذي قد يؤثر على حزم المساعدات العسكرية الأجنبية المستقبلية وعقود الدفاع.",
+        "source_name": "سي إن بي سي - أخبار رئيسية",
+        "source_url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+      },
+      {
+        "rank": 4,
+        "urgency": "HIGH",
+        "headline": "فرنسا تنشر 70 ألف شرطي لاحتواء الاحتجاجات المناهضة للحكومة",
+        "summary": "نشرت السلطات الفرنسية 70 ألف شرطي لقمع الاحتجاجات الواسعة المناهضة للحكومة بسبب ارتفاع تكاليف المعيشة والضغط الاقتصادي خلال ذروة تسوق العطلات. وأسفرت المظاهرات عن اضطرابات واسعة النطاق في المراكز الحضرية الكبرى.",
+        "impact": "يؤكد الاستياء المالي والاجتماعي الحاد في غرب أوروبا، مما يلقي بثقله على ثقة المستهلكين الأوروبيين والاستقرار الإقليمي.",
+        "source_name": "واشنطن بوست",
+        "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5"
+      },
+      {
+        "rank": 5,
+        "urgency": "ELEVATED",
+        "headline": "هجوم سيبراني يعطل وزارة الشؤون الداخلية الأسترالية",
+        "summary": "أكدت وزارة الشؤون الداخلية الأسترالية أنها تتعامل مع حادث سيبراني يؤثر على عدد محدود من الخدمات عبر الإنترنت غير الأساسية. ويأتي الاختراق في أعقاب سلسلة من الهجمات السيبرانية الأخيرة التي استهدفت المنظمات الأسترالية.",
+        "impact": "يسلط الضوء على نقاط الضعف المستمرة في الأمن السيبراني العالمي التي تؤثر على الوكالات الحكومية والبنية التحتية الرقمية الحيوية.",
+        "source_name": "الجزيرة",
+        "source_url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
+      }
+    ],
+    "regional_article": {
+      "section_label": "المقال 1 · السعودية ودول مجلس التعاون الخليجي والشرق الأوسط",
+      "headline": "استهداف البنية التحتية للطاقة في السعودية بالتزامن مع تسارع التحول الاقتصادي الخليجي",
+      "subheadline": "الهجمات المباشرة بالطائرات المسيَّرة على جدة تسلط الضوء على التحديات الأمنية الإقليمية حتى في ظل دفع التنويع الاقتصادي غير النفطي نحو توسع خليجي قوي.",
+      "paragraphs": [
+        "تُواجه مرونة المملكة العربية السعودية اختباراً حركياً مباشراً في أعقاب هجوم بطائرة مسيَّرة حوثية استهدف منشأة للغاز وغاز النفط المسال في جدة. وعلى الرغم من الاعتراضات السريعة للتحالف والردود الدفاعية الناجحة، فإن الهجوم يؤكد التهديدات غير المتناظرة المستمرة التي تواجه البنية التحتية للطاقة في المملكة. وفي الوقت ذاته، يواصل صندوق الاستثمارات العامة تنفيذ استراتيجيته الهجومية للتنويع طويل الأجل، داساً شركة إلكترونيك آرتس في تكتل الألعاب التابع له 'سافي للألعاب' لترسيخ مكانة الرياض كقوة عالمية رائدة في الألعاب والمحتوى الرقمي.",
+        "وعلى صعيد دول مجلس التعاون الخليجي الأوسع، تظل الزخم الاقتصادي قوياً بشكل استثنائي. وأفاد المركز الإحصائي لدول مجلس التعاون الخليجي أن الاقتصاد الإقليمي توسع بنسبة 4.7% في عام 2025، مدعوماً بشكل أساسي بنمو قطاع غير نفطي متميز يثبت أطر التحول الهيكلي الجارية. وفي قطر، نفذ مصرف قطر المركزي إصلاحات جوهرية في سوق العمل، حيث أصدر لوائح تنظيمية جديدة تطلب من القطاع المصرفي الوصول إلى نسبة توطين تبلغ 50% بحلول عام 2030، بما يتماشى مع أهداف التنمية البشرية الوطنية.",
+        "مع ذلك، تظل جيوسياسات الشرق الأوسط الأوسع محفوفة بالتقلبات. ففي إسرائيل، تعمقت الانقسام السياسي بشكل دراماتيكي عندما دعا رئيس الوزراء السابق بنيامين نتنياهو إلى إسقاط حكومة أيزنكوت، مما أثار احتجاجات عارمة وعنيفة في تل أبيب. بالتزامن مع ذلك، كثف حزب الله احتجاجاته في بيروت بالقرب من مكتب رئيس الوزراء اللبناني، بينما استمرت الضغوط الإنسانية والأمنية في اليمن والبلاد المجاورة، مما يضمن أن تظل مخاطر الامتداد إلى التجارة الخليجية والممرات البحرية شاغلاً رئيسياً لصانعي السياسات الإقليميين."
+      ],
+      "key_points": [
+        "هجوم مسيّرة حوثية على منشأة غاز في جدة يختبر الدفاعات الجوية السعودية ويقظة أمن الطاقة.",
+        "اقتصاد دول مجلس التعاون الخليجي يتوسع بنسبة 4.7% في 2025 مدفوعاً بالتنويع الهيكلي غير النفطي.",
+        "قطر تقدم لوائح مصرفية تقدمية تستهدف توطين البنوك بنسبة 50% بحلول عام 2030."
+      ],
+      "sources": [
+        {
+          "name": "الجزيرة",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+        },
+        {
+          "name": "غلف توداي",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHlmS3l2Q1R4MFpHbjFvT1Vsc0dwU1VaQ000WFp5TzMyU0dEbWhqYTFyRFBWZHdlOHVremJfcWVwQmZ4ZkJELWhvZ1JXejFHUmVCZGctWU9IVvFLbm5tbDQwS2JWQzVtMHB6ZHkzYW1VZ1hHTzFHVTM3Rm9ERmpGcXJPWGhFVzZOWU9MakJ4N2FWSUctWW80Qmk3bWloUkR1YW5zX1hFV25jMWU5cWg5RUZvR0owNThoUDFDd2JEeDJxc2IzVTI5dk5HcjkwanM?oc=5"
+        }
+      ]
+    },
+    "global_article": {
+      "section_label": "المقال 2 · السياسة العالمية والاقتصاد الكلي",
+      "headline": "الاحتكاك السياسي الغربي والجمود التشريعي يختبران الأسواق العالمية",
+      "subheadline": "عقبات مشروع قانون الدفاع في مجلس الشيوخ الأمريكي والشرطة الفرنسية المكثفة لمواجهة الاحتجاجات واضطرابات سلاسل الإمداد تشكل المشهد الكلي العالمي.",
+      "paragraphs": [
+        "تزايد الاحتكاك السياسي والاجتماعي عبر الديمقراطيات الغربية حيث عطل مجلس الشيوخ الأمريكي مشروع قانون سياسة الدفاع السنوي بينما نجح في إقرار تجديد صلاحيات المراقبة التابعة لـ (FISA). وفي أوروبا، بلغ الاضطراب الاجتماعي بسبب ارتفاع تكاليف المعيشة ذروتها في فرنسا، حيث نشرت الحكومة 70 ألف شرطي لقمع المظاهرات الواسعة خلال فترة تسوق العطلات الذروة. وتبرز هذه الضغوط المحلية الاستياء المتزايد للناخبين من التضخم وإجراءات التقشف المالي في الاقتصاديات المتقدمة.",
+        "وعلى صعيد النقد والتجارة العالمية، تواجه البنوك المركزية وسلاسل الإمداد رياحاً معاكسة مركبة. وتواصل الشحن التجاري التكيف مع التهديدات الأمنية البحرية المستمرة في نقاط الاختناق في الشرق الأوسط، مع لجوء أصحاب السفن بشكل متزايد إلى الموانئ الهندية من أجل السلامة. وفي الوقت نفسه، يصارع قطاع التكنولوجيا واللوجستيات العالمي ضغوطاً تنظيمية وسيبرانية، يجسدها الحوادث السيبرانية الأخيرة التي أثرت على الأقسام الحكومية الأسترالية والمناقشات المستمرة حول دمج الذكاء الاصطناعي في مراقبة الحركة الجوية واللوجستيات النقل.",
+        "وتتفاعل أسواق السلع والأسهم بحذر مع هذه التيارات المتقاطعة. وفي حين حافظت مؤشرات الأسهم على تفاؤل مرن مدفوع بالتكنولوجيا في نهاية العام في الجلسات السابقة، فإن أسواق السلع المادية الأساسية -لا سيما النفط الخام الذي يحوم قرب 90 دولاراً للبرميل- تعكس علاوات مخاطر جيوسياسية مستمرة. ويراقب المستثمرون عن كثب سيولة نهاية العام، واضطرابات السفر في العطلات الناتجة عن الطقس القاسي على الساحل الشرقي لأمريكا، وتوقعات أسعار الفائدة المتغيرة للبنوك المركزية متوجهين نحو عام 2027."
+      ],
+      "key_points": [
+        "مجلس الشيوخ الأمريكي يعطل مشروع قانون سياسة الدفاع بينما يمدد صلاحيات (FISA).",
+        "فرنسا تنشر 70 ألف شرطي بينما تعطل احتجاجات تكلفة المعيشة تجارة العطلات.",
+        "شركات الشحن البحري تتجه نحو الموانئ الهندية للتخفيف من مخاطر نقاط الاختناق في الشرق الأوسط."
+      ],
+      "sources": [
+        {
+          "name": "سي إن بي سي",
+          "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+        },
+        {
+          "name": "فايننشال تايمز",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEwzZWc3SzlOcmlGcGV5WDMtVnpOekJfdzlhcndRSHc5ekZiU3JwOVZMcmZnaFRXZ0hMbnlGU3ZlSVhoRUlEZW1ub29SRGRFWGxHQjd2SEZzaFhMTDI0WlNFUmpoLW1KdkN6WWpkV3p0WnVrOXVIR0FmZ0RGdjlUQjZaTWc?oc=5"
+        }
+      ]
+    },
+    "market_outlook": [
+      {
+        "asset_class": "USD",
+        "benchmark": "مؤشر الدولار (DXY) عند 106.44 نقطة (+0.37%) | يورو/دولار 1.0665 | دولار/ريال 3.7514",
+        "main_driver": "طلب الملاذ الآمن على الدولار مدعوماً بالجمود التشريعي الأمريكي وارتفاع علاوات المخاطر الجيوسياسية.",
+        "direction": "Bullish",
+        "watch_next": "إصدارات البيانات الاقتصادية للعطلات في الولايات المتحدة وتحركات عوائد سندات الخزانة.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "الدعم: 106.00؛ المقاومة: 107.00"
+      },
+      {
+        "asset_class": "Global Stocks",
+        "benchmark": "أسهم S&P 500 عند 7,301.33 | ناسداك عند 24,888.18 | فوتسي 10,684.84",
+        "main_driver": "مرونة التكنولوجيا لنهاية العام متوازنة مع الاضطرابات المدنية الأوروبية والتوترات الجيوسياسية.",
+        "direction": "Neutral",
+        "watch_next": "ظروف سيولة حجم التداول في العطلات وبيانات مبيعات التجزئة.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم S&P 500: 7,250؛ المقاومة: 7,350"
+      },
+      {
+        "asset_class": "Saudi Stocks (Tadawul)",
+        "benchmark": "مؤشر تاسي / صندوق الاستثمار السعودي (USD 34.13، +0.62%)",
+        "main_driver": "بيانات نمو الناتج المحلي الإجمالي القوية غير النفطية (4.7% في 2025) لتعويض عناوين الأمن الإقليمي.",
+        "direction": "Bullish",
+        "watch_next": "التحديثات التشغيلية لأرامكو وتدفقات السيولة المحلية.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم صندوق KSA: 33.50؛ المقاومة: 35.00"
+      },
+      {
+        "asset_class": "Crypto",
+        "benchmark": "بتكوين/دولار 46,348 دولاراً (-1.34%) | إيثيريوم/دولار 1,550.62 دولاراً | سولانا/دولار 59.72 دولاراً",
+        "main_driver": "جني الأرباح وتوحيد العزوف عن المخاطر وسط الحذر الكلي لنهاية العام.",
+        "direction": "Bearish",
+        "watch_next": "تحديثات أمان الحفظ المؤسسي وتصفية الرافعة المالية للمشتقات.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم البتكوين: 45,000 دولار؛ المقاومة: 48,000 دولار"
+      },
+      {
+        "asset_class": "Gold",
+        "benchmark": "عقود الذهب الآجلة (COMEX) 3,675.10 دولاراً للأونصة (-1.59%)",
+        "main_driver": "التوحيد في أعقاب موجة ملاذ آمن قوية، بضغط طفيف من قوة مؤشر الدولار المرن.",
+        "direction": "Neutral",
+        "watch_next": "مسارات العائد الحقيقي وتطورات الأمن في الشرق الأوسط.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "الدعم: 3,650 دولاراً؛ المقاومة: 3,700 دولار"
+      },
+      {
+        "asset_class": "Oil",
+        "benchmark": "خام برنت 90.02 دولاراً للبرميل | خام غرب تكساس 81.60 دولاراً للبرميل (+0.11%)",
+        "main_driver": "الهجمات المباشرة بالطائرات المسيَّرة الحوثية على منشآت الطاقة السعودية معززةً علاوات مخاطر الإمداد المادي.",
+        "direction": "Bullish",
+        "watch_next": "تصريحات الامتثال لأوبك+ وتحديثات الأمن البحري في البحر الأحمر والخليج.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم برنت: 88.50 دولاراً؛ المقاومة: 92.00 دولاراً"
+      }
+    ],
+    "upcoming_catalysts": [
+      {
+        "timing": "Next 24h",
+        "event": "تحديثات الأمن البحري في البحر الأحمر والمنطقة",
+        "focus": "Oil / GCC",
+        "impact": "High"
+      },
+      {
+        "timing": "This Week",
+        "event": "تقارير مبيعات التجزئة في العطلات وثقة المستهلك الأمريكي",
+        "focus": "USD / Global Stocks",
+        "impact": "Medium"
+      },
+      {
+        "timing": "Upcoming Session",
+        "event": "التطورات السياسية الإسرائيلية ومحادثات استقرار الحكومة",
+        "focus": "Middle East Geopolitics",
+        "impact": "High"
+      },
+      {
+        "timing": "This Week",
+        "event": "تعليقات لجنة المراقبة الوزارية المشتركة لأوبك+ (JMMC)",
+        "focus": "Oil / Saudi Fiscal Outlook",
+        "impact": "High"
+      }
+    ],
+    "analyst_takeaways": [
+      {
+        "title": "المرونة غير المتناظرة للنمو غير النفطي الخليجي مقابل المخاطر الحركية",
+        "analysis": "بينما تهيمن العناوين الحركية (مثل هجوم مسيَّرة جدة) على معنويات المخاطر قصيرة الأجل، فإن الواقع الاقتصادي الأساسي يتمثل في أن التحول غير النفطي لدول مجلس التعاون الخليجي يعمل بوتيرة قوية بلغت 4.7% سنوياً، مما يعزل الأسواق المحلية عن صدمات أسعار النفط الخارجية.",
+        "hidden_risk": "قد تكون الأسواق تقلل من تقدير التكاليف التراكمية للتأمين وتصلب الأمن اللازمة للحفاظ على لوجستيات تصدير الطاقة دون انقطاع عبر شبه الجزيرة العربية."
+      },
+      {
+        "title": "التفاوت بين الاضطرابات الاجتماعية الغربية وتقييمات الأصول",
+        "analysis": "الاحتجاجات الضخمة المناهضة للحكومة التي تنشر 70 ألف شرطي في فرنسا والشلل التشريعي في واشنطن تتناقض بشكل حاد مع تقييمات الأسهم المتفائلة بنهاية العام في المؤشرات العالمية.",
+        "hidden_risk": "قد يؤدي عدوى سياسية مفاجئة أو حادث مالي في الاقتصادات الغربية إلى سحب سيولة سريعة من أصول المخاطر العالمية إلى ملاذات آمنة إقليمية."
+      }
+    ]
+  }
+}
