@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "20 Dec 2026, 18:56 AST",
-  "updated_at_utc": "2026-12-20 15:56 UTC",
-  "total_editions": 22,
+  "updated_at_riyadh": "20 Dec 2026, 23:26 AST",
+  "updated_at_utc": "2026-12-20 20:26 UTC",
+  "total_editions": 23,
   "editions": [
+    {
+      "edition_id": "2026-12-20-2026-evening",
+      "edition": "Evening Edition",
+      "generated_at_riyadh": "20 Dec 2026, 23:26 AST",
+      "generated_at_utc": "2026-12-20 20:26 UTC",
+      "executive_summary": "Brent crude holds firm at $90.02/bbl and WTI at $81.25/bbl against a backdrop of escalating regional security concerns, including Houthi threats targeting Saudi infrastructure and domestic Iranian energy restrictions. Meanwhile, global risk assets trade cautiously as the US Senate advances stringent AI chip export controls and regional tensions flare across Lebanon and Israel.",
+      "top_headline": "Houthi-linked drone targets Jeddah gas company as Saudi coalition intercepts airborne threat",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-20-2026-evening.json"
+    },
     {
       "edition_id": "2026-12-20-1556-evening",
       "edition": "Evening Edition",

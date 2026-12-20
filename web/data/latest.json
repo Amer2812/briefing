@@ -1,253 +1,251 @@
 {
   "edition": "Evening Edition",
-  "generated_at_riyadh": "20 Dec 2026, 18:56 AST",
-  "generated_at_utc": "2026-12-20 15:56 UTC",
-  "executive_summary": "Brent crude holds firm at $90.02/bbl and WTI at $81.60/bbl as regional security tensions remain heightened following Houthi threats against Saudi energy infrastructure. Meanwhile, global markets digest renewed US export controls, ongoing European protests, and escalating political showdowns in the Middle East.",
+  "generated_at_riyadh": "20 Dec 2026, 23:26 AST",
+  "generated_at_utc": "2026-12-20 20:26 UTC",
+  "executive_summary": "Brent crude holds firm at $90.02/bbl and WTI at $81.25/bbl against a backdrop of escalating regional security concerns, including Houthi threats targeting Saudi infrastructure and domestic Iranian energy restrictions. Meanwhile, global risk assets trade cautiously as the US Senate advances stringent AI chip export controls and regional tensions flare across Lebanon and Israel.",
   "urgent_alerts": [
     {
       "rank": 1,
       "urgency": "CRITICAL",
-      "headline": "Houthi Threats and Intercepted Missiles Target Saudi Ports and Energy Infrastructure",
-      "summary": "The Saudi-led coalition intercepted a cruise missile as the Houthis renewed public threats to strike Saudi ports and energy facilities following previous attacks in Jeddah. Regional defense systems remain on high alert to secure critical petroleum assets.",
-      "impact": "Directly impacts regional energy security risk premiums and maritime logistics across the Red Sea corridor.",
-      "source_name": "Middle East Eye",
-      "source_url": "https://www.middleeasteye.net"
+      "headline": "Houthi-linked drone targets Jeddah gas company as Saudi coalition intercepts airborne threat",
+      "summary": "A coalition-confirmed drone strike hit the Khazeen liquefied petroleum gas company in Jeddah, while air defense systems successfully neutralized related missile threats.",
+      "impact": "Highlights direct, ongoing risks to vital Saudi energy installations, sustaining a geopolitical risk premium across global oil markets.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
     },
     {
       "rank": 2,
       "urgency": "HIGH",
-      "headline": "Fresh Ukrainian Strikes on Crimean Bridge Suspend Rail Traffic",
-      "summary": "Ukrainian forces targeted the Crimean Bridge for the second time in days, resulting in suspended rail services as engineering teams inspect structural damage. The ongoing campaign aims to sever vital Russian logistical supply lines.",
-      "impact": "Escalates Black Sea theater volatility and reinforces systemic European geopolitical risk.",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+      "headline": "US Senate passes aggressive AI chip export control bills amid Nvidia oversight push",
+      "summary": "The US Senate cleared comprehensive export control legislation incorporating the AI Overwatch Act and Chip Security Act, sending the package to the House.",
+      "impact": "Tightens global technology restrictions, accelerating US-China tech decoupling and forcing multinational tech firms to restructure supply chains.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
     },
     {
       "rank": 3,
       "urgency": "HIGH",
-      "headline": "Suspected Explosion Near Tehran Kills Two Senior Iranian Figures",
-      "summary": "An explosion near Tehran killed a senior expert and his driver in what Iranian judiciary officials are investigating as a suspected targeted assassination. The incident compounds domestic security anxieties amid winter energy shortages.",
-      "impact": "Heightens latent risks of Iranian retaliation and broadens Middle East security friction.",
+      "headline": "Mass Hezbollah rally in central Beirut turns violent as clashes leave casualties",
+      "summary": "Tens of thousands of Hezbollah supporters demonstrated in Beirut amid a deep standoff with the Lebanese state, resulting in gunfire and fatalities.",
+      "impact": "Deepens internal Lebanese instability, increasing the risk of wider spillover effects across the Levant and broader Middle East.",
       "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally"
     },
     {
       "rank": 4,
       "urgency": "ELEVATED",
-      "headline": "Tens of Thousands of Hezbollah Supporters Stage Mass Protest in Central Beirut",
-      "summary": "Hezbollah organized a massive rally near government headquarters in central Beirut, marking one of the most severe political power struggles with the Lebanese state in nearly two decades.",
-      "impact": "Deepens domestic Lebanese institutional instability with potential spillovers into wider Levantine stability.",
-      "source_name": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+      "headline": "Iran orders government shutdown on Tuesday to combat severe domestic energy crisis",
+      "summary": "Tehran mandated a government closure to conserve power as tightening US sanctions and internal inefficiencies cripple domestic energy infrastructure.",
+      "impact": "Exposes acute regime fragility in Iran, potentially escalating geopolitical posturing or miscalculation risks in the Gulf.",
+      "source_name": "CBS News",
+      "source_url": "https://www.cbsnews.com"
     },
     {
       "rank": 5,
       "urgency": "ELEVATED",
-      "headline": "US Senate Passes Advanced Chip Export Controls Headed for House Vote",
-      "summary": "The US Senate successfully passed sweeping semiconductor export controls, pushing the restrictive trade legislation to the House for final votes. The move signals continued bipartisan appetite for technological decoupling.",
-      "impact": "Affects global semiconductor supply chains, capital flows, and international tech trade dynamics.",
-      "source_name": "Bloomberg",
-      "source_url": "https://www.bloomberg.com"
+      "headline": "Fresh Ukrainian strikes on Crimean Bridge suspend rail traffic",
+      "summary": "Ukrainian missile and drone operations inflicted structural damage on the Crimean Bridge, halting all cross-strait rail services as safety inspections commence.",
+      "impact": "Maintains high Eastern European kinetic tension, reinforcing global commodity supply sensitivities heading into year-end.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
     }
   ],
   "regional_article": {
     "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
-    "headline": "GCC Energy Resilience and Strategic Trade Deepen Amid Regional Security Pressures",
-    "subheadline": "Gulf economies accelerate infrastructure diversification and pipeline expansions to mitigate maritime transit risks.",
+    "headline": "GCC Accelerates Infrastructure and Energy Diversification Amid Heightened Levant and Red Sea Friction",
+    "subheadline": "Gulf economies solidify economic expansion through major urban builds and pipeline alternatives while managing security spillovers.",
     "paragraphs": [
-      "Saudi Arabia continues to demonstrate exceptional macroeconomic resilience, with the Tadawul All Share Index closing up 1.29% and the iShares MSCI Saudi ETF (KSA) trading at $34.13. Official trade data highlights a major structural shift as China's imports of Saudi crude surged by 60% in November to reach 2.93 million barrels per day. This robust demand cements the Kingdom's core position in Asian energy markets even as domestic authorities execute comprehensive debt management strategies across $232.6 billion in projected GCC maturities through 2031.",
-      "Across the broader Gulf Cooperation Council, financial institutions and sovereign wealth funds are deepening their strategic positioning. Major global financial institutions including Goldman Sachs, JPMorgan, and UBS are aggressively expanding their UAE wealth management operations despite regional security headlines. Meanwhile, Qatar has established a firm national employment target of 50% for its banking sector by 2030, reinforcing long-term human capital localization goals across the region.",
-      "Geopolitically, the wider Middle East remains locked in a complex web of friction. Houthi threats directed at Saudi ports and the interception of cruise missiles by coalition forces underscore the persistent kinetic risks emanating from Yemen. Simultaneously, a suspected assassination near Tehran that killed two individuals and mass political rallies by Hezbollah in central Beirut illustrate intensifying domestic and cross-border power struggles, prompting Gulf policymakers to accelerate alternative export pipeline investments to bypass the Strait of Hormuz."
+      "Saudi Arabia continues to advance its domestic transformation agenda at a rapid pace. Recent awards, such as the Inmar-backed TGCC Middle East securing a $394 million share of Riyadh construction projects, alongside institutional portfolio expansions like PIF integrating Electronic Arts into Savvy Games Group, demonstrate robust non-oil economic momentum. These initiatives are supported by strong domestic liquidity and an accommodating fiscal stance buoyed by resilient oil revenues.",
+      "Across the broader GCC, economic diversification remains the central priority. Qatar established a 50% national employment target for its banking sector by 2030, while the National Bank of Egypt received clearance to expand operations in the UAE following strategic asset takeovers. Concurrently, Gulf policymakers are fast-tracking major Middle East oil pipeline expansions to bypass traditional maritime choke points like the Strait of Hormuz, mitigating regional transport vulnerabilities for 2027.",
+      "Wider regional security dynamics remain complex. While Saudi air defenses successfully managed regional intercept alerts in Jazan and countered Houthi threats against energy sites, Lebanon experienced severe internal friction marked by mass Hezbollah rallies and deadly clashes in Beirut. Simultaneously, intense political protests against the Israeli government and sweeping West Bank raids underscore a volatile geopolitical perimeter surrounding the Arabian Peninsula."
     ],
     "key_points": [
-      "Saudi Arabia's crude exports to China surged 60% in November to 2.93 million barrels per day.",
-      "Tadawul All Share Index rose 1.29% at close, reflecting solid domestic economic sentiment.",
-      "GCC states are actively investing in pipeline expansions to mitigate reliance on the Strait of Hormuz."
+      "Tadawul All Share Index closed higher with strong institutional support as major urban construction contracts are finalized.",
+      "GCC nations accelerate alternative crude pipeline routes to minimize exposure to Strait of Hormuz transit risks.",
+      "Active defense measures successfully safeguard Saudi critical energy infrastructure amid persistent regional militant threats."
     ],
     "sources": [
       {
-        "name": "Forbes Middle East",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYWpOeF9pSHVqcF82blU5Y3FmZVFzME9iZ1hrLTJSWGlTd1NNNXBEWkJwUXVVNWY4c0piVDhJQzIyZnEzcVRNOHpwaUo2amZMREp1cDhqOThpZDl3Tjdia2NpY05DU2hKSXB0dTFfYVRMMTI0NmhWODNxWlRCX1gwOFpBMGVZQ3lTOVc2YXNUNDQ5cUx1ZW11S2RES3R1WTFxRXljWUFFaTA1TDBQQndjU3B3blFhVFhKNndWUVMtd1lXcHB6ZGdxdjl1TDhseDNZN2NKaGRyWQ"
+        "name": "IntelliNews",
+        "url": "https://www.intellinews.com"
       },
       {
-        "name": "Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOG1heUEySjd6eVgwZ25rMUJfaGhOVndLTGV5WFQ3dVp1eVN6aVdZVktCQjBKQ2FoOTRNbDBJZ21ad1ZDUDJOejcxeE91SjRFMEVLM1ByOUM1b0JNdjhUSnJkYmw2ZlRsM056SlFpRkNybHF4UmM4d3BoMmgycmZsc2xsRkRBNVVMM1RGVnhLWVlpVGhrZnNRQTZmNlhGUFVpMTZ5UlNaUEw5aFpyMnhRQ1hLV1RxQjdyb3JQRC1mT3ViT0R0"
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com"
       }
     ]
   },
   "global_article": {
     "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
-    "headline": "Global Markets Navigate Geopolitical Friction, Export Controls, and European Civil Unrest",
-    "subheadline": "Central banks and legislators grapple with trade fragmentation, infrastructure sabotage, and widespread social protests.",
+    "headline": "US Senate Advances Sweeping Semiconductor Controls While Global Markets Digest Geopolitical Flashpoints",
+    "subheadline": "Legislative tightening on AI chips and escalating European-Middle Eastern flashpoints set a cautious tone for international asset allocation.",
     "paragraphs": [
-      "Western capitals are confronting multiple overlapping domestic and international crises as the year draws to a close. In the United States, the Senate has advanced stringent chip export controls to the House, signaling bipartisan resolve to restrict advanced technological transfers. Meanwhile, political friction remains intense domestically, highlighted by vice-presidential appearances at conservative forums drawing vocal public pushback. In Europe, widespread anti-government protests have prompted authorities—such as French security forces—to deploy massive police contingents and effect hundreds of arrests amid the busy holiday shopping season.",
-      "On the macroeconomic front, global equity benchmarks remain broadly resilient despite tightening credit conditions. S&P 500 futures and global indices are supported by rotating investor interest into dividend-yielding instruments and select defensive sectors, even as lenders impose harsher terms on high-valuation artificial intelligence firms like OpenAI. Bond yields remain sensitive to persistent fiscal deficit concerns in major Western economies, while currency markets show moderate dollar strength measured by the DXY index holding near 106.44.",
-      "The intersection of geopolitical conflict and global commerce is increasingly visible in maritime and supply chain vulnerabilities. Sustained Ukrainian attacks on strategic Russian logistics arteries like the Crimean Bridge, combined with heightened security risks across Black Sea shipping lanes, continue to disrupt regional grain and energy flows. These friction points reinforce a macro regime defined by selective risk-off positioning and heightened vigilance over critical international trade corridors."
+      "In Washington, the US legislative machinery concluded a high-stakes week as the Senate approved stringent AI chip export control legislation—incorporating the AI Overwatch Act and Chip Security Act—while separately wrestling with defense budget appropriations. These measures reflect a bipartisan consensus to lock down advanced domestic semiconductor technologies against foreign competitors, directly impacting multinational tech valuations and global supply chains.",
+      "In Europe and Eurasia, geopolitical friction persists unabated. Fresh Ukrainian strikes on the Crimean Bridge successfully halted rail transit, while Black Sea security concerns remain elevated as Romania reiterates responsibility for regional drone incidents. Meanwhile, diplomatic efforts around pre-holiday prisoner releases and localized ceasefires provide marginal relief against a backdrop of hardened geopolitical divides.",
+      "Global macro markets are pricing in these overlapping supply and regulatory shocks. Investors are rotating toward defensive income strategies, with dividend-paying equities outperforming broader indexes. As central banks navigate sticky growth and regulatory hurdles, capital flows increasingly favor jurisdictions with stable fiscal profiles and secure supply chains, such as the GCC."
     ],
     "key_points": [
-      "US Senate passes advanced semiconductor export controls, moving legislation to the House.",
-      "Massive police deployments across France fail to stem widespread anti-government protests during the holiday season.",
-      "Persistent infrastructure strikes in the Black Sea theater disrupt regional transportation networks."
+      "US Senate passes comprehensive AI chip export controls, increasing compliance burdens for global semiconductor manufacturers.",
+      "Ukrainian kinetic strikes on the Crimean Bridge disrupt critical transport infrastructure, maintaining regional war premiums.",
+      "Global institutional investors favor dividend-yielding assets to cushion against year-end macroeconomic and regulatory volatility."
     ],
     "sources": [
       {
-        "name": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ"
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
       },
       {
-        "name": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw"
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
       }
     ]
   },
   "market_outlook": [
     {
       "asset_class": "USD",
-      "benchmark": "DXY at 106.44 pts (+0.37% 1D) | EUR/USD 1.0665 | USD/SAR 3.7514",
-      "main_driver": "Safe-haven demand underpinned by Middle Eastern kinetic risks and US monetary policy positioning.",
+      "benchmark": "DXY at 106.44 pts (+0.37%) | EUR/USD 1.0665 | USD/SAR 3.7514",
+      "main_driver": "Safe-haven inflows supported by US legislative friction and heightened Middle East security tensions.",
       "direction": "Bullish",
-      "watch_next": "US durable goods orders and incoming Fed commentary.",
+      "watch_next": "US fiscal budget votes and holiday liquidity thinning.",
       "conviction": "Medium",
       "time_horizon": "24-72h",
-      "key_levels": "Support 106.00, Resistance 107.00"
+      "key_levels": "DXY resistance at 106.80, support at 106.10; USD/SAR firm at 3.7514"
     },
     {
       "asset_class": "Global Stocks",
-      "benchmark": "S&P 500 (^GSPC): 7,301.33 pts (+1.46%) | Nasdaq (^IXIC): 24,888.18 pts",
-      "main_driver": "End-of-year portfolio rebalancing and resilience in mega-cap technology despite export control headwinds.",
+      "benchmark": "S&P 500: 7,301.33 pts (+1.46%); Nasdaq: 24,888.18 pts (+1.92%)",
+      "main_driver": "Strong tech momentum counterbalanced by new congressional export restrictions and valuation fatigue.",
       "direction": "Neutral",
-      "watch_next": "House legislative votes on semiconductor export controls.",
-      "conviction": "Low",
+      "watch_next": "House action on Senate export control bills and year-end rebalancing flows.",
+      "conviction": "Medium",
       "time_horizon": "24-72h",
-      "key_levels": "S&P 500 support 7,250, Resistance 7,350"
+      "key_levels": "S&P 500 support at 7,250 pts, resistance at 7,350 pts"
     },
     {
       "asset_class": "Saudi Stocks (Tadawul)",
       "benchmark": "TASI up 1.29% | iShares MSCI Saudi ETF (KSA): $34.13 (+0.62%)",
-      "main_driver": "Robust non-oil sector growth, strong corporate earnings visibility, and surging Chinese crude intake.",
+      "main_driver": "Robust domestic liquidity, mega-project contract awards, and favorable non-oil GDP expansion.",
       "direction": "Bullish",
-      "watch_next": "Aramco operational updates and fourth-quarter corporate guidance.",
+      "watch_next": "Tadawul corporate announcements and fourth-quarter capital expenditure updates.",
       "conviction": "High",
       "time_horizon": "24-72h",
-      "key_levels": "TASI support 12,100, Resistance 12,450"
+      "key_levels": "KSA ETF support at $33.80, resistance at $34.50"
     },
     {
       "asset_class": "Crypto",
-      "benchmark": "BTC-USD: $46,400.00 (-1.97%) | ETH-USD: $1,533.19 (-1.96%)",
-      "main_driver": "Macro risk-off sentiment and profit-taking across digital asset holdings ahead of holiday liquidity thinning.",
-      "direction": "Bearish",
-      "watch_next": "Institutional ETF flow data and leverage liquidations.",
-      "conviction": "Medium",
+      "benchmark": "BTC-USD: $46,844.00 (-0.21%); ETH-USD: $1,555.33 (+0.59%); SOL-USD: $60.47 (+1.15%)",
+      "main_driver": "Consolidation phase following macroeconomic risk repricing and holiday liquidity adjustments.",
+      "direction": "Neutral",
+      "watch_next": "Institutional derivative positioning and broader risk sentiment.",
+      "conviction": "Low",
       "time_horizon": "24-72h",
-      "key_levels": "BTC support $45,000, Resistance $48,000"
+      "key_levels": "BTC support at $45,500, resistance at $48,000"
     },
     {
       "asset_class": "Gold",
-      "benchmark": "COMEX Gold Futures (GC=F): $3,675.10/oz (-1.59%)",
-      "main_driver": "Profit-taking following record highs, tempered slightly by safe-haven demand from geopolitical flare-ups.",
-      "direction": "Neutral",
-      "watch_next": "US Treasury yield fluctuations and Middle Eastern security developments.",
+      "benchmark": "COMEX Gold Futures (GC=F): $3,677.90/oz",
+      "main_driver": "Persistent geopolitical risk premium stemming from Middle Eastern and Eastern European conflicts.",
+      "direction": "Bullish",
+      "watch_next": "Central bank bullion acquisition data and DXY fluctuations.",
       "conviction": "Medium",
       "time_horizon": "24-72h",
-      "key_levels": "Support $3,650, Resistance $3,720"
+      "key_levels": "Support at $3,650/oz, resistance at $3,700/oz"
     },
     {
       "asset_class": "Oil",
-      "benchmark": "Brent Crude (BZ=F): $90.02/bbl | WTI Crude (CL=F): $81.60/bbl (+0.11%)",
-      "main_driver": "Geopolitical risk premium stemming from Houthi attacks, Strait of Hormuz tensions, and strong Chinese demand.",
+      "benchmark": "Brent Crude (BZ=F): $90.02/bbl; WTI Crude (CL=F): $81.25/bbl",
+      "main_driver": "Active security risks around Red Sea energy transit and Iranian domestic supply disruptions.",
       "direction": "Bullish",
-      "watch_next": "OPEC+ compliance reports and Red Sea maritime security updates.",
+      "watch_next": "OPEC+ compliance statements and maritime security updates in the Gulf of Aden.",
       "conviction": "High",
       "time_horizon": "24-72h",
-      "key_levels": "Brent support $88.50, Resistance $92.00"
+      "key_levels": "Brent support at $89.00, resistance at $91.50; WTI support at $80.00"
     }
   ],
   "analyst_takeaways": [
     {
-      "title": "The Strategic Divergence Between Oil Markets and Equity Risk Pricing",
-      "analysis": "While global equity markets are pricing in benign macroeconomic conditions with the S&P 500 holding above 7,300, energy markets are aggressively maintaining a $90/bbl floor in Brent. This divergence underscores that energy traders are correctly pricing structural Middle Eastern supply vulnerability and maritime transit choke points that broader equities are temporarily discounting.",
-      "hidden_risk": "A sudden escalation in regional kinetic activity could trigger a rapid repricing in global equities as energy input costs surge past corporate margin thresholds."
+      "title": "The Decoupling Dividend: Regional Hubs as Tech Refuges",
+      "analysis": "As US legislative bodies cement strict semiconductor export controls, global tech firms are actively seeking neutral, well-capitalized jurisdictions. The GCC—backed by massive sovereign AI investments and state-of-the-art infrastructure—is uniquely positioned to capture displaced technology capital.",
+      "hidden_risk": "Over-reliance on US regulatory compliance frameworks could create secondary friction points for Gulf tech joint ventures if export compliance definitions broaden."
     },
     {
-      "title": "Asian Energy Corridor Realignment Under Vision 2030",
-      "analysis": "The 60% surge in Chinese imports of Saudi crude to 2.93 million barrels per day illustrates a structural locking of energy trade flows between the GCC and East Asia. This trend validates Saudi Arabia's downstream integration strategy, insulating state revenues from Western economic sluggishness and decoupling fiscal health from OECD demand cycles.",
-      "hidden_risk": "Over-reliance on East Asian refining demand exposes Gulf exporters to localized industrial slowdowns or secondary trade friction arising from US-China tech restrictions."
+      "title": "Strait of Hormuz Bypass and the Structural Shift in Oil Pricing",
+      "analysis": "The sustained push by Gulf producers to expand east-west pipeline capacity is fundamentally altering the risk calculus of Middle Eastern oil delivery, neutralizing traditional strait-chokepoint risk premiums over a multi-year horizon.",
+      "hidden_risk": "Short-term pipeline vulnerability during transition phases could trigger localized security incidents before alternate networks reach full operational redundancy."
     },
     {
-      "title": "The Hidden Vulnerability of Sovereign Debt Maturities in Emerging Markets",
-      "analysis": "With Saudi Arabia leading the GCC with $232.6 billion in scheduled debt maturities through 2031, regional debt management is entering a critical execution phase. While current high oil revenues and strong sovereign ratings ensure comfortable servicing capacity, secondary emerging market contagion could tighten international syndication spreads.",
-      "hidden_risk": "Prolonged high global interest rates combined with regional geopolitical risk could compress debt issuance windows, forcing greater reliance on domestic banking liquidity."
+      "title": "Iranian Domestic Strain vs. Regional Proxy Posture",
+      "analysis": "Mandatory government shutdowns in Iran highlight severe domestic energy and economic exhaustion under tightening sanctions, which may paradoxically increase aggressive asymmetric proxy behavior as a regime diversion.",
+      "hidden_risk": "Markets are heavily pricing economic collapse in Iran while underestimating the regime's capacity to weaponize regional proxies to disrupt maritime and energy flows."
     }
   ],
   "provider_used": "Gemini gemini-3.5-flash-lite",
-  "edition_id": "2026-12-20-1556-evening",
+  "edition_id": "2026-12-20-2026-evening",
   "risk_radar": {
-    "overall_score": 58,
+    "overall_score": 62,
     "regime_label": "Geopolitical Stress",
-    "summary": "Composite risk posture remains elevated due to active Middle East security frictions and cross-border maritime and energy threats.",
+    "summary": "Elevated regional security friction and tightening US technology controls keep composite risk posture on high alert.",
     "dimensions": [
       {
         "label": "Saudi & GCC Stability",
-        "score": 32,
-        "status": "Low",
-        "rationale": "GCC sovereign debt and financial institutions maintain high resilience despite regional kinetic frictions."
+        "score": 38,
+        "status": "Moderate",
+        "rationale": "Active coalition defense capabilities maintain stability following regional intercept alerts in Jazan."
       },
       {
         "label": "Middle East Geopolitics",
-        "score": 68,
+        "score": 75,
         "status": "High",
-        "rationale": "Houthi threats, suspected targeted assassinations near Tehran, and Hezbollah power struggles drive elevated stress."
+        "rationale": "Severe political friction in Israel, mass protests in Beirut, and Houthi threats compound regional volatility."
       },
       {
         "label": "Global Macro & Rates",
-        "score": 60,
-        "status": "Elevated",
-        "rationale": "US Senate movement on chip export controls and persistent debt maturities shape tightening cross-border capital conditions."
+        "score": 58,
+        "status": "Moderate",
+        "rationale": "US legislative battles over defense funding and export controls weigh on policy visibility."
       },
       {
         "label": "Energy & Commodity Vol",
-        "score": 64,
+        "score": 65,
         "status": "Elevated",
-        "rationale": "Brent at $90.02/bbl reflects supply security premiums and ongoing discussions over Strait of Hormuz transit dependencies."
+        "rationale": "Brent holds at $90.02/bbl as shipping and pipeline security premium persists in the Middle East."
       }
     ]
   },
   "what_changed": [
-    "Houthi threats targeting Saudi ports and maritime infrastructure have maintained high defensive alert levels across the Saudi-led coalition.",
-    "Ukraine launched fresh strikes on Putin's Crimean Bridge, disrupting rail traffic and exacerbating Black Sea security friction.",
-    "US Senate advancement of chip export controls sets up a legislative showdown in the House, heightening global technology supply chain scrutiny."
+    "Houthi threats and coalition interception activity around Saudi ports and Jeddah gas assets underscore persistent regional security premiums.",
+    "US Senate advanced sweeping AI chip export control bills, intensifying tech bifurcation pressures affecting global semiconductor supply chains.",
+    "Iran ordered government shutdowns due to severe energy constraints, compounding domestic vulnerability under tighter Western sanctions."
   ],
   "upcoming_catalysts": [
     {
       "timing": "Next 24h",
-      "event": "US House deliberation on semiconductor export control legislation",
+      "event": "US House deliberation on Senate-passed AI chip export control and defense measures",
       "focus": "Global Stocks / Technology",
       "impact": "High"
     },
     {
       "timing": "This Week",
-      "event": "OPEC+ Joint Ministerial Monitoring Committee (JMMC) informal policy assessments",
-      "focus": "Oil / GCC Macro",
+      "event": "OPEC+ JMMC pipeline security and regional export routing briefings",
+      "focus": "Oil / GCC",
       "impact": "High"
     },
     {
       "timing": "This Week",
-      "event": "US Q3 GDP final revision and personal consumption expenditures (PCE) price index",
-      "focus": "USD / Global Rates",
-      "impact": "High"
-    },
-    {
-      "timing": "Upcoming Session",
-      "event": "Tadawul corporate announcements regarding 2027 capital expenditure budgets",
-      "focus": "Saudi Stocks / KSA",
+      "event": "Year-end institutional portfolio rebalancing and holiday liquidity contraction",
+      "focus": "Global Macro / FX",
       "impact": "Medium"
     }
   ],
   "saudi_gcc_pulse": {
-    "oil_fiscal_signal": "Brent crude trading at $90.02/bbl and WTI at $81.60/bbl provide robust fiscal cushions for Saudi Arabia's Vision 2030 capital deployment.",
-    "sar_liquidity_tone": "The USD/SAR exchange rate remains perfectly anchored at 3.7514, reflecting enduring confidence in the currency peg amid stable Gulf liquidity conditions.",
-    "tadawul_flow_bias": "Tadawul All Share Index closed higher with TASI up 1.29% and the iShares MSCI Saudi ETF (KSA) at $34.13, supported by strong non-oil economic momentum and heavy Chinese imports of Saudi crude.",
-    "strategic_note": "China's 60% surge in Saudi crude imports to 2.93 million barrels per day in November underscores the deepening bilateral energy corridor underpinning Vision 2030."
+    "oil_fiscal_signal": "Brent at $90.02/bbl and WTI at $81.25/bbl provide robust fiscal cushion for Saudi Arabia's Vision 2030 capital allocations, with Gulf states increasingly investing in pipeline expansions to bypass maritime choke points.",
+    "sar_liquidity_tone": "The USD/SAR exchange rate remains perfectly anchored at 3.7514, supported by SAMA's disciplined monetary alignment with Fed policy and robust domestic banking liquidity.",
+    "tadawul_flow_bias": "The Tadawul All Share Index closed up 1.29% while the KSA ETF trades at $34.13 (+0.62%), benefiting from expansive local investment activity and large-scale urban infrastructure awards.",
+    "strategic_note": "Kingdom leadership continues to aggressively execute capital projects, exemplified by TGCC Middle East securing a major $394mn Riyadh build share, aligning with long-term diversification goals."
   },
   "grounding_sources": [],
   "raw_market_quotes": [
@@ -281,10 +279,10 @@
       "symbol": "USD/SAR",
       "price": 3.7514,
       "currency": "SAR",
-      "change": 0.0009,
-      "change_pct": 0.02,
+      "change": null,
+      "change_pct": null,
       "five_day_pct": null,
-      "as_of": "2026-12-20T06:59:00.000-0500",
+      "as_of": "2026-12-20T15:26:00.000-0500",
       "provider": "CNBC"
     },
     {
@@ -351,46 +349,46 @@
       "category": "Crypto",
       "name": "Bitcoin (BTC)",
       "symbol": "BTC-USD",
-      "price": 46400.0,
+      "price": 46844.0,
       "currency": "USD",
       "change": null,
-      "change_pct": -1.9656325749449022,
+      "change_pct": -0.21491983538730725,
       "five_day_pct": null,
-      "as_of": "2026-12-20 15:55 UTC",
+      "as_of": "2026-12-20 20:24 UTC",
       "provider": "CoinGecko"
     },
     {
       "category": "Crypto",
       "name": "Ethereum (ETH)",
       "symbol": "ETH-USD",
-      "price": 1533.19,
+      "price": 1555.33,
       "currency": "USD",
       "change": null,
-      "change_pct": -1.9557218285014273,
+      "change_pct": 0.5941067676684323,
       "five_day_pct": null,
-      "as_of": "2026-12-20 15:55 UTC",
+      "as_of": "2026-12-20 20:24 UTC",
       "provider": "CoinGecko"
     },
     {
       "category": "Crypto",
       "name": "Solana (SOL)",
       "symbol": "SOL-USD",
-      "price": 60.03,
+      "price": 60.47,
       "currency": "USD",
       "change": null,
-      "change_pct": -0.5536552834922478,
+      "change_pct": 1.145597903967194,
       "five_day_pct": null,
-      "as_of": "2026-12-20 15:55 UTC",
+      "as_of": "2026-12-20 20:24 UTC",
       "provider": "CoinGecko"
     },
     {
       "category": "Gold",
       "name": "Gold Futures (COMEX)",
       "symbol": "GC=F",
-      "price": 3675.1,
+      "price": 3677.9,
       "currency": "USD/oz",
-      "change": -59.5,
-      "change_pct": -1.59,
+      "change": null,
+      "change_pct": null,
       "five_day_pct": null,
       "as_of": "2026-12-19",
       "provider": "CNBC"
@@ -411,10 +409,10 @@
       "category": "Oil",
       "name": "WTI Crude",
       "symbol": "CL=F",
-      "price": 81.6,
+      "price": 81.25,
       "currency": "USD/bbl",
-      "change": 0.09,
-      "change_pct": 0.11,
+      "change": null,
+      "change_pct": null,
       "five_day_pct": null,
       "as_of": "2026-12-19",
       "provider": "CNBC"
@@ -422,58 +420,175 @@
   ],
   "raw_regional_news": [
     {
-      "title": "U.S. Dollar Falls 5 Piasters in Egypt to Settle at EGP 54.20 for Sale",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZW41bnJmWWtVQ2ROVWdPR25wUEt2UEpFMHFjWXFkb2VoTUs2WDJyTEdpVXhlSmdjSG9pUFVhVl9nLWZmdE12aWVQdFoyTUlzWXprVmVjUEF1N2YxWnFTeFVMTXppYzRHZE15WGRnOGJCX3RzQlE?oc=5",
-      "source": "BigGo Finance",
-      "published": "2026-12-20 15:35 UTC",
+      "title": "Riyadh Book Fair awards five SAR50,000 publishing prizes: the winners",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlpxTWhnVV9NSnJTM00tRXNic1JiUURZVVJXN1BkZGNBSFR1MVN5ZXhEQnpoeGpFbmZuNGYtck9HUlFLRk4yZnlSb0owWnFlbE0zSDZIMGJzUktMUFdobVF4WllHZWpRTXl4VzVid3Vaa2lfWkQxcWp4czc1amR5V202VkpVUFVNVDB3RFJXQQ?oc=5",
+      "source": "houseofsaud.com",
+      "published": "2026-12-20 20:09 UTC",
       "summary": "",
       "region": "regional",
-      "published_ts": 1797780900.0
+      "published_ts": 1797797347.0
     },
     {
-      "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20 15:16 UTC",
-      "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+      "published": "2026-12-20 20:01 UTC",
+      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
       "region": "regional",
-      "published_ts": 1797779770.0
+      "published_ts": 1797796883.0
     },
     {
-      "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20 15:03 UTC",
-      "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+      "published": "2026-12-20 19:32 UTC",
+      "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
       "region": "regional",
-      "published_ts": 1797778997.0
+      "published_ts": 1797795177.0
     },
     {
-      "title": "Explosion near Tehran kills two in suspected assassination",
-      "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20 14:58 UTC",
-      "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+      "published": "2026-12-20 18:37 UTC",
+      "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
       "region": "regional",
-      "published_ts": 1797778720.0
+      "published_ts": 1797791864.0
     },
     {
-      "title": "Nine Months of Lies",
-      "link": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-20 14:51 UTC",
-      "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+      "published": "2026-12-20 18:33 UTC",
+      "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
       "region": "regional",
-      "published_ts": 1797778299.0
+      "published_ts": 1797791597.0
+    },
+    {
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 18:25 UTC",
+      "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+      "region": "regional",
+      "published_ts": 1797791129.0
+    },
+    {
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 18:09 UTC",
+      "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "region": "regional",
+      "published_ts": 1797790195.0
     },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Middle East",
-      "published": "2026-12-20 14:38 UTC",
+      "published": "2026-12-20 17:57 UTC",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "region": "regional",
-      "published_ts": 1797777503.0
+      "published_ts": 1797789428.0
+    },
+    {
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 17:55 UTC",
+      "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "region": "regional",
+      "published_ts": 1797789317.0
+    },
+    {
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20 17:46 UTC",
+      "summary": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "region": "regional",
+      "published_ts": 1797788767.0
+    },
+    {
+      "title": "National Bank Of Egypt Gets Nod To Start UAE Operations After Banq Misr Branch Takeover",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzQyOE1kX2pGU2tNUk1iZ1huY3hYcTg4VHNhMlNpenJKX3cxQU14bTdxWGZyeDBGYV9tX20tUmFtMzY2RnEzZ196azRIMFBFdVVBNDNEckZCR0lqUHQ4MkZFOG9ZbDdUVWVHZkFnczZWcHhtN1VLTk43c1RHSmp0OVg5ZDBsTFNFSmgyN2d4QTBNZFF0SEttRy05d2RlT0ZhWjJsRm9GY3hXdkVqSk5YS2NJWUFIM0Vj?oc=5",
+      "source": "Mena FN",
+      "published": "2026-12-20 17:36 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797788167.0
+    },
+    {
+      "title": "GCC records strong economic growth as investments expand",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHJCM0NnU0QzcU9EMXU1YjYyb0d2cy16aV9FbFdUWTVydl9IcmRZU1kzMkZYWWFSNDNOMzUxLTMzZ0g0X0t5VXdFVnZSZ2hDcmkzQ1gxeGpIYXBVaklmSVc5Zl82WTFrN0oyeUhpMnhqOFAtcFlrTWY2aGJyUF8wQU13WTN5OF9qb0ZFSmhzZjNpU0ZpWHZDcDJiQk1JWUsyMDR4ekVLZHRwRXpKMmE1RlNCNNIBtwFBVV95cUxQTHNWaTI5SWRNVTZvMVFtTDB5UDkwekczeDROXzd4VWV5U0kzd3lFb1RDRTg5ZE9DV0FhQ3MzUzFQdENXQlF4eUYzYkNXZ3oxV1VxWnBneDU3SDYwN0NFeTRyWE5WSDE4M0xqcW5YLXdfSndtQUd4VGgxOHNWbGNxSXY5NXZRV1dJbG1NOE9tZnVxTE5NYkZ1QnJLc1JEcXlvZ09GMFpieTlKQXBsTDRVb2dGVm9lMnc?oc=5",
+      "source": "Kuwait Times",
+      "published": "2026-12-20 17:03 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797786225.0
+    },
+    {
+      "title": "NBE Starts Operations at Five Former Banque Misr Branches in UAE",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVdhQWlSYkQxMlRfbnctYjE0aTVtckNFZkVNSGUzZ0FQUGVQeEh0YmI5dW5uZUxRR2tHa3RXWUFTNGhKX2RVQkZ3Q2k5U3VzZGFUU2NzbUJPQ09Ga1hES0ZYYk5VeTd6NWZfbWV3b3FBNURyZ3NBcU9QYm81bUdKZEVlR2hwaG84?oc=5",
+      "source": "Sada Elbalad English",
+      "published": "2026-12-20 17:01 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797786112.0
+    },
+    {
+      "title": "Saudi Arabia’s Inmar-backed TGCC Middle East wins $394mn share of Riyadh build",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlBrcEJFbjl6QjN1TER6aEVZeDZ1NTdDTmFMR3kxalFUNV9hYU5Ib2RvMkR4eGxGVF9nZkpkMzlaeXZSOXZyRkpoN1gxbWNRUHc2MXd0RGpVSEZfVEpxc0RuZUMwTDdkdWNzUmtTUEdJWDdnVGx0S0tCeFliTkFMM0lMTkp3X052RldYRE5fTVUyQ0FaUkQyU2t5ZFplQlBjQzdKeWoxV0k?oc=5",
+      "source": "IntelliNews",
+      "published": "2026-12-20 16:49 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797785397.0
+    },
+    {
+      "title": "Saudi Arabia issues all-clear in Jazan after emergency alert",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2dBTUt5UjM3OTYzS2piZjN6UWZwWEdMaFJpcGlaUU5WV3VJM1FvYTVvbHJzb2RjN01LX29vV1VtS29lNE4teDU5RVRNeWdxcDdET0xwV2NlVWtPeWIwV1Q1eURHbXZwaklERWwzeENEbjF3ZXZNVXdwQ0xmam5TOGxqZTBMbVUxdF9XWjFXcjlWZTB0WjhCZ3hXRm5jRlZkT0ZZSmVlMW8?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-20 16:38 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797784683.0
+    },
+    {
+      "title": "One killed, several injured in Beirut clashes following Hezbollah rally",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0pPR1ZTSVdJV3ZmYUJud05KSHFSaVFtMExuRURBLWhaWmdVcGFqcEZVV2hDVHFQWDlQeE5RLVBDcGlOeHNfV0YtTlU0ajRidWZtV0RudGlhTVhiOTl1QnZpWmM0dDI1bWQyWmhwNkdGd3RPUGlnTWdTTFpjU0JmUlluNDVRR1I3MFk5b2dOWVlwRWQ0TmVzVEl3WGFGVkJEWlpJVE9EWjQxT1VoRHRTRHBBWkE5UQ?oc=5",
+      "source": "Arab News",
+      "published": "2026-12-20 16:23 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797783836.0
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Middle East",
+      "published": "2026-12-20 16:23 UTC",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "region": "regional",
+      "published_ts": 1797783807.0
+    },
+    {
+      "title": "Indonesia should send students to the Middle East to study more than religion",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDNPeXpKZkZiazFiRVZFYVROR1N4QzZWUEVENXRaaGFxQmxjRkRITTE5ZEwxbjF6eDZOS2VwemJtOHIzaVJtcXRxVXlRTC1YOU9qZFh1MEpQemRxckgyb1ZOeEtNZ1NIT05UTGtNUVJrX3Q2UVhMM2trQWQ4N3FGbUItMGlOM05rNWlEek82YlJCbjZQYmFQZ3IzeW93RV9yNzFmVWFVZVR0Sm0wRFRwU2FEZUFGajZZX2FWSS1B0gHDAUFVX3lxTE9WWktxem02Z29lczNyeUhJMVJ2WkRuWWk3aGRUODc3Vkx1eE9MZEo0VkwtX0l6Sm1pcEZBNE1tSHZKQmhWNEpFRS1HM0FoM09GMHFqandNNnRnSXUzeFhDVjIzYnEwWlc0ejROSlZFc2pkVzFXWEkyaFoyUF9lczlQemt1eWJxV0pEWmRkeVFVRkhnZVB5al9pZzJLc1MzRW5rRUZXNDRtN3pFSlN6ZmVBWHNOU0t0bWhlZVJKRFZXZGhuVQ?oc=5",
+      "source": "Middle East Monitor",
+      "published": "2026-12-20 15:31 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797780660.0
+    },
+    {
+      "title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5",
+      "source": "Middle East Eye",
+      "published": "2026-12-20 15:27 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1797780469.0
     },
     {
       "title": "Saudi hotel named world's most beautiful, but it's off-limits to Israelis",
@@ -485,49 +600,22 @@
       "published_ts": 1797776681.0
     },
     {
-      "title": "Fire kills furniture factory workers in India",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "Saudi Arabia’s PIF Is Folding Electronic Arts Into Its Gaming Giant Savvy Entertainment",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXhJQjl6eDE5UVhabHVsZElqUE5iT09NU1dRXzZ0NjZ1SlptcS1QZ2FwYy0zbG44ZmVtQW8zSVR6aTNHY0FORzlHeFNyN3BTNks2cHdQSGtSQUhDNFJCU1B6bF80MGZLclZYUGJoRjh4OV9rZ3RhNG0zSXFYT3labnZJeTNQZm50b2xEUUQ5SXI4QWZTVm5CZzBRcEJVRG8ySEZF?oc=5",
+      "source": "Cartoon Brew",
       "published": "2026-12-20 14:04 UTC",
       "summary": "",
       "region": "regional",
-      "published_ts": 1797775464.0
-    },
-    {
-      "title": "US border security chief vows to ramp up ICE arrests next year",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20 13:35 UTC",
-      "summary": "US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.",
-      "region": "regional",
-      "published_ts": 1797773736.0
-    },
-    {
-      "title": "Arsenal vs Manchester United LIVE: Premier League",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20 13:24 UTC",
-      "summary": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
-      "region": "regional",
-      "published_ts": 1797773065.0
-    },
-    {
-      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-      "link": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20 13:13 UTC",
-      "summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-      "region": "regional",
-      "published_ts": 1797772428.0
+      "published_ts": 1797775442.0
     },
     {
       "title": "Riyadh Air introduces voluntary carbon emissions contribution program",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVllGblRteWxXemtBNVNrbjhWRXFUZzdKMUVmemtybTVSNFE3RTVUY0ZYc1RhTl9ZVzItVk9SZ1ZMRURkTUtEdFZRdjFEUWlSUWhPbGI2MkJUbzd6Vk9aS19kNTdYQzBSZHpxQ0t0ZUtsYVRYSEpEM2JpNGlXZ3JyRXRXR0EzVjhvUFpwU1pHWVlueUxtSjVUTENvOXhGZkho?oc=5",
       "source": "Muslim Network TV",
-      "published": "2026-12-20 13:07 UTC",
+      "published": "2026-12-20 13:19 UTC",
       "summary": "",
       "region": "regional",
-      "published_ts": 1797772050.0
+      "published_ts": 1797772745.0
     },
     {
       "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%",
@@ -539,24 +627,6 @@
       "published_ts": 1797771092.0
     },
     {
-      "title": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFZ4RWhLVFZVcjZIaXFSamxXRlYteFN6em02NlNYcThvSWp5M0NUQXpkeUZSNEZ3MUJFVUtsdFltMml5OWZuVFo4RDVoT0pWNDFtZndRcFRyMGFubnk4UjFKbE8zYmx4ZlFYVDNDUUkxRWhsVlBLS09xN0VTOWE0aG84My1lYnpuTWxKbGVwQlc1Vm1wRkNRZVRoQkkxY0ZEdHhJeEVPWHpvQ25j?oc=5",
-      "source": "Arab News",
-      "published": "2026-12-20 12:38 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797770280.0
-    },
-    {
-      "title": "George Russell: 'A lot to learn' from a safety and racing perspective this weekend in Saudi Arabia",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRl9nR180dk5vaU9iN1Vza21nT0JxX2xGS1FlZGpMRW9qQ01sTFB5bWxCVlVhSUdndTBHcTYxSW81RC03RlgtLWIxQjNLVEpWYXUtYzJjX3FpaTZ5TEZuVjl3cmhVTWNaTXJjb0pMTWhsb19oVGJSeW85RkcyOW5POHFxMmFDM0pyc3hYUW9hUzVkOEIwYTFMYktON1FkdmJNMWRjeGlfX2F4V0JYVnlGTTVjZkhuUHBnN2VZenV2N090Znd5a0FiUTZXeDk3d01vUGJIWjlGYXYwOVY4eEh0akRnN3JueHc?oc=5",
-      "source": "Formula 1",
-      "published": "2026-12-20 12:25 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797769537.0
-    },
-    {
       "title": "Qatar sets 50% national employment target for banking sector by 2030",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTlOY3FwcUNPeTRCZDhrTTlFcEZLa0NjV1pUNWY5eW9heFIxX2FKNWtFTXdObUZsUmN1d2s0TGQxZjQ2eHBNUm9jTklaNjlZSzRxMlJaSGxqUFVfa2hFUVVZWFRiNUZvVU85UzBSX1lhM1A4alZpT1JhYVl0c1VjNTV1QzEyOFliR1Zqb0c5U3JvR0NJNG9SREtfLWU4ajBSR0NMNm5wMmc4LXh5OGc?oc=5",
       "source": "Arab News",
@@ -564,81 +634,99 @@
       "summary": "",
       "region": "regional",
       "published_ts": 1797769127.0
-    },
-    {
-      "title": "China’s Saudi Crude Imports Jump 60% In November To 2.93M Barrels A Day",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYWpOeF9pSHVqcF82blU5Y3FmZVFzME9iZ1hrLTJSWGlTd1NNNXBEWkJwUXVVNWY4c0piVDhJQzIyZnEzcVRNOHpwaUo2amZMREp1cDhqOThpZDl3Tjdia2NpY05DU2hKSXB0dTFfYVRMMTI0NmhWODNxWlRCX1gwOFpBMGVZQ3lTOVc2YXNUNDQ5cUx1ZW11S2RES3R1WTFxRXljWUFFaTA1TDBQQndjU3B3blFhVFhKNndWUVMtd1lXcHB6ZGdxdjl1TDhseDNZN2NKaGRyWQ?oc=5",
-      "source": "Forbes Middle East",
-      "published": "2026-12-20 12:13 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797768792.0
-    },
-    {
-      "title": "At Saudi Arabia’s camel festival, the judging ring isn’t the only draw",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzRWNGVPZlVnWURGcVdlUlZIc2UyQ0ZLWjItVUxrZEJnS0tZOEUtaER5QTRaTjRwTHpwVGNydkh6SHcxQlIzTXc0dTJFSlRSSzFXT1k5SllHSUlROUxYSW1CZFdyRU9jNFktbXdwdmQycmZiUDFpR0JQc2NDdFVBNHBn?oc=5",
-      "source": "houseofsaud.com",
-      "published": "2026-12-20 12:05 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797768317.0
-    },
-    {
-      "title": "Standing up for human rights and democracy worldwide: EU adopts new Action Plan for 2028–2034",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWkM0VmxFRmgtak9UbG9TWWxySFhVRjI0YzJHSC1MeUEtV2xKTWQ1TTBUcTk2b3BvdjJuV1hsWjlVVVRqQ1lvSUdCR09wZFBiZi01eXpmcVcwMWpQQUxxMnBzemcyR2tlMndEczYweTlOZzFGbmRzRHdDT2V0dF91bVRCYmpIV3gtV3Izbk1WOHZ0QXlfX2dvM25iN25PakMyMkNrNlQwR3pwWVZJSnE0OFlDM3hJcnRLVDg4dzNvLV9RSVFhZ1EzZDlEN0pMQlNEUWc?oc=5",
-      "source": "EEAS",
-      "published": "2026-12-20 12:04 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797768285.0
-    },
-    {
-      "title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5",
-      "source": "Middle East Eye",
-      "published": "2026-12-20 12:04 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797768265.0
-    },
-    {
-      "title": "Egypt builds Sinai trade route linking Europe and the Middle East",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOamc4Y2FaMTZWWVdQVGR3Qk1IbjBDSENFb3Y0bXRhRUdoTmkwNVRzUEN3TzA5WFlLdU9iUFpiZ1BQNm1MZVhZVndaWDhqc3ZPdDFCTzA0N0FGNlJnT2FxVWVvUDNCT0RHQnluWFZVSjBSamxyZDNSR29EM3RJdGxxTlR3Nk9WcmJtWkE0ZDFsbFdfZnRfNWhRV2RNYzVqdDBDTDF3SHNqWFRfaGtSMDlheGNoclhPclhWNXVF?oc=5",
-      "source": "Euronews.com",
-      "published": "2026-12-20 11:51 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797767463.0
-    },
-    {
-      "title": "Rethinking America’s approach to the Middle East",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem9UTlA4dFh6UXB6bkJidXAwLUxMeXVOUV96NS1saU9ZdUkzV0R1dGRuNUJCbHBzYUhlUXRTWDZXNlU1Ym41clNWSkdKeE9lWjVYZ0VCMGlPNHl1VXNvZlRtY2kxeVlSTVlDRk1ScWtHSVJqVHVWZmQ4TUlnTVRjU1pLbDJsenczeUdHNHgzUWVQbkVMVDJtM0NQUllEMmtRa1RRTm1VeFk?oc=5",
-      "source": "Stand Together",
-      "published": "2026-12-20 11:44 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797767060.0
-    },
-    {
-      "title": "Trump faces escalating oil crisis over Iran blocking Strait of Hormuz",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnJLZndPT0NMT3dGaTNkelpiNXJyWlduNkNsYWZHRWE5bXJSeVhqQUJHVjIyZ0cwMGxlR3Rhci1YaTVXRzZSZmZ2REFJS0hUd1cwV0JVcWV0Tm55MnhTckF6ZmxtODlOVG0tRnlCWTREWUVwNHpudXp5ZGE1bWxHclROMTU0aGVSUjI1SmxXRHZaTjNaNHZZZzZWNUhhQ1VZcUJOR9IBqgFBVV95cUxPd25rbzI5djBuLWc2Y2RibGw2T2FvSjVGbDRhelptY1o4V1dCVi1XeXBNWU5qVEM3a0xrOUJmV0hkOUhKdVFTZndWSFpWdTZyd053RjB1eGtKcWxEeTFVcUdDdnJfUUdEQjdrTnVhMDkzMTlBVXI3dC1MTVRDd0RHS2o2bWxnX29nREE0ZkhiNDdYaF85cFJWVGxmaGNJWjhONElNYmVPSUlZUQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-20 11:39 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797766748.0
-    },
-    {
-      "title": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-20 11:30 UTC",
-      "summary": "",
-      "region": "regional",
-      "published_ts": 1797766200.0
     }
   ],
   "raw_global_news": [
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-20 20:06 UTC",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "region": "global",
+      "published_ts": 1797797174.0
+    },
+    {
+      "title": "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-20 19:57 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797796668.0
+    },
+    {
+      "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+      "source": "AP News",
+      "published": "2026-12-20 19:32 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797795120.0
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-20 19:30 UTC",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "region": "global",
+      "published_ts": 1797795058.0
+    },
+    {
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-20 18:18 UTC",
+      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "region": "global",
+      "published_ts": 1797790709.0
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-20 17:57 UTC",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "region": "global",
+      "published_ts": 1797789428.0
+    },
+    {
+      "title": "WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity'",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXJwX1poa1JtUnN1OFVEQTRUUWs3UDFuX1VxMFgtTGRxSkM0Z21aa0pqSzlDMmRDWlJnQXREbEhFdXZaZW1VNnJ3MWdILUtTZm1lVkZUeHNOX0hqWUNHX1luNjRHRXNGbDhfR0luQTMyRmRXVFMyVFZ6UXlGek11N21KZjl0clh3anU2UWhpaEY3cWtGQXo5UmwtejlLNFk0enAwT3RKSkxEU0NyLXNtWnVTOEFhOUV3?oc=5",
+      "source": "Business Insider",
+      "published": "2026-12-20 16:58 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797785880.0
+    },
+    {
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-20 16:56 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797785804.0
+    },
+    {
+      "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmYwWXhPZ3NJTkM4U0IxS3VPTVlkNUdkdzM1U2Z0bEJ0ZnFfejFIQ201aVd1ZGRzZlR1X0VISXhwNk94SWMwY19PWjg4ckY1Ul9jaTBqb1M5MzdzWm5lMXM4ajVZWFlTV1N2dnFuX1VSLVZIR0JmN1hUWWkyZ2JscHBaY3Zyb2wteXlaT004T2JCaU90TjJCdzZfeDBBVmJIdmZhTXJodzV5V3hBcF9ud0hhRdIBuAFBVV95cUxNa21rUnRKLTBxS2FyelVXRzNTWlhyVVVsUUVVSkJEUmFLaWJ2WGtLb25KZ2ZSTmJpQ3U2RklYMWNJSDB2YTQzU1VDMWpLZ1N5YlJOTlZvRjgxOFoyWFhpT2xWX1ZKT25mQXJlQ0syQmJRamtDZDNacFVwY1VFaEY0bjZmNEJpcWlKM3BieE5kczVVcHpoZTBneG54NFhjaXJzdW9NUG5JaFBpTEdJTEo3Q2ViWEtGTW1n?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-20 16:11 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797783100.0
+    },
+    {
+      "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
+      "source": "Space",
+      "published": "2026-12-20 16:10 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797783044.0
+    },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -649,13 +737,40 @@
       "published_ts": 1797781830.0
     },
     {
+      "title": "Pakistan says four nationals killed in Iran",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-20 15:47 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797781650.0
+    },
+    {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "published": "2026-12-20 15:29 UTC",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "region": "global",
       "published_ts": 1797780553.0
+    },
+    {
+      "title": "Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkozcXJxRGs0QmlndGE5cVJaM2dsNC1UV0YwaU9Wbm91X0hhM21MQ2V2UXJxY2dETXBoNkZxdkM2UkxTOExaNVFvU1FGU1RWT3RuWG1aT0lGc0o4R3JURlhpY2REQzJVcG8yNXZDdG9wenFvaTVZY0I0ZDRDWlg1R0dlUldOYUNYZzd0UDI5SnZ2UnI3b0NERUlIbDJqTXNRZXp5NVBIc2FubDNyQTNhWEVzUGdIRkQ40gG-AUFVX3lxTE9iVmZqLUQ2aTVRb1A0ejVsWXFPWjRPRDNxU2NtVVBGWFlpT0dlTXR5RXE0dXpLZjBmUlJueDlnNG9DMzNvMEJlcmRMaDBiS2N0dmhWdkRYMU9Rb0VheG5CTzR3SnRULTM5YTh3MEZ5U2RQbGowcWNyTUdSZHJRSXlyLWdmYTdES1hIWkV2Q0dyaHF1S3lkalRZdXo2UjFCdmJLNUM4WGtqNk9tTlh0SVJXREhET0dSRURNeklsMEE?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-20 15:00 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797778814.0
+    },
+    {
+      "title": "New Ukrainian Strikes Halt Transport Across Crimean Bridge, Kyiv Says",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQU50N0swRmd4T0VtNDhhQ1JmdDBMTmkya2xxUjVmM1dyX1lFZGNJWWlTa0hqaWEwS1R5MFdjeEg5RThickNaYXAyeWVuSTR5Qm9nTWg3TVNMd0hQcFBRX0ZybTdjUU1mYVZBTm1SUzhCVHdiZ2hVb1Z4aldTbHZCQVR2ZzJKdEpxeE4xOUlkZjE0VG02SjNZdURRQ01EUG03U3pxdm5YRjYtLXhJaUJYOWRlU0xBZ01Fa0E?oc=5",
+      "source": "The Moscow Times",
+      "published": "2026-12-20 14:51 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1797778264.0
     },
     {
       "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
@@ -667,42 +782,6 @@
       "published_ts": 1797777840.0
     },
     {
-      "title": "Chips Export Controls Pass Senate, Head to House for Votes",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-20 14:43 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797777788.0
-    },
-    {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-20 14:38 UTC",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "region": "global",
-      "published_ts": 1797777503.0
-    },
-    {
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-20 14:37 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797777450.0
-    },
-    {
-      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-      "link": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-      "source": "CNBC Top News",
-      "published": "2026-12-20 14:30 UTC",
-      "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
-      "region": "global",
-      "published_ts": 1797777001.0
-    },
-    {
       "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
       "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
       "source": "The Guardian World",
@@ -710,15 +789,6 @@
       "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general,…",
       "region": "global",
       "published_ts": 1797775757.0
-    },
-    {
-      "title": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1RDR3F6Y0lBSzV4U3B6TDV4X0NaeFc4TDluMGMyODN6WlRjZW1PeVlQM2UyQU9wX25WbHVXTVR6dVp0U01HT0lxeW5sdzJuQ2NWWWNSMHVKOG1qNjZ3OGJuWWlpNVg5czRzWEZpXzRSY0Z5OWlJOURKa3BJSGdxdndFZDViYWxyTW9SdFFfVkRWUzBXR3V5M2VfU1VCOVQzRzd2cW1tb0hFSWtmVXR6bUVyRm0?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-20 13:43 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797774196.0
     },
     {
       "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -730,15 +800,6 @@
       "published_ts": 1797773194.0
     },
     {
-      "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczRaS3lOTzNNUVFISHhaOXl3T2pPV3pDdENaZW9COTRvRGZMWHdqQUs3MU1wem8ydTd6TzF1a0tRVzRtN0ZFVm45Mjg1UXlJemg4a05Mc2twRUtrdTZISnhfcEZ5VjFWNFB4SzVUNjBqRTJDa2JPcGhSMVA4U21Fc1NkNEJGNkc4Tm01VU1taEdhaHNNNnFN?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-20 13:17 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797772620.0
-    },
-    {
       "title": "Maldives says it has documents showing historic claim to Chagos Islands",
       "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -746,15 +807,6 @@
       "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
       "region": "global",
       "published_ts": 1797772283.0
-    },
-    {
-      "title": "Amazon’s Super Sunday sale: 18 of the best deals from Apple, Yeti, Ugg, Ninja, Columbia and more up to 50% off",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGxpRkxxQW9XSjctVGVFOEJSMThkWVFrRi1mUGg3Y1pIUkI3aDRRaDdyZ2N0ZnVzSVdocV9MYktzLV95cGZvUkNvcHM0TjhISVZINklqM3k4R254OU9TRU83a1pKaERLZVducjNudkpOVnNLNGhGOXpvbjVSWnJzZmhGYml0NVF3eGFSTTYyRXlRV3FBdUw1R25hY2hFWVpYa0diN2NiMFBkUnYwRVhrZUcwM1pYeVhmM1hwZTliTXRzXy1NRUZDOWhYanpGRTh3WklVUUVyeDZ4YXZMU1lQcm8teUdQMXR0TVRQdlM0NXE?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-20 13:04 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797771850.0
     },
     {
       "title": "Running shoes are booming. Wall Street isn't sold",
@@ -793,15 +845,6 @@
       "published_ts": 1797769821.0
     },
     {
-      "title": "How severe is Iran’s energy crisis as winter sets in?",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ?oc=5",
-      "source": "Al Jazeera",
-      "published": "2026-12-20 12:09 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797768584.0
-    },
-    {
       "title": "Jordan executes three men over deadly church shooting",
       "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -809,298 +852,251 @@
       "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "region": "global",
       "published_ts": 1797766345.0
-    },
-    {
-      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-20 11:20 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797765603.0
-    },
-    {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-20 11:14 UTC",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "region": "global",
-      "published_ts": 1797765262.0
-    },
-    {
-      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
-      "source": "Financial Times",
-      "published": "2026-12-20 11:00 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797764401.0
-    },
-    {
-      "title": "How to claim a free $1,000 for your 401(k)",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObnYycDZlS1liUDhuNEhoX2hhalh6My1MTHRXQUpIZDIyS1ZCWWxJd0xwZFNoS1h5Z3Y5YWRCQlZmcElLOW44Q1lqQ3Mxb3J4SWpKOHR0dnZKY1cxZ3hsSE1odDU1QjNzUDRQXzVOc1BRSHU3alpEblhLVzZJWUFrOWtaMEw2amRmUWlUZVpCQ1VLVEtIMFdxV1g5OXMzemVUd1BDZVVhdDJocVFRbEsyS0xualV1WkVmSXN3UQ?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-20 10:04 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797761040.0
-    },
-    {
-      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWU2YnY4UVV3YXluemZWMWtNbWREQWlRREZoYm9uR1R0ZkNJMlhZWUdMeXIxX1lnZFA1YmJYRlZPTkFGQldIX0NnajRZc2xQWFllRmU4cDA0Znk0VXFQY3BKa1lFbWZBQzNvTEludTg4WUhhb2VfWWFWREllcWpnSnNR?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-20 10:00 UTC",
-      "summary": "",
-      "region": "global",
-      "published_ts": 1797760816.0
     }
   ],
   "ar": {
     "edition": "النشرة المسائية",
-    "executive_summary": "حافظ خام برنت على استقراره عند 90.02 دولاراً للبرميل، وخام غرب تكساس الوسيط عند 81.60 دولاراً للبرميل، وسط استمرار التوترات الأمنية الإقليمية المرتفعة في أعقاب التهديدات الحوثية الموجهة ضد البنية التحتية للطاقة في المملكة العربية السعودية. وفي غضون ذلك، استوعبت الأسواق العالمية حزمة قيود التصدير الأمريكية الجديدة، والاحتجاجات الأوروبية المستمرة، فضلاً عن التصعيد السياسي المحتدم في الشرق الأوسط.",
+    "executive_summary": "يحافظ خام برنت على استقراره عند 90.02 دولاراً للبرميل والخام الأمريكي (WTI) عند 81.25 دولاراً للبرميل وسط تصاعد المخاوف الأمنية الإقليمية، بما في ذلك التهديدات الحوثية التي تستهدف البنية التحتية السعودية والقيود المحلية على الطاقة في إيران. وفي الوقت عينه، تتداول أصول المخاطر العالمية بحذر مع إقرار مجلس الشيوخ الأمريكي ضوابط صارمة لتصدير رقائق الذكاء الاصطناعي واحتدام التوترات الإقليمية في لبنان وإسرائيل.",
     "risk_radar": {
-      "overall_score": 58,
-      "regime_label": "ضغوط جيوسياسية",
-      "summary": "لا تزال وضعية المخاطر المركبة مرتفعة نظراً لاستمرار الاحتكاكات الأمنية النشطة في الشرق الأوسط والتهديدات العابرة للحدود التي تستهدف الملاحة البحرية وقطاع الطاقة.",
+      "overall_score": 62,
+      "regime_label": "ضغط جيوسياسي",
+      "summary": "الاحتكاكات الأمنية الإقليمية المرتفعة وتشديد قيود التكنولوجيا الأمريكية تبقي الموقف العام للمخاطر في حالة التأهب القصوى.",
       "dimensions": [
         {
-          "label": "استقرار السعودية ودول مجلس التعاون الخليجي",
-          "score": 32,
-          "status": "Low",
-          "rationale": "تحافظ الديون السيادية الخليجية والمؤسسات المالية على مستويات عالية من المرونة رغم الاحتكاكات العسكرية الإقليمية."
+          "label": "استقرار السعودية ودول مجلس التعاون",
+          "score": 38,
+          "status": "Moderate",
+          "rationale": "قدرات الدفاع الدفاعية للتحالف النشط تحافظ على الاستقرار في أعقاب تنبيهات الاعتراض الإقليمية في جازان."
         },
         {
           "label": "جيوسياسات الشرق الأوسط",
-          "score": 68,
+          "score": 75,
           "status": "High",
-          "rationale": "تؤجج التهديدات الحوثية، والاشتباه في عمليات اغتيال مستهدفة قرب طهران، وصراعات النفوذ التي يقودها حزب الله، حالة من الضغط المرتفع."
+          "rationale": "الاحتكاك السياسي الحاد في إسرائيل، الاحتجاجات الحاشدة في بيروت، والتهديدات الحوثية تفاقم التقلبات الإقليمية."
         },
         {
           "label": "الاقتصاد الكلي العالمي وأسعار الفائدة",
-          "score": 60,
-          "status": "Elevated",
-          "rationale": "تشكل تحركات مجلس الشيوخ الأمريكي بشأن قيود تصدير الرقائق واستحقاقات الديون المستمرة ظروفاً مشددة لتدفقات رؤوس الأموال العابرة للحدود."
+          "score": 58,
+          "status": "Moderate",
+          "rationale": "المعارك التشريعية الأمريكية بشأن تمويل الدفاع وقيود التصدير تلقي بظلالها على وضوح السياسات."
         },
         {
           "label": "تقلبات الطاقة والسلع",
-          "score": 64,
+          "score": 65,
           "status": "Elevated",
-          "rationale": "يعكس تداول خام برنت عند 90.02 دولاراً للبرميل علاوات أمن الإمدادات والنقاشات الجارية حول الاعتمادية على حركة المرور في مضيق هرمز."
+          "rationale": "خام برنت يستقر عند 90.02 دولاراً للبرميل مع استمرار علاوة مخاطر أمن الشحن وخطوط الأنابيب في الشرق الأوسط."
         }
       ]
     },
     "saudi_gcc_pulse": {
-      "oil_fiscal_signal": "يوفر تداول خام برنت عند 90.02 دولاراً للبرميل وخام غرب تكساس الوسيط عند 81.60 دولاراً للبرميل هوامش مالية قوية لتمويل مشاريع رؤية السعودية 2030.",
-      "sar_liquidity_tone": "لا يزال سعر صرف الدولار مقابل الريال السعودي مثبتاً بدقة عند 3.7514، مما يعكس الثقة الدائمة في ربط العملة وسط ظروف سيولة خليجية مستقرة.",
-      "tadawul_flow_bias": "أغلق مؤشر الأسهم السعودية (تاسي) مرتفعاً بنسبة 1.29%، وسجل صندوق (إي شيرز إم إس سي آي السعودية - KSA) مستوى 34.13 دولاراً، بدعم من الزخم الاقتصادي القوي غير النفطي والواردات الصينية الضخمة من النفط الخام السعودي.",
-      "strategic_note": "يؤكد قفزة واردات الصين من النفط الخام السعودي بنسبة 60% لتصل إلى 2.93 مليون برميل يومياً في نوفمبر على تعميق ممر الطاقة الثنائي الذي يدعم رؤية السعودية 2030."
+      "oil_fiscal_signal": "خام برنت عند 90.02 دولاراً للبرميل والخام الأمريكي عند 81.25 دولاراً للبرميل يفران وسادة مالية قوية لتخصيصات رأس المال لرؤية السعودية 2030، مع تزايد استثمار دول الخليج في توسعة خطوط الأنابيب لتجاوز نقاط الاختناق البحرية.",
+      "sar_liquidity_tone": "يظل سعر صرف الدولار مقابل الريال مثبتاً بدقة عند 3.7514، بدعم من التوافق النقدي الانضباطي لمؤسسة النقد العربي السعودي (ساما) مع سياسة الاحتياطي الفيدرالي وسيولة القطاع المصرفي المحلي القوية.",
+      "tadawul_flow_bias": "أغلق مؤشر سوق الأسهم السعودية (تاسي) مرتفعاً بنسبة 1.29% بينما يتداول صندوق الكسا (KSA ETF) عند 34.13 دولاراً (+0.62%)، مستفيداً من نشاط الاستثمار المحلي التوسعي وترسيات البنية التحتية الحضرية واسعة النطاق.",
+      "strategic_note": "تواصل قيادة المملكة تنفيذ المشاريع الرأسمالية بقوة، يتضح ذلك جلياً في حصول شركة 'تي جي سي سي الشرق الأوسط' (TGCC Middle East) على حصة بناء رئيسية في الرياض بقيمة 394 مليون دولار، بما يتماشى مع أهداف التنويع طويلة الأجل."
     },
     "what_changed": [
-      "حافظت التهديدات الحوثية التي تستهدف الموانئ والبنية التحتية البحرية السعودية على مستويات عالية من التأهب الدفاعي عبر التحالف الذي تقوده السعودية.",
-      "شنت أوكرانيا ضربات جديدة استهدفت جسر كيرتش الروسي، مما أدى إلى تعطيل حركة القطارات وتفاقم الاحتكاكات الأمنية في البحر الأسود.",
-      "مهد تقدم مجلس الشيوخ الأمريكي في قيود تصدير الرقائق الطريق لمواجهة تشريعية مرتقبة في مجلس النواب، مما يزيد من التدقيق العالمي على سلاسل إمداد التكنولوجيا."
+      "التهديدات الحوثية وأنشطة الاعتراض للتحالف حول الموانئ السعودية وأصول الغاز في جددة تؤكد استمرار علاوات المخاطر الأمنية الإقليمية.",
+      "مجلس الشيوخ الأمريكي يمرر مشاريع قوانين واسعة النطاق للرقابة على تصدير رقائق الذكاء الاصطناعي، مما يشتد ضغوط الانفصام التكنولوجي المؤثرة على سلاسل الإمداد العالمية لأشباه الموصلات.",
+      "إيران تصدر أمراً بإغلاق الدوائر الحكومية بسبب القيود الحادّة في مجال الطاقة، مما يفاقم الهشاشة المحلية تحت وطأة العقوبات الغربية الأكثر شدة."
     ],
     "urgent_alerts": [
       {
         "rank": 1,
         "urgency": "CRITICAL",
-        "headline": "تهديدات حوثية وصواريخ معترضة تستهدف الموانئ والبنية التحتية للطاقة في السعودية",
-        "summary": "اعتراض التحالف الذي تقوده السعودية صاروخاً كروز بالتزامن مع تجدد التهديدات العلنية للحوثيين بضرب الموانئ والمنشآت الطاقة السعودية إثر هجمات سابقة في جدة. ولا تزال أنظمة الدفاع الإقليمية في حالة تأهب قصوى لتأمين الأصول البترولية الحيوية.",
-        "impact": "يؤثر بشكل مباشر على علاوات مخاطر أمن الطاقة الإقليمي والخدمات اللوجستية البحرية عبر ممر البحر الأحمر.",
-        "source_name": "Middle East Eye",
-        "source_url": "https://www.middleeasteye.net"
+        "headline": "طائرة مسّارة مرتبطة بالحوثيين تستهدف شركة غاز في جدة والتحالف السعودي يعترض التهديد الجوي",
+        "summary": "ضربة جوية مؤكدة من التحالف استهدفت شركة 'خزين' للنفط المسال في جدة، بينما نجحت أنظمة الدفاع الجوي في تحييد التهديدات الصاروخية المرتبطة بها.",
+        "impact": "يبرز المخاطر المباشرة والمستمرة التي تهدد منشآت الطاقة الحيوية في السعودية، مما يبقي على علاوة المخاطر الجيوسياسية عبر أسواق النفط العالمية.",
+        "source_name": "سي إن بي سي - أبرز الأخبار",
+        "source_url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
       },
       {
         "rank": 2,
         "urgency": "HIGH",
-        "headline": "ضربات أوكرانية جديدة على جسر القرم تعطل حركة قطارات الشحن",
-        "summary": "استهدفت القوات الأوكرانية جسر القرم للمرة الثانية في غضون أيام، مما أدى إلى تعليق خدمات القطارات بينما تفحص الفرق الهندسية الأضرار الهيكلّية. وتهدف الحملة المستمرة إلى قطع خطوط الإمداد اللوجستية الروسية الحيوية.",
-        "impact": "يصعّد من حدة التقلبات في مسرح عمليات البحر الأسود ويعزز المخاطر الجيوسياسية الهيكلية في أوروبا.",
-        "source_name": "BBC World",
-        "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        "headline": "مجلس الشيوخ الأمريكي يقر قوانين عدوانية للرقابة على تصدير رقائق الذكاء الاصطناعي وسط مساعٍ للرقابة على إنفيديا",
+        "summary": "أقر مجلس الشيوخ الأمريكي تشريعاً شاملاً لضوابط التصدير يتضمن قانون مراقبة الذكاء الاصطناعي وقانون أمن الرقائق، محيلاً الحزمة إلى مجلس النواب.",
+        "impact": "يشدد القيود التقنية العالمية، ويسرع عملية فك الارتباط التكنولوجي بين الولايات المتحدة والصين، ويجبر شركات التكنولوجيا متعددة الجنسيات على إعادة هيكلة سلاسل الإمداد.",
+        "source_name": "سي إن بي سي - أبرز الأخبار",
+        "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
       },
       {
         "rank": 3,
         "urgency": "HIGH",
-        "headline": "اشتباه بانفجار قرب طهران يسفر عن مقتل مسؤولين إيرانيين اثنين",
-        "summary": "أسفر انفجار وقع قرب طهران عن مقتل خبير رفيع المستوى وسائقه في حادث يحقق فيه المسؤولون القضائيون الإيرانيون باعتباره عملية اغتيال مستهدفة مشتبه بها. ويزيد الحادث من المخاوف الأمنية المحلية وسط النقص الموسمي للطاقة.",
-        "impact": "يزيد من المخاطر الكامنة لردود الفعل الإيرانية ويوسع نطاق الاحتكاكات الأمنية في الشرق الأوسط.",
-        "source_name": "Al Jazeera",
-        "source_url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+        "headline": "تجمع حاشد لحزب الله وسط بيروت يتحول إلى أعمال عنف واشتباكات تسفر عن سقوط ضحايا",
+        "summary": "تظاهر عشرات الآلاف من أنصار حزب الله في بيروت وسط مواجهة عميقة مع الدولة اللبنانية، مما أدى إلى إطلاق نار وسقوط قتلى.",
+        "impact": "يعمق عدم الاستقرار الداخلي في لبنان، ويزيد من مخاطر اتساع نطاق التداعيات عبر بلاد الشام وعموم الشرق الأوسط.",
+        "source_name": "الجزيرة",
+        "source_url": "https://www.aljazeera.com/news/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally"
       },
       {
         "rank": 4,
         "urgency": "ELEVATED",
-        "headline": "عشرات الآلاف من أنصار حزب الله ينظمون احتجاجاً حاشداً وسط بيروت",
-        "summary": "نظم حزب الله مسيرة ضخمة قرب مقر الحكومة وسط بيروت، في واحدة من أشد صراعات النفوذ السياسي مع الدولة اللبنانية منذ ما يقرب من عقدين.",
-        "impact": "يعمق من حالة عدم الاستقرار المؤسسي الداخلي في لبنان مع احتمالية امتداد التداعيات إلى الاستقرار الأوسع في بلاد الشام.",
-        "source_name": "BBC Middle East",
-        "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+        "headline": "إيران تأمر بإغلاق الحكومة يوم الثلاثاء لمواجهة أزمة طاقة محلية حادّة",
+        "summary": "فرضت طهران إغلاقاً حكومياً لتوفير الطاقة مع تسبب تشديد العقوبات الأمريكية والقصور الداخلي في شلل بنى الطاقة المحلية.",
+        "impact": "يكشف عن هشاشة النظام الحادّة في إيران، مما قد يصعد التموضع الجيوسياسي أو مخاطر سوء التقدير في الخليج.",
+        "source_name": "سي بي إس نيوز",
+        "source_url": "https://www.cbsnews.com"
       },
       {
         "rank": 5,
         "urgency": "ELEVATED",
-        "headline": "مجلس الشيوخ الأمريكي يمرر قيوداً متقدمة على تصدير الرقائق تمهيداً لعرضها على النواب",
-        "summary": "أقر مجلس الشيوخ الأمريكي بنجاح ضوابط واسعة النطاق لتصدير أشباه الموصلات، مما دفع بالتشريع التجاري المقيد إلى مجلس النواب للتصويت النهائي عليه. وتشير هذه الخطوة إلى استمرار الشهية الحزبية المشتركة نحو الانفصال التكنولوجي.",
-        "impact": "يؤثر على سلاسل إمداد أشباه الموصلات العالمية، وتدفقات رؤوس الأموال، وديناميكيات التجارة التكنولوجية الدولية.",
-        "source_name": "Bloomberg",
-        "source_url": "https://www.bloomberg.com"
+        "headline": "ضربات أوكرانية جديدة على جسر كيرتش تعلق حركة قطارات السكك الحديدية",
+        "summary": "ألحقت العمليات الصاروخية والمسيرات الأوكرانية أضراراً هيكلية بجسر كيرتش، مما أوقف جميع خدمات السكك الحديدية عبر المضيق مع بدء عمليات الفحص الأمني.",
+        "impact": "يحافظ على التوتر الحركي المرتفع في أوروبا الشرقية، ويعزز حساسيات إمدادات السلع العالمية مع اقتراب نهاية العام.",
+        "source_name": "بي بي سي عالمي",
+        "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
       }
     ],
     "regional_article": {
       "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
-      "headline": "تعزيز مرونة طاقة دول الخليج والتجارة الاستراتيجية وسط ضغوط الأمن الإقليمي",
-      "subheadline": "الاقتصادات الخليجية تسارع في تنويع البنية التحتية وتوسيع شبكات خطوط الأنابيب للتخفيف من مخاطر العبور البحري.",
+      "headline": "دول مجلس التعاون الخليجي تسرع وتيرة البنية التحتية وتنويع الطاقة وسط احتدام الاحتكاكات في الشام والبحر الأحمر",
+      "subheadline": "الاقتصادات الخليجية ترسخ التوسع الاقتصادي من خلال المشاريع الحضرية الكبرى وبدائل خطوط الأنابيب مع إدارة التداعيات الأمنية.",
       "paragraphs": [
-        "تواصل المملكة العربية السعودية إظهار مرونة اقتصادية كليات استثنائية، حيث أغلق مؤشر الأسهم السعودية (تاسي) مرتفعاً بنسبة 1.29% وتداول صندوق (إي شيرز إم إس سي آي السعودية - KSA) عند 34.13 دولاراً. وتبرز بيانات التجارة الرسمية تحولاً هيكلياً رئيسياً مع قفزة واردات الصين من النفط الخام السعودي بنسبة 60% في نوفمبر لتصل إلى 2.93 مليون برميل يومياً. ويعزز هذا الطلب القوي المكانة المحورية للمملكة في أسواق الطاقة الآسيوية، حتى في الوقت الذي تنفذ فيه السلطات المحلية استراتيجيات شاملة لإدارة الدين عبر استحقاقات إجمالية بقيمة 232.6 مليار دولار في دول مجلس التعاون الخليجي حتى عام 2031.",
-        "عبر مجلس التعاون الخليجي ككل، تعمل المؤسسات المالية وصناديق الثروة السيادية على تعميق تموضعها الاستراتيجي. حيث تقوم مؤسسات مالية عالمية كبرى تشمل غولدمان ساكس، وجيه بي مورغان، ويو بي إس بتوسيع عمليات إدارة الثروات في الإمارات بشكل عدواني رغم عناوين الأمن الإقليمي. وفي غضون ذلك، وضعت قطر هدفاً وطنياً صارماً للتوطين الوظيفي بنسبة 50% لقطاعها المصرفي بحلول عام 2030، مما يعزز أهداف توطين رأس المال البشرى على المدى الطويل في المنطقة.",
-        "وعلى الصعيد الجيوسياسي، يظل الشرق الأوسط محصوراً في شبكة معقدة من الاحتكاكات. فالتهديدات الحوثية الموجهة للموانئ السعودية واعتراض صواريخ كروز من قبل قوات التحالف تؤكد المخاطر العسكرية المستمرة القادمة من اليمن. وفي الوقت نفسه، فإن عملية الاغتيال المشتبه بها قرب طهران والتي أسفرت عن مقتل شخصين، والتجمعات السياسية الحاشدة لحزب الله في وسط بيروت، توضح حدة صراعات النفوذ الداخلية والعابرة للحدود، مما دفع صناع السياسات في الخليج إلى تسريع الاستثمار في خطوط أنابيب تصدير بديلة لتجاوز مضيق هرمز."
+        "تواصل المملكة العربية السعودية دفع أجندة تحولها الداخلي بخطى متسارعة. فالترسيات الأخيرة - مثل حصول شركة 'تي جي سي سي الشرق الأوسط' المدعومة من 'إنمار' على حصة بقيمة 394 مليون دولار من مشاريع البناء في الرياض، إلى جانب توسعات المحافظ المؤسسية مثل دمج صندوق الاستثمارات العامة لشركة 'إلكترونيك آرتس' ضمن مجموعة 'سافي' للألعاب - تدل على زخم اقتصادي قوي بعيد عن النفط. وتلقى هذه المبادرات دعماً من السيولة المحلية القوية والموقف المالي التيسيري المدعوم بعائدات النفط المرنة.",
+        "وعلى مستوى دول مجلس التعاون ككل، يظل التنويع الاقتصادي الأولوية المركزية؛ حيث حددت قطرات هدفاً توظيفياً وطنياً بنسبة 50% لقطاعها المصرفي بحلول عام 2030، بينما تلقى البنك الأهلي المصري الموافقة لتوسيع العمليات في الإمارات العربية المتحدة إثر عمليات استحواذ استراتيجية على الأصول. بالتزامن مع ذلك، يسارع صناع السياسات الخليجيون في توسعة خطوط أنابيب النفط الرئيسية في الشرق الأوسط لتجاوز نقاط الاختناق البحرية التقليدية مثل مضيق هرمز، مما يخفف من نقاط الضعف في النقل الإقليمي لعام 2027.",
+        "ولا تزال ديناميكيات الأمن الإقليمي الأوسع معقدة؛ فبينما نجحت الدفاعات الجوية السعودية في إدارة تنبيهات الاعتراض الإقليمية في جازان والتصدي للتهديدات الحوثية ضد مواقع الطاقة، شهد لبنان احتكاكاً داخلياً حاداً تمثل في التجمعات الحاشدة لحزب الله والاشتباكات الدموية في بيروت. بالتزامن مع ذلك، تؤكد الاحتجاجات السياسية العنيفة ضد الحكومة الإسرائيلية والمداهمات الواسعة في الضفة الغربية محيطاً جيوسياسياً شديد التقلب يحيط بشبه الجزيرة العربية."
       ],
       "key_points": [
-        "ارتفعت صادرات السعودية من النفط الخام إلى الصين بنسبة 60% في نوفمبر لتصل إلى 2.93 مليون برميل يومياً.",
-        "ارتفع مؤشر الأسهم السعودية (تاسي) بنسبة 1.29% عند الإغلاق، مما يعكس معنويات اقتصادية محلية صلبة.",
-        "تستثمر دول مجلس التعاون الخليجي بنشاط في توسيع خطوط الأنابيب للتخفيف من الاعتماد على مضيق هرمز."
+        "مؤشر الأسهم السعودية (تاسي) أغلق مرتفعاً مع دعم مؤسسي قوي في ظل إتمام عقود الإنشاءات الحضرية الكبرى.",
+        "دول مجلس التعاون الخليجي تسرع مسارات خطوط أنابيب النفط الخام البديلة للحد من التعرض لمخاطر عبور مضيق هرمز.",
+        "إجراءات الدفاع النشطة تحمي بنية الطاقة الحيوية في السعودية بنجاح وسط التهديدات المسلحة الإقليمية المستمرة."
       ],
       "sources": [
         {
-          "name": "Forbes Middle East",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYWpOeF9pSHVqcF82blU5Y3FmZVFzME9iZ1hrLTJSWGlTd1NNNXBEWkJwUXVVNWY4c0piVDhJQzIyZnEzcVRNOHpwaUo2amZMREp1cDhqOThpZDl3Tjdia2NpY05DU2hKSXB0dTFfYVRMMTI0NmhWODNxWlRCX1gwOFpBMGVZQ3lTOVc2YXNUNDQ5cUx1ZW11S2RES3R1WTFxRXljWUFFaTA1TDBQQndjU3B3blFhVFhKNndWUVMtd1lXcHB6ZGdxdjl1TDhseDNZN2NKaGRyWQ"
+          "name": "إنتيلي نيوز",
+          "url": "https://www.intellinews.com"
         },
         {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOG1heUEySjd6eVgwZ25rMUJfaGhOVndLTGV5WFQ3dVp1eVN6aVdZVktCQjBKQ2FoOTRNbDBJZ21ad1ZDUDJOejcxeE91SjRFMEVLM1ByOUM1b0JNdjhUSnJkYmw2ZlRsM056SlFpRkNybHF4UmM4d3BoMmgycmZsc2xsRkRBNVVMM1RGVnhLWVlpVGhrZnNRQTZmNlhGUFVpMTZ5UlNaUEw5aFpyMnhRQ1hLV1RxQjdyb3JQRC1mT3ViT0R0"
+          "name": "سي إن بي سي - أبرز الأخبار",
+          "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html"
+        },
+        {
+          "name": "عرب نيوز",
+          "url": "https://www.arabnews.com"
         }
       ]
     },
     "global_article": {
       "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
-      "headline": "الأسواق العالمية تتعامل مع الاحتكاكات الجيوسياسية وقيود التصدير والاضطرابات المدنية الأوروبية",
-      "subheadline": "البنوك المركزية والمشرعون يصارعون تجزئة التجارة، وتخريب البنية التحتية، والاحتجاجات الاجتماعية الواسعة.",
+      "headline": "مجلس الشيوخ الأمريكي يمرر ضوابط واسعة لأشباه الموصلات بينما تستوعب الأسواق العالمية النقاط الساخنة الجيوسياسية",
+      "subheadline": "التشديد التشريعي على رقائق الذكاء الاصطناعي واحتدام النقاط الساخنة الأوروبية والشرق أوسطية يفرضان نبرة حذرة على تخصيص الأصول الدولية.",
       "paragraphs": [
-        "تواجه العواصم الغربية أزمات محلية ودولية متعددة ومتداخلة مع اقتراب العام من نهايته. ففي الولايات المتحدة، مرر مجلس الشيوخ قيوداً صارمة على تصدير الرقائق إلى مجلس النواب، مما يشير إلى تصميم حزبي على تقييد عمليات نقل التكنولوجيا المتقدمة. وفي الوقت نفسه، لا تزال الاحتكاكات السياسية محتدمة محلياً، ويبرز ذلك جلياً في ظهور نواب الرئيس في المنتديات المحافظة وسط ردود فعل عامة غاضبة. أما في أوروبا، فقد دفعت الاحتجاجات الواسعة المناهضة للحكومة السلطات – مثل قوات الأمن الفرنسية – إلى نشر وحدات شرطة ضخمة وتنفيذ مئات الاعتقالات وسط موسم التسوق المزدحم للأعياد.",
-        "على صعيد الاقتصاد الكلي، تظل مؤشرات الأسهم العالمية مرنة بشكل عام على الرغم من تشديد شروط الائتمان. وتتلقى العقود الآجلة لمؤشر ستاندرد آند بورز 500 والمؤشرات العالمية دعماً من اهتمام المستثمرين المتناوب نحو الأدوات ذات العائدات التوزيعية وقطاعات دفاعية مختارة، حتى مع فرض المقرضين شروطاً أقسى على شركات الذكاء الاصطناعي ذات التقييمات المرتفعة مثل (أوبن إي آي). وتظل عوائد السندات حساسة لمخاوف عجز الميزانية المستمرة في الاقتصاديات الغربية الكبرى، بينما تُظهر أسواق العملات قوة معتدلة للدولار حيث يحافظ مؤشر الدولار (DXY) على مستوياته بالقرب من 106.44 نقطة.",
-        "تتضح تقاطع الصراعات الجيوسياسية والتجارة العالمية بشكل متزايد في نقاط الضعف البحرية وسلاسل الإمداد. فالضربات الأوكرانية المستمرة على الشرايين اللوجستية الروسية الإستراتيجية مثل جسر كير النقاط، جنباً إلى جنب مع المخاطر الأمنية المرتفعة عبر خطوط الملاحة في البحر الأسود، تواصل تعطيل تدفقات الحبوب والطاقة الإقليمية. وتعزز نقاط الاحتكاك هذه نظاماً اقتصادياً كلياً محكوماً بالتمركز الانتقائي لتجنب المخاطر واليقظة المرتفعة تجاه ممرات التجارة الدولية الحيوية."
+        "في واشنطن، اختتمت الآلية التشريعية الأمريكية أسبوعاً عالي المخاطر بعد أن أقر مجلس الشيوخ تشريعات صارمة للرقابة على تصدير رقائق الذكاء الاصطناعي - متضمنة قانون مراقبة الذكاء الاصطناعي وقانون أمن الرقائق - بينما صارع بشكل منفصل مخصصات ميزانية الدفاع. تعكس هذه التدابير إجماعاً من الحزبين لتأمين تقنيات أشباه الموصلات المحلية المتقدمة ضد المنافسين الأجانب، مما يؤثر مباشرة على تقييمات التكنولوجيا متعددة الجنسيات وسلاسل الإمداد العالمية.",
+        "وفي أوروبا وأوراسيا، يستمر الاحتكاك الجيوسياسي دون هوادة، حيث أدت الضربات الأوكرانية الجديدة على جسر كيرتش إلى توقف حركة السكك الحديدية بنجاح، بينما تظل المخاوف الأمنية في البحر الأسود مرتفعة مع تأكيد رومانيا مسؤوليتها عن حوادث المسيرات الإقليمية. وفي ذات الوقت، توفر الجهود الدبلوماسية حول عمليات تبادل الأسرى قبيل العطلات ووقف إطلاق النار المحلي ارتياحاً طفيفاً مقابل خلفية من الانقسامات الجيوسياسية المترسخة.",
+        "وتسعر الأسواق الكلية العالمية هذه الصدمات المتداخلة في الإمدادات والتنظيم. ويتجه المستثمرون نحو استراتيجيات الدخل الدفاعي، مع تفوق الأسهم ذات العائدات الموزعة على المؤشرات الأوسع. ومع إبحار البنوك المركزية عبر النمو اللزج والعقبات التنظيمية، تفضل تدفقات رأس المال بشكل متزايد الولايات ذات الملفات المالية المستقرة وسلاسل الإمداد الآمنة، مثل دول مجلس التعاون الخليجي."
       ],
       "key_points": [
-        "مجلس الشيوخ الأمريكي يمرر قيوداً متقدمة على تصدير أشباه الموصلات، ناقلاً التشريع إلى مجلس النواب.",
-        "نشر قوات شرطة مكثفة عبر فرنسا يفشل في كبح الاحتجاجات الواسعة المناهضة للحكومة خلال موسم العطلات.",
-        "الضربات المستمرة على البنية التحتية في مسرح عمليات البحر الأسود تعطل شبكات النقل الإقليمية."
+        "مجلس الشيوخ الأمريكي يقر ضوابط شاملة لتصدير رقائق الذكاء الاصطناعي، مما يرفع أعباء الامتثال لمصنعي أشباه الموصلات العالمي.",
+        "الضربات الحركية الأوكرانية على جسر كيرتش تعطل البنية التحتية للنقل الحيوي، مما يحافظ على علاوات الحرب الإقليمية.",
+        "المستثمرون المؤسسيون العالميون يفضلون الأصول ذات العائد الموزع للتخفيف ضد تقلبات الاقتصاد الكلي والتنظيم بناية العام."
       ],
       "sources": [
         {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ"
+          "name": "سي إن بي سي - أبرز الأخبار",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw"
+          "name": "بي بي سي عالمي",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
         }
       ]
     },
     "market_outlook": [
       {
         "asset_class": "USD",
-        "benchmark": "مؤشر الدولار عند 106.44 نقطة (+0.37% يومياً) | يورو/دولار 1.0665 | دولار/ريال 3.7514",
-        "main_driver": "الطلب على الملاذ الآمن مدعوماً بالمخاطر العسكرية في الشرق الأوسط وتوجهات السياسة النقدية الأمريكية.",
+        "benchmark": "DXY عند 106.44 نقطة (+0.37%) | اليورو/الدولار 1.0665 | الدولار/الريال 3.7514",
+        "main_driver": "تدفقات الملاذ الآمن المدعومة بالاحتكاك التشريعي الأمريكي وتوترات الأمن المتصاعدة في الشرق الأوسط.",
         "direction": "Bullish",
-        "watch_next": "طلبات السلع المعمرة الأمريكية وتصريحات الفيدرالي القادمة.",
+        "watch_next": "تصويتات الميزانية المالية الأمريكية وانحسار سيولة العطلات.",
         "conviction": "Medium",
         "time_horizon": "24-72h",
-        "key_levels": "الدعم 106.00، المقاومة 107.00"
+        "key_levels": "مقاومة مؤشر الدولار عند 106.80، والدعم عند 106.10؛ الدولار/الريال ثابت عند 3.7514"
       },
       {
         "asset_class": "Global Stocks",
-        "benchmark": "ستاندرد آند بورز 500: 7,301.33 نقطة (+1.46%) | ناسداك: 24,888.18 نقطة",
-        "main_driver": "إعادة تخصيص المحافظ الاستثمارية مع نهاية العام ومرونة التكنولوجيا ذات القيمة السوقية الكبرى رغم رياح قيود التصدير المعاكسة.",
+        "benchmark": "أسعار S&P 500 عند 7,301.33 نقطة (+1.46%)؛ ناسداك عند 24,888.18 نقطة (+1.92%)",
+        "main_driver": "زخم تكنولوجي قوي موازن بالقيود التصديرية الجديدة للكونغرس وإرهاق التقييمات.",
         "direction": "Neutral",
-        "watch_next": "تصويتات مجلس النواب التشريعية على قيود تصدير أشباه الموصلات.",
-        "conviction": "Low",
+        "watch_next": "إجراءات مجلس النواب بشأن مشاريع قوانين ضوابط التصدير وتدفقات إعادة التوازن لنهاية العام.",
+        "conviction": "Medium",
         "time_horizon": "24-72h",
-        "key_levels": "دعم ستاندرد آند بورز 7,250، المقاومة 7,350"
+        "key_levels": "دعم مؤشر S&P 500 عند 7,250 نقطة، والمقاومة عند 7,350 نقطة"
       },
       {
         "asset_class": "Saudi Stocks (Tadawul)",
-        "benchmark": "تاسي مرتفع 1.29% | صندوق (KSA): 34.13 دولاراً (+0.62%)",
-        "main_driver": "النمو القوي للقطاع غير النفطي، وضوح أرباح الشركات القوية، وارتفاع واردات الخام الصينية.",
+        "benchmark": "مؤشر تاسي مرتفعاً بنسبة 1.29% | صندوق آيشيرز إم إس سي آي السعودية (KSA): 34.13 دولاراً (+0.62%)",
+        "main_driver": "سيولة محلية قوية، ترسيات عقود المشاريع الضخمة، والتوسع الإيجابي في الناتج المحلي الإجمالي غير النفطي.",
         "direction": "Bullish",
-        "watch_next": "تحديثات أرامكو التشغيلية وتوجيهات الشركات للربع الرابع.",
+        "watch_next": "إعلانات الشركات المدرجة في تداول وتحديثات الإنفاق الرأسمالي للربع الرابع.",
         "conviction": "High",
         "time_horizon": "24-72h",
-        "key_levels": "دعم تاسي 12,100، المقاومة 12,450"
+        "key_levels": "دعم صندوق KSA عند 33.80 دولاراً، والمقاومة عند 34.50 دولاراً"
       },
       {
         "asset_class": "Crypto",
-        "benchmark": "البيتكوين: 46,400.00 دولاراً (-1.97%) | الإيثريوم: 1,533.19 دولاراً (-1.96%)",
-        "main_driver": "معنويات تجنب المخاطر الكلية وجني الأرباح في حيازات الأصول الرقمية قبيل انحسار السيولة خلال عطلة نهاية الأسبوع.",
-        "direction": "Bearish",
-        "watch_next": "بيانات تدفقات صناديق الاستثمار المتداولة المؤسسية وتسييل الرافعة المالية.",
-        "conviction": "Medium",
+        "benchmark": "بتكوين/دولار: 46,844.00 دولاراً (-0.21%)؛ إيثريوم/دولار: 1,555.33 دولاراً (+0.59%)؛ سولانا/دولار: 60.47 دولاراً (+1.15%)",
+        "main_driver": "مرحلة توحيد أعقبت إعادة تسعير مخاطر الاقتصاد الكلي وتعديلات سيولة العطلات.",
+        "direction": "Neutral",
+        "watch_next": "تمركز المشتقات المؤسسية ومعنويات المخاطر الأوسع.",
+        "conviction": "Low",
         "time_horizon": "24-72h",
-        "key_levels": "دعم البيتكوين 45,000 دولار، المقاومة 48,000 دولار"
+        "key_levels": "دعم البتكوين عند 45,500 دولار، والمقاومة عند 48,000 دولار"
       },
       {
         "asset_class": "Gold",
-        "benchmark": "عقود الذهب الآجلة (COMEX): 3,675.10 دولارات للأونصة (-1.59%)",
-        "main_driver": "جني الأرباح عقب المستويات القياسية المرتفعة، مع دعم طفيف من الطلب على الملاذ الآمن بفعل التوترات الجيوسياسية.",
-        "direction": "Neutral",
-        "watch_next": "تقلبات عوائد الخزانة الأمريكية وتطورات الأمن في الشرق الأوسط.",
+        "benchmark": "عقود الذهب الآجلة كومكس (GC=F): 3,677.90 دولاراً للأوقية",
+        "main_driver": "علاوة المخاطر الجيوسياسية المستمرة الناشئة عن صراعات الشرق الأوسط وأوروبا الشرقية.",
+        "direction": "Bullish",
+        "watch_next": "بيانات استحواذ البنوك المركزية على السبائك وتقلبات مؤشر الدولار.",
         "conviction": "Medium",
         "time_horizon": "24-72h",
-        "key_levels": "الدعم 3,650 دولاراً، المقاومة 3,720 دولاراً"
+        "key_levels": "الدعم عند 3,650 دولاراً للأوقية، والمقاومة عند 3,700 دولار للأوقية"
       },
       {
         "asset_class": "Oil",
-        "benchmark": "خام برنت: 90.02 دولاراً للبرميل | خام غرب تكساس: 81.60 دولاراً للبرميل (+0.11%)",
-        "main_driver": "علاوة المخاطر الجيوسياسية الناجمة عن هجمات الحوثيين، توترات مضيق هرمز، والطلب الصيني القوي.",
+        "benchmark": "خام برنت (BZ=F): 90.02 دولاراً للبرميل؛ خام غرب تكساس الوسيط (CL=F): 81.25 دولاراً للبرميل",
+        "main_driver": "المخاطر الأمنية النشطة حول عبور الطاقة في البحر الأحمر واضطرابات الإمداد المحلية في إيران.",
         "direction": "Bullish",
-        "watch_next": "تقارير التزام أوبك بلس وتحديثات الأمن البحري في البحر الأحمر.",
+        "watch_next": "بيانات الامتثال لمجموعة أوبك بلس وتحديثات الأمن البحري في خليج عدن.",
         "conviction": "High",
         "time_horizon": "24-72h",
-        "key_levels": "دعم برنت 88.50 دولاراً، المقاومة 92.00 دولاراً"
+        "key_levels": "دعم برنت عند 89.00 دولاراً، والمقاومة عند 91.50 دولاراً؛ دعم الخام الأمريكي عند 80.00 دولاراً"
       }
     ],
     "upcoming_catalysts": [
       {
-        "timing": "Next 24h",
-        "event": "مداولات مجلس النواب الأمريكي بشأن تشريع قيود تصدير أشباه الموصلات",
+        "timing": "خلال 24 ساعة",
+        "event": "مداولات مجلس النواب الأمريكي حول ضوابط تصدير رقائق الذكاء الاصطناعي المقرة من الشيوخ وتدابير الدفاع",
         "focus": "الأسهم العالمية / التكنولوجيا",
         "impact": "High"
       },
       {
-        "timing": "This Week",
-        "event": "تقييمات السياسة غير الرسمية للجنة الوزارية المشتركة لمراقبة الإنتاج (JMMC) التابعة لأوبك بلس",
-        "focus": "النفط / الاقتصاد الكلي الخليجي",
+        "timing": "هذا الأسبوع",
+        "event": "إحاطات لجنة المتابعة الوزارية المشتركة لأوبك بلس بشأن أمن خطوط الأنابيب ومسارات التصدير الإقليمية",
+        "focus": "النفط / دول مجلس التعاون الخليجي",
         "impact": "High"
       },
       {
-        "timing": "This Week",
-        "event": "المراجعة النهائية للناتج المحلي الإجمالي الأمريكي للربع الثالث ومؤشر أسعار نفقات الاستهلاك الشخصي (PCE)",
-        "focus": "الدولار / أسعار الفائدة العالمية",
-        "impact": "High"
-      },
-      {
-        "timing": "Upcoming Session",
-        "event": "إعلانات الشركات المدرجة في تداول بشأن ميزانيات الإنفاق الرأسمالي لعام 2027",
-        "focus": "الأسهم السعودية / السعودية",
+        "timing": "هذا الأسبوع",
+        "event": "إعادة توازن المحافظ المؤسسية لنهاية العام وانكماش سيولة العطلات",
+        "focus": "الاقتصاد الكلي العالمي / العملات الأجنبية",
         "impact": "Medium"
       }
     ],
     "analyst_takeaways": [
       {
-        "title": "التباين الاستراتيجي بين أسواق النفط وتسعير المخاطر في الأسهم",
-        "analysis": "بينما تسعر أسواق الأسهم العالمية ظروف الاقتصاد الكلي المعتدلة مع بقاء مؤشر ستاندرد آند بورز 500 فوق 7,300 نقطة، فإن أسواق الطاقة تحافظ بقوة على حد أدنى لخام برنت عند 90 دولاراً للبرميل. ويوضح هذا التباين أن متداولي الطاقة يسعرون بدقة نقاط الضعف الهيكلية في الإمدادات بالشرق الأوسط والاختناقات المرورية البحرية التي تتجاهلها الأسهم الأوسع نطاقاً مؤقتاً.",
-        "hidden_risk": "قد يؤدي تصعيد مفاجئ في النشاط العسكري الإقليمي إلى إعادة تسعير سريعة في الأسهم العالمية مع ارتفاع تكاليف مدخلات الطاقة متجاوزة عتبات هوامش أرباح الشركات."
+        "title": "عائد فك الارتباط: المراكز الإقليمية كملاذات تكنولوجية",
+        "analysis": "مع ترسيخ الهيئات التشريعية الأمريكية لضوابط صارمة لتصدير أشباه الموصلات، تبحث شركات التكنولوجيا العالمية بنشاط عن ولايات محايدة وممولة جيداً. وتتموضع دول مجلس التعاون الخليجي - بدعم من الاستثمارات السيادية الضخمة في الذكاء الاصطناعي والبنية التحتية المتطورة - بشكل فريد لالتقاط رأس المال التكنولوجي النازح.",
+        "hidden_risk": "الاعتماد المفرط على أطر الامتثال التنظيمي الأمريكي قد يخلق نقاط احتكاك ثانوية للمشاريع التكنولوجية الخليجية المشتركة إذا توسعت تعريفات امتثال التصدير."
       },
       {
-        "title": "إعادة تنظيم ممر الطاقة الآسيوي في ظل رؤية 2030",
-        "analysis": "توضح قفزة واردات الصين من النفط الخام السعودي بنسبة 60% لتصل إلى 2.93 مليون برميل يومياً ارتباطاً هيكلياً لتدفقات تجارة الطاقة بين دول مجلس التعاون الخليجي وشرق آسيا. ويؤكد هذا الاتجاه على استراتيجية التكامل اللاحق للمملكة العربية السعودية، مما يعزل إيرادات الدولة عن التباطؤ الاقتصادي الغربي ويفصل الصحة المالية عن دورات الطلب في منظمة التعاون الاقتصادي والتنمية.",
-        "hidden_risk": "الاعتماد المفرط على طلب التكرير في شرق آسيا يعرض مصدري الخليج لتباطؤات صناعية محلية أو احتكاكات تجارية ثانوية ناشئة عن قيود التكنولوجيا الأمريكية الصينية."
+        "title": "تجاوز مضيق هرمز والتحول الهيكلي في تسعير النفط",
+        "analysis": "الجهد المستمر من قبل المنتجين الخليجيين لتوسعة سعة خطوط الأنابيب بين الشرق والغرب يغير جوهرياً حسابات المخاطر لتسليم النفط في الشرق الأوسط، مما يحيّد علاوات مخاطر نقاط الاختناق في المضيق التقليدي على أفق زمني متعدد السنوات.",
+        "hidden_risk": "ضعف خطوط الأنابيب قصير الأجل خلال مراحل الانتقال قد يثير حوادث أمنية محلية قبل أن تصل شبكات البدائل إلى الاستغناء التشغيلي الكامل."
       },
       {
-        "title": "الضعف الخفي لاستحقاقات الديون السيادية في الأسواق الناشئة",
-        "analysis": "مع تصدر المملكة العربية السعودية لدول مجلس التعاون الخليجي باستحقاقات ديون مجدولة بقيمة 232.6 مليار دولار حتى عام 2031، تدخل إدارة الدين الإقليمي مرحلة تنفيذية حرجة. وعلى الرغم من أن إيرادات النفط المرتفعة الحالية والتصنيفات السيادية القوية تضمن قدرة مريحة على الخدمة، إلا أن العدوى الثانوية للأسواق الناشئة قد تؤدي إلى تشديد فروق أسعار القروض الدولية.",
-        "hidden_risk": "قد تتسبب أسعار الفائدة العالمية المرتفعة لفترات طويلة إلى جانب المخاطر الجيوسياسية الإقليمية في ضغط نوافذ إصدار الديون، مما يفرض اعتماداً أكبر على سيولة القطاع المصرفي المحلي."
+        "title": "الضغط الداخلي في إيران مقابل التموضع عبر الوكلاء الإقليميين",
+        "analysis": "الإغلاقات الحكومية الإجبارية في إيران تسلط الضوء على الإرهاق الاقتصادي الحاد للطاقة تحت وطأة العقوبات المشددة، وهو ما قد يزيد بشكل مفارقة من السلوك العدواني بالوكالة غير المتماثل كعملية إلهاء للنظام.",
+        "hidden_risk": "الأسواق تسعر بشدة الانهيار الاقتصادي في إيران بينما تستهين بقدرة النظام على تسليح الوكلاء الإقليميين لتعطيل تدفقات الملاحة والطاقة."
       }
     ]
   }
