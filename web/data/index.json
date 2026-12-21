@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "20 Dec 2026, 23:26 AST",
-  "updated_at_utc": "2026-12-20 20:26 UTC",
-  "total_editions": 23,
+  "updated_at_riyadh": "21 Dec 2026, 15:33 AST",
+  "updated_at_utc": "2026-12-21 12:33 UTC",
+  "total_editions": 24,
   "editions": [
+    {
+      "edition_id": "2026-12-21-1233-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "21 Dec 2026, 15:33 AST",
+      "generated_at_utc": "2026-12-21 12:33 UTC",
+      "executive_summary": "Brent crude holds firm above $90/bbl at $90.26/bbl and WTI trades at $81.98/bbl amid ongoing regional security friction and supply risk concerns, while global equities extend modest gains. Meanwhile, geopolitical tensions remain elevated across Lebanon and the broader Middle East, and the US Senate advances strict AI export controls that draw sharp pushback from Beijing.",
+      "top_headline": "Houthi Attacks Target Saudi Energy Sites and Regional Shipping",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Cautious Risk-On",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-21-1233-midday.json"
+    },
     {
       "edition_id": "2026-12-20-2026-evening",
       "edition": "Evening Edition",
