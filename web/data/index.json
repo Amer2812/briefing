@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "21 Dec 2026, 15:33 AST",
-  "updated_at_utc": "2026-12-21 12:33 UTC",
-  "total_editions": 24,
+  "updated_at_riyadh": "22 Dec 2026, 02:26 AST",
+  "updated_at_utc": "2026-12-21 23:26 UTC",
+  "total_editions": 25,
   "editions": [
+    {
+      "edition_id": "2026-12-21-2326-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "22 Dec 2026, 02:26 AST",
+      "generated_at_utc": "2026-12-21 23:26 UTC",
+      "executive_summary": "Brent crude holds firm at $90.82/bbl following intercept reports over Riyadh and ongoing regional security friction, while global equities extend modest gains and US Treasury yields press toward 5%. Meanwhile, the US House advances strict AI export controls and regional diplomatic flashpoints escalate across the Middle East.",
+      "top_headline": "Saudi-led Coalition Intercepts Drones Targeting Riyadh",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Yield Pressure",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-21-2326-morning.json"
+    },
     {
       "edition_id": "2026-12-21-1233-midday",
       "edition": "Midday Edition",
