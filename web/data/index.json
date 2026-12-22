@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "22 Dec 2026, 15:23 AST",
-  "updated_at_utc": "2026-12-22 12:23 UTC",
-  "total_editions": 26,
+  "updated_at_riyadh": "23 Dec 2026, 00:48 AST",
+  "updated_at_utc": "2026-12-22 21:48 UTC",
+  "total_editions": 27,
   "editions": [
+    {
+      "edition_id": "2026-12-22-2148-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "23 Dec 2026, 00:48 AST",
+      "generated_at_utc": "2026-12-22 21:48 UTC",
+      "executive_summary": "Brent crude extends its surge to $93.93/bbl amid escalating Middle East shipping and maritime security friction, while global equities pull back following US tech export controls and S&P's credit downgrade of Nvidia. Concurrently, Riyadh deepens its strategic defense posture with a major $12 billion ballistic missile warning and satellite communications procurement.",
+      "top_headline": "Brent Crude Surges Past $93/bbl on Escaping Middle East Shipping Risks",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Energy Volatility",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-flash-lite-latest",
+      "path": "history/2026-12-22-2148-morning.json"
+    },
     {
       "edition_id": "2026-12-22-1223-midday",
       "edition": "Midday Edition",
