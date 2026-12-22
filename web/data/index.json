@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "22 Dec 2026, 02:26 AST",
-  "updated_at_utc": "2026-12-21 23:26 UTC",
-  "total_editions": 25,
+  "updated_at_riyadh": "22 Dec 2026, 15:23 AST",
+  "updated_at_utc": "2026-12-22 12:23 UTC",
+  "total_editions": 26,
   "editions": [
+    {
+      "edition_id": "2026-12-22-1223-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "22 Dec 2026, 15:23 AST",
+      "generated_at_utc": "2026-12-22 12:23 UTC",
+      "executive_summary": "Brent crude extends its advance to $91.84/bbl as Middle East maritime security risks and escalating regional friction tighten supply perceptions, while the US Congress pushes through strict AI export controls despite overseas pushback. Meanwhile, Washington clears a major $12 billion missile warning and satellite communications sale to Saudi Arabia, reinforcing strategic defense architecture as US Treasury yields hold above the 5% threshold.",
+      "top_headline": "US Approves $12 Billion Missile Warning and Satellite Sale to Saudi Arabia",
+      "risk_score": 62,
+      "regime_label": "Geopolitical & Energy Stress",
+      "critical_alerts": 1,
+      "bullish_markets": 2,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-22-1223-midday.json"
+    },
     {
       "edition_id": "2026-12-21-2326-morning",
       "edition": "Morning Edition",
