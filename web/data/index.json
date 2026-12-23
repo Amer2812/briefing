@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "23 Dec 2026, 14:58 AST",
-  "updated_at_utc": "2026-12-23 11:58 UTC",
-  "total_editions": 28,
+  "updated_at_riyadh": "24 Dec 2026, 00:48 AST",
+  "updated_at_utc": "2026-12-23 21:48 UTC",
+  "total_editions": 29,
   "editions": [
+    {
+      "edition_id": "2026-12-23-2148-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "24 Dec 2026, 00:48 AST",
+      "generated_at_utc": "2026-12-23 21:48 UTC",
+      "executive_summary": "Brent crude has retreated sharply to $90.39/bbl following President Trump's confirmation that there are no immediate plans for military escalation against Iran, even as regional security tensions persist following coalition drone interceptions over Riyadh. Concurrently, global equity indices extend a technical rebound alongside a six-month extension of the US-China trade truce, while Riyadh advances robust bilateral economic cooperation and defense modernization.",
+      "top_headline": "Saudi-Led Coalition Intercepts Four Drones Headed for Riyadh Region",
+      "risk_score": 58,
+      "regime_label": "Geopolitical Stress & Selective Risk-On",
+      "critical_alerts": 1,
+      "bullish_markets": 2,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-23-2148-morning.json"
+    },
     {
       "edition_id": "2026-12-23-1158-midday",
       "edition": "Midday Edition",
