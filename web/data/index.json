@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "23 Dec 2026, 00:48 AST",
-  "updated_at_utc": "2026-12-22 21:48 UTC",
-  "total_editions": 27,
+  "updated_at_riyadh": "23 Dec 2026, 14:58 AST",
+  "updated_at_utc": "2026-12-23 11:58 UTC",
+  "total_editions": 28,
   "editions": [
+    {
+      "edition_id": "2026-12-23-1158-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "23 Dec 2026, 14:58 AST",
+      "generated_at_utc": "2026-12-23 11:58 UTC",
+      "executive_summary": "Brent crude has pulled back sharply toward $90.79/bbl following US President Trump's confirmation that there are 'no immediate plans' for military escalation against Iran after meeting Israeli Prime Minister Gadi Eisenkot. Concurrently, global equity indices face downward pressure amid ongoing tech export control friction, while Riyadh advances its defense modernization and regional trade architecture.",
+      "top_headline": "Trump Rules Out Immediate Military Action Against Iran Following Eisenkot Meeting",
+      "risk_score": 58,
+      "regime_label": "Geopolitical De-escalation & Macro Caution",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 2,
+      "provider_used": "Gemini gemini-flash-lite-latest",
+      "path": "history/2026-12-23-1158-midday.json"
+    },
     {
       "edition_id": "2026-12-22-2148-morning",
       "edition": "Morning Edition",
