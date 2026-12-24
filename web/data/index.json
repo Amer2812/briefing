@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "24 Dec 2026, 00:48 AST",
-  "updated_at_utc": "2026-12-23 21:48 UTC",
-  "total_editions": 29,
+  "updated_at_riyadh": "24 Dec 2026, 15:06 AST",
+  "updated_at_utc": "2026-12-24 12:06 UTC",
+  "total_editions": 30,
   "editions": [
+    {
+      "edition_id": "2026-12-24-1206-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "24 Dec 2026, 15:06 AST",
+      "generated_at_utc": "2026-12-24 12:06 UTC",
+      "executive_summary": "Brent crude holds near $90.67/bbl and gold remains elevated at $3,659.20/oz as regional security tensions persist following renewed Houthi projectile activity targeting Saudi territory and an emergency alert in Jazan province. Global equities continue a technical year-end rally, bolstered by the six-month extension of the US-China trade truce, even as maritime and land supply bottlenecks persist.",
+      "top_headline": "Yemeni Houthis Claim Attacks on Saudi Refineries and Power Infrastructure",
+      "risk_score": 58,
+      "regime_label": "Geopolitical & Energy Watch",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-24-1206-midday.json"
+    },
     {
       "edition_id": "2026-12-23-2148-morning",
       "edition": "Morning Edition",
