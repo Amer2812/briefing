@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "25 Dec 2026, 00:49 AST",
-  "updated_at_utc": "2026-12-24 21:49 UTC",
-  "total_editions": 31,
+  "updated_at_riyadh": "25 Dec 2026, 14:55 AST",
+  "updated_at_utc": "2026-12-25 11:55 UTC",
+  "total_editions": 32,
   "editions": [
+    {
+      "edition_id": "2026-12-25-1155-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "25 Dec 2026, 14:55 AST",
+      "generated_at_utc": "2026-12-25 11:55 UTC",
+      "executive_summary": "Brent crude holds steady near $90.59/bbl while regional security forces intercept a Houthi drone targeting Riyadh, underscoring persistent Middle East flashpoints. Globally, risk sentiment softens slightly as Washington finalizes strict AI chip export curbs on China, even as digital assets rally with Bitcoin reclaiming $50,336.",
+      "top_headline": "Saudi-Led Coalition Intercepts and Destroys Houthi Drone Aimed at Riyadh",
+      "risk_score": 58,
+      "regime_label": "Geopolitical Stress & Cautious Risk-On",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 0,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-25-1155-midday.json"
+    },
     {
       "edition_id": "2026-12-24-2149-morning",
       "edition": "Morning Edition",
