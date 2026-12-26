@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "26 Dec 2026, 00:48 AST",
-  "updated_at_utc": "2026-12-25 21:48 UTC",
-  "total_editions": 33,
+  "updated_at_riyadh": "26 Dec 2026, 14:25 AST",
+  "updated_at_utc": "2026-12-26 11:25 UTC",
+  "total_editions": 34,
   "editions": [
+    {
+      "edition_id": "2026-12-26-1125-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "26 Dec 2026, 14:25 AST",
+      "generated_at_utc": "2026-12-26 11:25 UTC",
+      "executive_summary": "Brent crude holds firm at $90.80/bbl alongside elevated gold and resilient regional risk postures, even as regional security flashpoints persist with Saudi air defenses intercepting Houthi threats targeting the Riyadh region. Globally, macroeconomic caution intensifies as Russia resumes heavy missile strikes across Kyiv following the expiration of the Christmas ceasefire, while digital asset markets face extended downward pressure.",
+      "top_headline": "Saudi Air Defenses Intercept and Destroy Houthi Drone Aimed at Riyadh Region",
+      "risk_score": 58,
+      "regime_label": "Geopolitical Stress Caution",
+      "critical_alerts": 2,
+      "bullish_markets": 4,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-26-1125-midday.json"
+    },
     {
       "edition_id": "2026-12-25-2148-morning",
       "edition": "Morning Edition",
