@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27 11:35 UTC",
-  "updated_at_riyadh": "27 Dec 2026, 14:35 AST",
+  "updated_at_utc": "2026-12-27 21:14 UTC",
+  "updated_at_riyadh": "28 Dec 2026, 00:14 AST",
   "symbols": {
     "DXY": {
       "symbol": "DXY",
@@ -257,6 +257,13 @@
           "edition_id": "2026-12-27-1135-midday",
           "riyadh": "27 Dec 2026, 14:35 AST",
           "utc": "2026-12-27 11:35 UTC",
+          "price": 106.064,
+          "change_pct": null
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
           "price": 106.064,
           "change_pct": null
         }
@@ -519,6 +526,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 1.0696,
           "change_pct": null
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 1.0696,
+          "change_pct": null
         }
       ]
     },
@@ -777,6 +791,13 @@
           "edition_id": "2026-12-27-1135-midday",
           "riyadh": "27 Dec 2026, 14:35 AST",
           "utc": "2026-12-27 11:35 UTC",
+          "price": 3.7516,
+          "change_pct": null
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
           "price": 3.7516,
           "change_pct": null
         }
@@ -1039,6 +1060,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 7430.93,
           "change_pct": 0.71
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 7430.93,
+          "change_pct": 0.71
         }
       ]
     },
@@ -1297,6 +1325,13 @@
           "edition_id": "2026-12-27-1135-midday",
           "riyadh": "27 Dec 2026, 14:35 AST",
           "utc": "2026-12-27 11:35 UTC",
+          "price": 25187.151,
+          "change_pct": 0.63
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
           "price": 25187.151,
           "change_pct": 0.63
         }
@@ -1559,6 +1594,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 10938.0,
           "change_pct": 0.28
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 10938.0,
+          "change_pct": 0.28
         }
       ]
     },
@@ -1817,6 +1859,13 @@
           "edition_id": "2026-12-27-1135-midday",
           "riyadh": "27 Dec 2026, 14:35 AST",
           "utc": "2026-12-27 11:35 UTC",
+          "price": 60245.04,
+          "change_pct": -0.61
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
           "price": 60245.04,
           "change_pct": -0.61
         }
@@ -2079,6 +2128,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 33.8,
           "change_pct": 0.03
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 33.8,
+          "change_pct": 0.03
         }
       ]
     },
@@ -2339,6 +2395,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 49762.0,
           "change_pct": 1.0941
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 49784.0,
+          "change_pct": 0.8482
         }
       ]
     },
@@ -2599,6 +2662,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 1591.27,
           "change_pct": 1.2317
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 1589.82,
+          "change_pct": 0.8982
         }
       ]
     },
@@ -2859,6 +2929,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 60.28,
           "change_pct": 0.5978
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 60.48,
+          "change_pct": 0.5476
         }
       ]
     },
@@ -3119,6 +3196,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 3651.5,
           "change_pct": 0.91
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 3646.7,
+          "change_pct": null
         }
       ]
     },
@@ -3377,6 +3461,13 @@
           "edition_id": "2026-12-27-1135-midday",
           "riyadh": "27 Dec 2026, 14:35 AST",
           "utc": "2026-12-27 11:35 UTC",
+          "price": 90.8,
+          "change_pct": null
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
           "price": 90.8,
           "change_pct": null
         }
@@ -3639,6 +3730,13 @@
           "utc": "2026-12-27 11:35 UTC",
           "price": 80.63,
           "change_pct": -0.81
+        },
+        {
+          "edition_id": "2026-12-27-2114-morning",
+          "riyadh": "28 Dec 2026, 00:14 AST",
+          "utc": "2026-12-27 21:14 UTC",
+          "price": 80.93,
+          "change_pct": null
         }
       ]
     }
