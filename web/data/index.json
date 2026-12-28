@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "28 Dec 2026, 00:14 AST",
-  "updated_at_utc": "2026-12-27 21:14 UTC",
-  "total_editions": 37,
+  "updated_at_riyadh": "28 Dec 2026, 16:52 AST",
+  "updated_at_utc": "2026-12-28 13:52 UTC",
+  "total_editions": 38,
   "editions": [
+    {
+      "edition_id": "2026-12-28-1352-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "28 Dec 2026, 16:52 AST",
+      "generated_at_utc": "2026-12-28 13:52 UTC",
+      "executive_summary": "Brent crude holds stable at $90.80/bbl alongside WTI at $81.00/bbl as regional security tensions persist following Houthi intercepts over the Saudi capital, while Washington's major military strike on Cuba sends fresh shockwaves through global markets and bolsters the US dollar index to 106.42. Across the GCC, robust banking asset expansion in the UAE and Oman underscores underlying domestic credit growth even as global risk-off sentiment weighs on crypto and precious metals.",
+      "top_headline": "US Military Launches Precision Strike Against Cuba in Major Western Hemisphere Escalation",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Risk-Off",
+      "critical_alerts": 1,
+      "bullish_markets": 2,
+      "bearish_markets": 2,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-28-1352-midday.json"
+    },
     {
       "edition_id": "2026-12-27-2114-morning",
       "edition": "Morning Edition",
