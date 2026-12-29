@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "29 Dec 2026, 03:51 AST",
-  "updated_at_utc": "2026-12-29 00:51 UTC",
-  "total_editions": 39,
+  "updated_at_riyadh": "29 Dec 2026, 16:17 AST",
+  "updated_at_utc": "2026-12-29 13:17 UTC",
+  "total_editions": 40,
   "editions": [
+    {
+      "edition_id": "2026-12-29-1317-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "29 Dec 2026, 16:17 AST",
+      "generated_at_utc": "2026-12-29 13:17 UTC",
+      "executive_summary": "Brent crude holds near $89.98/bbl and WTI trades at $79.83/bbl as acute geopolitical stress in the Strait of Hormuz and Washington's military strikes on Cuba fuel global friction. Across the GCC, robust domestic growth forecasts—anchored by the UAE Central Bank's 9.4% outlook for 2027 and expanding non-oil sectors—reinforce regional resilience amid holiday-thinned global equity trading.",
+      "top_headline": "Trump Reaffirms 'Total Control' of Hormuz as Iran Questions Direct Talks",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Cautious Macro",
+      "critical_alerts": 2,
+      "bullish_markets": 2,
+      "bearish_markets": 2,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-29-1317-midday.json"
+    },
     {
       "edition_id": "2026-12-29-0051-morning",
       "edition": "Morning Edition",
