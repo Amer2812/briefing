@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "29 Dec 2026, 16:17 AST",
-  "updated_at_utc": "2026-12-29 13:17 UTC",
-  "total_editions": 40,
+  "updated_at_riyadh": "30 Dec 2026, 01:34 AST",
+  "updated_at_utc": "2026-12-29 22:34 UTC",
+  "total_editions": 41,
   "editions": [
+    {
+      "edition_id": "2026-12-29-2234-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "30 Dec 2026, 01:34 AST",
+      "generated_at_utc": "2026-12-29 22:34 UTC",
+      "executive_summary": "Brent crude trades near $88.97/bbl and WTI at $78.75/bbl under pressure from dollar strength and robust regional supplies, while escalating Middle East security tensions and US strikes on Cuba dominate geopolitical friction. Across the GCC, robust growth outlooks—including the UAE's 9.4% GDP forecast for 2027—and strategic defense procurements underscore regional resilience as global equity markets book back-to-back losses and long-dated yields climb.",
+      "top_headline": "U.S. Missions Issue Regional Security Alerts Across Saudi Arabia, Kuwait, and Bahrain",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Cautious Macro",
+      "critical_alerts": 2,
+      "bullish_markets": 1,
+      "bearish_markets": 3,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-29-2234-morning.json"
+    },
     {
       "edition_id": "2026-12-29-1317-midday",
       "edition": "Midday Edition",
