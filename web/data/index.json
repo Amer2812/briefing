@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "30 Dec 2026, 01:34 AST",
-  "updated_at_utc": "2026-12-29 22:34 UTC",
-  "total_editions": 41,
+  "updated_at_riyadh": "30 Dec 2026, 15:31 AST",
+  "updated_at_utc": "2026-12-30 12:31 UTC",
+  "total_editions": 42,
   "editions": [
+    {
+      "edition_id": "2026-12-30-1231-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "30 Dec 2026, 15:31 AST",
+      "generated_at_utc": "2026-12-30 12:31 UTC",
+      "executive_summary": "Brent crude retreated to $87.22/bbl and WTI slid to $76.80/bbl amid lingering Strait of Hormuz transit security concerns and shifting regional growth forecasts, while global markets brace for upcoming Federal Reserve minutes and navigate diplomatic isolation over U.S. strikes on Cuba. Across the GCC, strong monetary stability persists with the USD/SAR steady at 3.7510 and massive oversubscriptions for sovereign sukuk, even as security protocols tighten.",
+      "top_headline": "Tanker Hit by Projectile During Strait of Hormuz Transit",
+      "risk_score": 58,
+      "regime_label": "Geopolitical Stress & Cautious Macro",
+      "critical_alerts": 2,
+      "bullish_markets": 2,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-30-1231-midday.json"
+    },
     {
       "edition_id": "2026-12-29-2234-morning",
       "edition": "Morning Edition",
