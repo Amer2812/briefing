@@ -1,0 +1,1097 @@
+{
+  "edition": "Morning Edition",
+  "generated_at_riyadh": "31 Dec 2026, 01:39 AST",
+  "generated_at_utc": "2026-12-30 22:39 UTC",
+  "executive_summary": "Brent crude retreated to $87.08/bbl amid rising U.S. crude inventories and continued regional transit scrutiny, while the risk environment spikes following reported Houthi attacks targeting Saudi ports, airports, and power stations. Globally, markets digest hawkish December Federal Reserve meeting minutes pointing toward heightened inflation concerns and potential further rate hikes alongside ongoing geopolitical friction surrounding U.S. strikes on Cuba.",
+  "urgent_alerts": [
+    {
+      "rank": 1,
+      "urgency": "CRITICAL",
+      "headline": "Yemen’s Houthis Launch Coordinated Attacks Targeting Saudi Ports, Airport, and Power Station",
+      "summary": "Yemeni Houthi forces claimed responsibility for multiple attacks targeting critical infrastructure sites across Saudi Arabia, including ports, an airport, and a power station. Regional air defenses and security forces responded to neutralize incoming threats.",
+      "impact": "Directly elevates security risk premiums for GCC energy infrastructure and maritime transit lanes.",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+    },
+    {
+      "rank": 2,
+      "urgency": "HIGH",
+      "headline": "Federal Reserve December Meeting Minutes Signal Strong Lean Toward Further Rate Hikes",
+      "summary": "Minutes from the Fed's December 8-9 meeting released today show policymakers deeply concerned about sticky inflation, with several officials open to additional rate hikes or aggressive moves in 2027. Markets reacted with renewed caution as equities retreated.",
+      "impact": "Strengthens the US Dollar (DXY at 106.95) and places pressure on global growth-stock valuations and emerging market liquidity.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+    },
+    {
+      "rank": 3,
+      "urgency": "HIGH",
+      "headline": "Second 48-Hour Ukraine-Russia Truce Takes Effect Amid Heavy Prelight Bombardment",
+      "summary": "A New Year ceasefire agreement between Russia and Ukraine took effect following intense missile barrages across Kyiv and other Ukrainian cities. Kremlin officials indicated that comprehensive peace talks could be explored in January.",
+      "impact": "Shapes European energy sentiment and macro risk sentiment heading into the first quarter of 2027.",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "rank": 4,
+      "urgency": "ELEVATED",
+      "headline": "Oil Prices Retreat as Rising U.S. Inventories Offset Middle East Supply Risk",
+      "summary": "Brent crude slid to $87.08/bbl (-2.56%) and WTI retreated to $77.43/bbl (-1.90%) as preliminary U.S. inventory builds overshadowed ongoing Middle East supply disruptions and Strait of Hormuz transit anxiety.",
+      "impact": "Directly impacts near-term fiscal revenue planning for OPEC+ producers while lowering broader energy cost pressures.",
+      "source_name": "Wall Street Journal",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "urgency": "ELEVATED",
+      "headline": "Cuba Foreign Minister Condemns U.S. 'Shield of Americas' Initiative as Diplomatic Isolation Deepens",
+      "summary": "Diplomatic fallout continues following U.S. military strikes on a Cuban military base, with Havana criticizing Washington's regional diplomatic meetings as transactional and coercive. UN Security Council members remain sharply divided.",
+      "impact": "Highlights mounting hemispheric fragmentation and creates secondary compliance considerations for multinational corporations.",
+      "source_name": "The Guardian World",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+    }
+  ],
+  "regional_article": {
+    "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
+    "headline": "Security Vigilance Heightened Across the Kingdom Following Coordinated Houthi Infrastructure Attacks",
+    "subheadline": "Kinetic escalations in Yemen intersect with regional transit disruptions, testing Gulf defensive architecture and supply chain resilience.",
+    "paragraphs": [
+      "Saudi Arabia's strategic installations faced coordinated hostile action on Tuesday as Houthi forces claimed drone and missile strikes targeting four key sites, including ports, an airport, and a major power station. Kingdom air defenses and emergency response teams were immediately activated, underscoring the persistent kinetic threats emanating from the southern border despite ongoing diplomatic engagement and regional de-escalation efforts.",
+      "Across the broader GCC, energy corridors and logistical hubs remain on high alert. The United Arab Emirates and neighboring states continue to manage alternative export flows and reinforce maritime security around the Strait of Hormuz and the Bab el-Mandeb strait. Meanwhile, domestic economic reforms march forward, with new transport and logistics Saudization mandates scheduled for June 2027, highlighting Riyadh's unwavering commitment to Vision 2030 workforce transformation even amid external geopolitical headwinds.",
+      "Wider Middle Eastern flashpoints—including Israeli strikes in northern Lebanon and stalled regional militia integration talks in Iraq—continue to generate complex spillovers. For Riyadh, maintaining a robust deterrent posture while advancing strategic economic diversification remains paramount as year-end geopolitical risks test the resilience of Gulf capital markets."
+    ],
+    "key_points": [
+      "Houthi groups claimed coordinated attacks on Saudi ports, an airport, and a power station.",
+      "Saudi Arabia's USD/SAR peg remains rock-solid at 3.7535 alongside strong monetary policy stability.",
+      "New logistics Saudization requirements set for June 2027 reaffirm deep-seated structural labor reforms."
+    ],
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+      },
+      {
+        "name": "BAL Immigration Law",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT1NQMVc0dWxDdU95dEpvRmQ4VTdNUXR6R0wxVkpCTE4xTTVBZkJGNnJGcFZPOEZJZVQ2enQxbURCY3hWZmpBMjNJeGFJU1JXQnpGME4teVZXM1BqVE9lQXhkOXp4N2ZOalZZdXhqQUdmeFhaMi1xeGMxUWtXNnpyV0VBRTVUUHlFWEV5azEtd3UtWVMyTmFEZkpzZlp3MHR1akFucVVhaktuTFFqN2V4WnB6TUYtNkVDYmpzNll6Wk5fN1hVemwwbDJza003eFpnZV9BZFR3?oc=5"
+      }
+    ]
+  },
+  "global_article": {
+    "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
+    "headline": "Global Markets Stumble into Year-End as Hawkish Fed Minutes and Geopolitical Friction Collide",
+    "subheadline": "Wall Street extends losses as December FOMC records reveal unexpected persistence among policymakers regarding future rate hikes.",
+    "paragraphs": [
+      "Global financial markets experienced further downward pressure in the final stretch of 2026, as U.S. equities fell for the third consecutive session. Investor sentiment was dampened by the release of the Federal Reserve's December meeting minutes, which revealed a pronounced hawkish tilt and heightened concern over persistent inflation pressures. Prediction market traders are increasingly divided on the 2027 rate trajectory, with participants pricing in equal odds for 25, 50, or 75 basis point adjustments next year.",
+      "Geopolitical tensions continue to cast a long shadow over cross-asset portfolios. Diplomatic fallout surrounding U.S. military strikes on Cuba intensified, with Cuban officials condemning Washington's regional alignment meetings. Simultaneously, in Eastern Europe, a second 48-hour New Year ceasefire between Russia and Ukraine took effect following heavy missile bombardments on Kyiv, keeping European energy markets highly sensitive to potential supply shocks.",
+      "Commodity markets reflected this complex macroeconomic crosscurrent. COMEX gold futures retreated 0.76% to $3,537.00/oz as the U.S. Dollar Index held firm near 106.95 pts. Meanwhile, Bitcoin and Ethereum posted modest relief rallies above $49,500 and $1,583 respectively, demonstrating resilience even as traditional equity benchmarks and growth sectors face valuation compression."
+    ],
+    "key_points": [
+      "Fed December meeting minutes indicate strong support for potential further rate hikes due to sticky inflation.",
+      "Wall Street stocks drop for the third straight day, dragging down major global indices.",
+      "A 48-hour Russia-Ukraine New Year ceasefire takes effect amid heavy pre-holiday strikes."
+    ],
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+      },
+      {
+        "name": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGU1R1k3RXJha1pfdnROc1RNUkkwME9QdjZvbWJzVUE4SUlEVFhTNWdtcTJUZWEzdENqTkMtWXlYRWQ1YnVHdHhTNXpHenprUVJHV01sQk1zcWl1ZVFrdHRpVG82MDV1b3JPQ0tLNWRSUTFDVjdkdUJpVFFKbWZIUU5KRlJ6RFhMYUQycFlNakl4dkJBX2c?oc=5"
+      }
+    ]
+  },
+  "market_outlook": [
+    {
+      "asset_class": "USD",
+      "benchmark": "DXY at 106.95 pts (+0.14%) | EUR/USD 1.0599 | USD/SAR 3.7535",
+      "main_driver": "Hawkish Fed meeting minutes emphasizing persistent inflation risks and potential further rate hikes.",
+      "direction": "Bullish",
+      "watch_next": "Upcoming U.S. initial jobless claims and employment indicators.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "DXY resistance: 107.20; Support: 106.50"
+    },
+    {
+      "asset_class": "Global Stocks",
+      "benchmark": "S&P 500: 7,331.44 pts (-0.84%) | Nasdaq: 24,729.82 pts (-0.83%)",
+      "main_driver": "Year-end profit-taking, rotation out of growth stocks, and repricing of higher-for-longer Fed rates.",
+      "direction": "Bearish",
+      "watch_next": "Holiday-thinned volume and January positioning flows.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "S&P 500 support: 7,300 pts; Resistance: 7,420 pts"
+    },
+    {
+      "asset_class": "Saudi Stocks (Tadawul)",
+      "benchmark": "iShares MSCI Saudi ETF (KSA): $33.36 (-0.33%)",
+      "main_driver": "Subdued global risk sentiment tempered by solid domestic economic fundamentals and Vision 2030 momentum.",
+      "direction": "Neutral",
+      "watch_next": "Tadawul corporate disclosures and upcoming Q1 capital expenditure announcements.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "KSA ETF support: $33.10; Resistance: $33.80"
+    },
+    {
+      "asset_class": "Crypto",
+      "benchmark": "BTC-USD: $49,574.00 (+3.32%) | ETH-USD: $1,583.29 (+3.21%)",
+      "main_driver": "Speculative year-end rebound and short-covering after recent holiday volatility.",
+      "direction": "Bullish",
+      "watch_next": "Derivatives leverage metrics and exchange liquidity shifts.",
+      "conviction": "Low",
+      "time_horizon": "24-72h",
+      "key_levels": "BTC support: $48,000; Resistance: $50,500"
+    },
+    {
+      "asset_class": "Gold",
+      "benchmark": "COMEX Gold Futures (GC=F): $3,537.00/oz (-0.76%)",
+      "main_driver": "Stronger U.S. dollar and elevated Treasury yields following hawkish Fed communications.",
+      "direction": "Bearish",
+      "watch_next": "Real yield movements and geopolitical headline flow.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "Support: $3,510/oz; Resistance: $3,570/oz"
+    },
+    {
+      "asset_class": "Oil",
+      "benchmark": "Brent: $87.08/bbl (-2.56%) | WTI: $77.43/bbl (-1.90%)",
+      "main_driver": "Rising U.S. crude inventory builds offsetting kinetic security risks in the Middle East.",
+      "direction": "Neutral",
+      "watch_next": "API/EIA inventory reports and Strait of Hormuz transit security updates.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "Brent support: $85.50; Resistance: $88.80"
+    }
+  ],
+  "analyst_takeaways": [
+    {
+      "title": "The Decoupling of Physical Energy Risk and Paper Crude Pricing",
+      "analysis": "While kinetic attacks on Saudi infrastructure and ongoing Hormuz transit tensions imply extreme supply vulnerability, paper oil markets are currently dominated by U.S. inventory builds and year-end macro positioning, creating a temporary disconnect between physical risk premiums and futures pricing.",
+      "hidden_risk": "A sudden escalation in shipping or port disruptions could trigger a violent short-squeeze in Brent if algorithmic traders are caught under-hedged."
+    },
+    {
+      "title": "Fed Hawkishness vs. Emerging Market Debt Resilience",
+      "analysis": "The December FOMC minutes reveal that U.S. monetary policy will remain restrictive longer than consensus previously anticipated. GCC economies remain insulated due to robust sovereign balance sheets and fixed currency pegs, but peripheral emerging markets face renewed debt-servicing strains.",
+      "hidden_risk": "Persistent high U.S. yields could accelerate capital flight from global growth equities into fixed income, compressing valuations further than standard models anticipate."
+    }
+  ],
+  "provider_used": "Gemini gemini-3.5-flash-lite",
+  "edition_id": "2026-12-30-2239-morning",
+  "risk_radar": {
+    "overall_score": 62,
+    "regime_label": "Geopolitical Stress & Cautious Macro",
+    "summary": "Elevated regional security incidents combined with hawkish global central bank signals keep risk posture defensive heading into year-end.",
+    "dimensions": [
+      {
+        "label": "Saudi & GCC Stability",
+        "score": 45,
+        "status": "Elevated",
+        "rationale": "Direct Houthi targeting of Saudi energy and transport infrastructure increases tactical security vigilance across the Kingdom."
+      },
+      {
+        "label": "Middle East Geopolitics",
+        "score": 75,
+        "status": "High",
+        "rationale": "Escalating cross-border projectile and drone threats compound ongoing naval security risks in the Strait of Hormuz and northern Lebanon."
+      },
+      {
+        "label": "Global Macro & Rates",
+        "score": 62,
+        "status": "Elevated",
+        "rationale": "Fed December meeting minutes show a strong lean toward continued rate hikes and persistent inflation concerns."
+      },
+      {
+        "label": "Energy & Commodity Vol",
+        "score": 66,
+        "status": "Elevated",
+        "rationale": "Brent at $87.08/bbl and WTI at $77.43/bbl reflect a tug-of-war between Middle East supply vulnerabilities and rising U.S. inventory builds."
+      }
+    ]
+  },
+  "what_changed": [
+    "Houthi actors launched coordinated attacks targeting multiple Saudi sites including ports, an airport, and a power station.",
+    "Federal Reserve December meeting minutes revealed unexpected hawkish leanings with officials open to further rate hikes due to persistent inflation.",
+    "Global equities faced a third straight day of losses in year-end trading with the S&P 500 slipping to 7,331.44 pts."
+  ],
+  "upcoming_catalysts": [
+    {
+      "timing": "Next 24h",
+      "event": "New Year's Eve global holiday market closures and low-liquidity holiday trading conditions",
+      "focus": "Global Equities / FX",
+      "impact": "High"
+    },
+    {
+      "timing": "This Week",
+      "event": "Expiration of the Russia-Ukraine 48-hour New Year ceasefire (Jan 1 evening)",
+      "focus": "Energy / European Markets",
+      "impact": "High"
+    },
+    {
+      "timing": "Upcoming Session",
+      "event": "Release of weekly U.S. API and EIA crude oil inventory data",
+      "focus": "Oil / GCC",
+      "impact": "Medium"
+    },
+    {
+      "timing": "Early January 2027",
+      "event": "Potential resumption of high-level diplomatic Ukraine peace talks",
+      "focus": "Global Macro / Geopolitics",
+      "impact": "High"
+    }
+  ],
+  "saudi_gcc_pulse": {
+    "oil_fiscal_signal": "Brent at $87.08/bbl remains comfortably above Saudi fiscal break-even requirements, though persistent regional kinetic risks add an ongoing security risk premium to physical flows.",
+    "sar_liquidity_tone": "USD/SAR trades steadily at 3.7535, maintaining rock-solid peg integrity as SAMA mirrors broader monetary stability amidst shifting global rate expectations.",
+    "tadawul_flow_bias": "The iShares MSCI Saudi ETF (KSA) closed down slightly at $33.36 (-0.33%), mirroring broader global equity cooling while domestic liquidity flows prioritize high-grade sovereign issuance and Vision 2030 project execution.",
+    "strategic_note": "New transport and logistics Saudization mandates set for June 2027 reinforce domestic labor localization goals even as infrastructure security protocols are heightened following recent cross-border attacks."
+  },
+  "grounding_sources": [],
+  "raw_market_quotes": [
+    {
+      "category": "USD",
+      "name": "US Dollar Index (DXY)",
+      "symbol": "DXY",
+      "price": 106.955,
+      "currency": "pts",
+      "change": 0.149,
+      "change_pct": 0.14,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T17:39:36.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "EUR/USD",
+      "symbol": "EUR/USD",
+      "price": 1.0599,
+      "currency": "USD",
+      "change": 0.0001,
+      "change_pct": 0.0094,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T17:38:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "USD/SAR",
+      "symbol": "USD/SAR",
+      "price": 3.7535,
+      "currency": "SAR",
+      "change": 0.0025,
+      "change_pct": 0.07,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T17:39:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price": 7331.44,
+      "currency": "pts",
+      "change": -61.96,
+      "change_pct": -0.84,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T16:31:57.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nasdaq Composite",
+      "symbol": "^IXIC",
+      "price": 24729.819,
+      "currency": "pts",
+      "change": -206.514,
+      "change_pct": -0.83,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T17:15:59.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "price": 10948.63,
+      "currency": "pts",
+      "change": 3.16,
+      "change_pct": 0.03,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T16:35:00.000+0000",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "price": 61060.46,
+      "currency": "pts",
+      "change": 304.65,
+      "change_pct": 0.5,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T15:45:03.000+0900",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Saudi Stocks",
+      "name": "iShares MSCI Saudi ETF",
+      "symbol": "KSA",
+      "price": 33.36,
+      "currency": "USD",
+      "change": -0.11,
+      "change_pct": -0.33,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T16:10:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitcoin (BTC)",
+      "symbol": "BTC-USD",
+      "price": 49574.0,
+      "currency": "USD",
+      "change": null,
+      "change_pct": 3.3154172691512156,
+      "five_day_pct": null,
+      "as_of": "2026-12-30 22:38 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Ethereum (ETH)",
+      "symbol": "ETH-USD",
+      "price": 1583.29,
+      "currency": "USD",
+      "change": null,
+      "change_pct": 3.208465480974136,
+      "five_day_pct": null,
+      "as_of": "2026-12-30 22:38 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Solana (SOL)",
+      "symbol": "SOL-USD",
+      "price": 59.89,
+      "currency": "USD",
+      "change": null,
+      "change_pct": 1.0480880600052596,
+      "five_day_pct": null,
+      "as_of": "2026-12-30 22:38 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Gold",
+      "name": "Gold Futures (COMEX)",
+      "symbol": "GC=F",
+      "price": 3537.0,
+      "currency": "USD/oz",
+      "change": -27.2,
+      "change_pct": -0.76,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T16:59:59.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "Brent Crude",
+      "symbol": "BZ=F",
+      "price": 87.08,
+      "currency": "USD/bbl",
+      "change": -2.29,
+      "change_pct": -2.56,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T20:51:35.000+0100",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "WTI Crude",
+      "symbol": "CL=F",
+      "price": 77.43,
+      "currency": "USD/bbl",
+      "change": -1.5,
+      "change_pct": -1.9,
+      "five_day_pct": null,
+      "as_of": "2026-12-30T16:59:58.000-0500",
+      "provider": "CNBC"
+    }
+  ],
+  "raw_regional_news": [
+    {
+      "title": "Yemen’s Houthis attack Saudi ports, airport and power station",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-30 22:30 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798669800.0
+    },
+    {
+      "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
+      "source": "AP News",
+      "published": "2026-12-30 22:00 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798668000.0
+    },
+    {
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 21:48 UTC",
+      "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "region": "regional",
+      "published_ts": 1798667312.0
+    },
+    {
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 21:02 UTC",
+      "summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "region": "regional",
+      "published_ts": 1798664570.0
+    },
+    {
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 21:00 UTC",
+      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "region": "regional",
+      "published_ts": 1798664410.0
+    },
+    {
+      "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-30 20:56 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798664160.0
+    },
+    {
+      "title": "Duale welcomes Kuwait’s lifting of Ebola travel restrictions",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmY3LVhFVTl5VkZ5d2E3VktXMEFIQkd0Njd1MEdMOE1fYVNydWlCdExGdlpLWFpiRDZ4bnBoc0tmS3hlb3FOckdKamJXRGJvbV9Yd3FvQS1KWm1WSEZsZW9aRjE5aGx3bVpONjYyNmJyVUhFZnlxcFJHeF9udGVETzBPRHZNd04tSW13eGFEM3ZEVkRlSE1Tb1NJOG1mQ1ZtWlFUeE55SGdQMWFWaTFv?oc=5",
+      "source": "Hiiraan Online",
+      "published": "2026-12-30 20:55 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798664146.0
+    },
+    {
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 20:55 UTC",
+      "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "region": "regional",
+      "published_ts": 1798664139.0
+    },
+    {
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 20:41 UTC",
+      "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "region": "regional",
+      "published_ts": 1798663300.0
+    },
+    {
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 20:40 UTC",
+      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "region": "regional",
+      "published_ts": 1798663236.0
+    },
+    {
+      "title": "Greece to enforce social media ban for under-15s from January 1",
+      "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 20:35 UTC",
+      "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "region": "regional",
+      "published_ts": 1798662904.0
+    },
+    {
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 20:26 UTC",
+      "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+      "region": "regional",
+      "published_ts": 1798662375.0
+    },
+    {
+      "title": "Liquidity growth falls to 48.5% in sixth straight monthly decline: Central Bank chief",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaXhKd0NRV2tnTi12Tjk2NWFtME1xRjRzYmgxaDEzZTh1VUZ3a3B1dmhuNmI1V1hxMGhwQTlISl9fTnc3aFEyVlgxS0tkOTRtTm05QmVUR1hDSEJRYlZGaGhrU2E4QVZCYndheHZXdmJBNi15dWx1N2VSYTZsNUw1OGJzT284NHdfLW9yclBZRWFrVFo4MDk3RWpqemN6UEFlRy1sYVBfaHhacFlSZm9JcHBQbkJ4NDV5Z2tmMEF2REhzRzZZTkpGMktlcVBuZXM?oc=5",
+      "source": "PressTV",
+      "published": "2026-12-30 19:26 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798658772.0
+    },
+    {
+      "title": "Netflix Streams Sports Live, so Why a Delay for Saudi Tennis ‘Slam’?",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXVuQWU2SVg0Rml4NUszZWJPWnlEX2RzbzdNc1FjUmJiX200WnlzS1BJSE5feUxvVWJxYUI4dEFtSVFGUmloZThiYk1YVXhoOERyT0pMeGdxOG9la2pNX2RCemcyb3pJRnZhd0xWZWRqV1hyOVVqOVBVVXJ1bUJtMUdEYXhBUmRJbm9NMGQxZ0hXTVFnckNFMFBacExTaGV2SWpQX0h3MTZtb29SdXJnSWJwRFVlZw?oc=5",
+      "source": "Sportico.com",
+      "published": "2026-12-30 19:19 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798658391.0
+    },
+    {
+      "title": "Saudi Arabia | New Saudization requirements for transport and logistics professions effective June 2027",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT1NQMVc0dWxDdU95dEpvRmQ4VTdNUXR6R0wxVkpCTE4xTTVBZkJGNnJGcFZPOEZJZVQ2enQxbURCY3hWZmpBMjNJeGFJU1JXQnpGME4teVZXM1BqVE9lQXhkOXp4N2ZOalZZdXhqQUdmeFhaMi1xeGMxUWtXNnpyV0VBRTVUUHlFWEV5azEtd3UtWVMyTmFEZkpzZlp3MHR1akFucVVhaktuTFFqN2V4WnB6TUYtNkVDYmpzNll6Wk5fN1hVemwwbDJza003eFpnZV9BZFR3?oc=5",
+      "source": "BAL Immigration Law",
+      "published": "2026-12-30 18:02 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798653762.0
+    },
+    {
+      "title": "First national baseline links rising hernia burden in Saudi Arabia to modifiable risk factors and unequal laparoscopic access",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93LVBkYkRFNU9DVTdVMU85MzVEUmlUSWYxZ2tfeGVKV2RuSVllbnNjZDFrdmJXbjV1cGo0eGdyNlFETzBWMkpoY0d2cHd4Q19KMVdwQ3drNmtTc1NB?oc=5",
+      "source": "EurekAlert!",
+      "published": "2026-12-30 17:56 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798653391.0
+    },
+    {
+      "title": "Houthis say they attacked four sites across Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1ZINU1MUmpwX2xoZGF3ekQ0a1ZackNYRm9MdW82eVFSdFk1a2JCWldUR0ktTkJQbS1QYTQ5c2ZpSVZ1cXctQ182d1lob05kTHEtcHhEajRORGZqdVVCV2ZkaU9qdmFDTVhVZzA4NzdBV2pOVlpiUGk2NTNVMUhzVmpWRXhuVmtsbElEUnluUWdES1VsR3dqZHUwNFByMjlpRjUzVXBOcmRpa1kwM0J3V2RZSQ?oc=5",
+      "source": "Middle East Eye",
+      "published": "2026-12-30 17:07 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798650420.0
+    },
+    {
+      "title": "Houthis claim 4 attacks targeting infrastructure in Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVNVbFZWOV9pc21xaHI1b0JHYjlFbUdjR1hCM3dCTjVKQ21STml0cWNrZjhHYTN5b0I3cldNOUFLNk8xV25PeEFOMm53UTVueW5nZ2UzUkNLNUVTLUJNT3dVTlJ1SDRYQXNRQmhjUGdzTXhqd3RONVlPOC1zVU01MmE4NTJxMjBwS1ptcDNCVUhDZC1zYzlMVzhfY09kOTl4THM3Z2JoTkc?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2026-12-30 16:15 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798647326.0
+    },
+    {
+      "title": "Official exchange rates on selected date | Bank of Russia",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YcldQcEpOMEd0OGVlTzFTZnlKM2lYZ1JxQ2FvLUVUMDI2WnQ0bnk2SzlEV01pb2RKNW40WVJTTzNUTTdDeFJmSDFJN3pnZE5tS3QtakRR?oc=5",
+      "source": "Центральный Банк России",
+      "published": "2026-12-30 16:07 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798646834.0
+    },
+    {
+      "title": "Yemen’s Houthis claim to have attacked four sites across Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1JUSTc2b25HU1dBVzNHcmZmaTd5UVE0dXk5dm52bzhNZUJCV3MzeHdGcHVsMDlqNmtzMGtjOHdOel9sTTU4cVpWUDhqMzR5SmdxdktPX3liODRybVk5NGFEcHJfVzF0NVoyYlprNnA5WENkY2EyLTIzRlI1Y2szN21tTWphWWJFbnYxYi1STC1NNEp1aGwtb3F3ejZUTVlvb2NVRUpUb2prVFU0cFhpNHo5OXY?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-30 16:01 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798646481.0
+    },
+    {
+      "title": "UAE Expands Oil Flow Amidst Hormuz Crisis",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZzNUOUZ3eUNhTm5rSmFBMWZuWHhBSlpyaWRMUDNYVTJXMUVmQ0RicVJHdWlEUmlDbzAwT2RBRjRVRTM1RjZiRVZkT05JZ3ZiOXB4Zlp1UGRwZ2h5?oc=5",
+      "source": "Investing News Network",
+      "published": "2026-12-30 15:28 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798644480.0
+    },
+    {
+      "title": "Global LNG Hunt Intensifies as Middle East War Cuts Supply",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDQ1R3BTa1p2N3M3MmIwUGo1RDItNDRHb2htVVFQUU5SeDFaUjN6TUhHdnNxY2g5VUxkdnBLWjFrX09JeXVYdnJWTmJMSUprbFFwdkJTS19YYm51U3lfc3Btejl2Q2ZDX0hqRlBYZVNNMGhMY21tLVBSWnFiRVlzZ0pScjlsaHRYV0hyRXNBV0FqUQ?oc=5",
+      "source": "EnergyNow",
+      "published": "2026-12-30 14:46 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798641962.0
+    },
+    {
+      "title": "Why Saudi Arabia needs Italy. An interview with Arturo Varvelli",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdHFqQ3ZibEhiTjZDTXJBME1TUjB2eUpXcmlVNkRxbDVudW1pUE1ROWpIcXIweV92anZHUEl3WklDYUVFT28wUE1IeFNVR3ROeHdIZkNidmVrY3l1Y3ZtdDZJMEszemdqdEVXR0dsWUhGS2pteTlPVkZXMER2T0JTSzRaYnZ1U3lmTEZoQWZGOVNYbnZt?oc=5",
+      "source": "Decode39",
+      "published": "2026-12-30 14:43 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798641811.0
+    },
+    {
+      "title": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnQ4MnhINWNBaF9jQU1uMDVodXJORUlPZ0Z2dEFvWEszc2ZMcTJ5eUQzOGdLWWdyZWVSVWR1OVBpOGhJMFE3dk8yWVZpTGMyUXoyN29kWVIzNFZDY0pYbmJUcTdYLTJOdzljNnpUWmFnVVRwT0s0UFgzNzI3S0w1cXJ1YlJ4bUxndnVTUWtnNk0wWWotYzhDTGw2R2xkeHNJUVBZdHJaNWhMczBmSVYyd1ZJUXoxS3VYZmxIMl84OVF2ZkE?oc=5",
+      "source": "Arab News",
+      "published": "2026-12-30 14:19 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798640341.0
+    }
+  ],
+  "raw_global_news": [
+    {
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian World",
+      "published": "2026-12-30 22:27 UTC",
+      "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in s…",
+      "region": "global",
+      "published_ts": 1798669675.0
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-30 22:03 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798668180.0
+    },
+    {
+      "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
+      "source": "AP News",
+      "published": "2026-12-30 22:00 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798668000.0
+    },
+    {
+      "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5",
+      "source": "AP News",
+      "published": "2026-12-30 21:19 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798665540.0
+    },
+    {
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGU1R1k3RXJha1pfdnROc1RNUkkwME9QdjZvbWJzVUE4SUlEVFhTNWdtcTJUZWEzdENqTkMtWXlYRWQ1YnVHdHhTNXpHenprUVJHV01sQk1zcWl1ZVFrdHRpVG82MDV1b3JPQ0tLNWRSUTFDVjdkdUJpVFFKbWZIUU5KRlJ6RFhMYUQycFlNakl4dkJBX2c?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-30 21:07 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798664829.0
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30 21:03 UTC",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "region": "global",
+      "published_ts": 1798664607.0
+    },
+    {
+      "title": "Hyundai, Lincoln plunge in car brand rankings as Toyota misses top 10",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzlBRVZKQ3JXanQtelJGQ0cxVzNOU1A4ODl2TzlFVW9hTVQyN20yaGF0SjJoUHJBSVNkTUc0Z1owa0d3VExHYlljTEpDZWhVb3ZRUUUxdHhhNlM2QjVMMS1EOHlIVkRtRTM3a1lOejhfcEktX2xTTnhMYk84NzN4Q2lsbzVhQUsxM2pFSDFBWjlFZnRrSE1lY1hTTktNNlZhRmJXTXdNc3BhY1NKYVVkTjhVMDZpSUJsbENWQ3ZTN1ItMk91?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-30 20:53 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798663980.0
+    },
+    {
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-30 20:50 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798663841.0
+    },
+    {
+      "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-30 20:49 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798663745.0
+    },
+    {
+      "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-30 20:01 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798660901.0
+    },
+    {
+      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "source": "The Guardian World",
+      "published": "2026-12-30 19:58 UTC",
+      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Gu…",
+      "region": "global",
+      "published_ts": 1798660713.0
+    },
+    {
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "source": "The Guardian World",
+      "published": "2026-12-30 19:50 UTC",
+      "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods…",
+      "region": "global",
+      "published_ts": 1798660205.0
+    },
+    {
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-30 19:47 UTC",
+      "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "region": "global",
+      "published_ts": 1798660069.0
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-30 19:43 UTC",
+      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "region": "global",
+      "published_ts": 1798659821.0
+    },
+    {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30 19:17 UTC",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "region": "global",
+      "published_ts": 1798658266.0
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30 18:49 UTC",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "region": "global",
+      "published_ts": 1798656564.0
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-30 18:24 UTC",
+      "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "region": "global",
+      "published_ts": 1798655055.0
+    },
+    {
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30 18:09 UTC",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "region": "global",
+      "published_ts": 1798654162.0
+    },
+    {
+      "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I3M0U0WUlSQjNwNS1iZjVQUzBJdzJDUl9wdFQ3M05xTlQwd2JtS18yV3lqbDFiRmlGbEMwVEc0d0pkb1U3UVp3aWZUNHpvMm15YzhpODNCUjh3a3Bzb0lyMWtIenVodTBZUzN3ZExEbW5pT19tQnVHS0ZPdFh1bnhha0tMU0pBVlY4RGhNUE1RRHBFdXhuLWpyX2Ztdw?oc=5",
+      "source": "Business Insider",
+      "published": "2026-12-30 18:04 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798653840.0
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30 18:02 UTC",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "region": "global",
+      "published_ts": 1798653726.0
+    },
+    {
+      "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+      "link": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-30 18:00 UTC",
+      "summary": "Todd Gordon examines the shift from growth to value stocks and the key factors that could determine whether the trend continues in 2027.",
+      "region": "global",
+      "published_ts": 1798653601.0
+    },
+    {
+      "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
+      "link": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-30 17:51 UTC",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "region": "global",
+      "published_ts": 1798653099.0
+    },
+    {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "source": "CNBC Top News",
+      "published": "2026-12-30 17:39 UTC",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "region": "global",
+      "published_ts": 1798652368.0
+    },
+    {
+      "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGtoN0FqdXdfaFRCRnQ0ZGxIcWgwTFRkZXoyR09mX0gzTl8xU19QaFZRMVZObElidHhFTXhPUkRsMGszS2lXeUVhWUpaZ1d2aFlsUFpIamljUEpJM0ViSklWUGhGVjV0dzB3OWhicnBrU3NzU21aMG81WTZfdW5MNFBTb1RjeVBmRE92anY4ZEU5U2d0NHVfLVlHVEt2UXBBQVJzM3BlOGJ0UUxHazlmLUln0gG3AUFVX3lxTE9lU214RjJtWWdnZ3YtMDFBM1JtOFRzcEFNa3dDOTEtWWpZN1ZkMDc0ZjhHdHZrcGZhZ2t5WVNWMDBwblVjYW1fR2FFUzFBX1gwVl83RTlXZ3NUUnVUd3RCTk9lMFZxaERzVmZlVDhUSXF3NlV6MldHUExrdHhqb2h0b0xQUDEzX0xPNlAxNTh1N201ZHdxaUtlNkpEcjFhV0dSM19DUXNpMTJqOXJ1RDIyMHRZWlNROA?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-30 17:23 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798651434.0
+    }
+  ],
+  "ar": {
+    "edition": "النشرة الصباحية",
+    "executive_summary": "تراجع خام برنت إلى 87.08 دولاراً للبرميل وسط ارتفاع مخزونات الخام الأمريكية واستمرار التدقيق في حركة المرور الإقليمية، بينما قفزت مستويات المخاطر إثر تقارير عن هجمات الحوثيين التي استهدفت موانئ ومطارات ومحطات طاقة سعودية. وعالمياً، استوعبت الأسواق محضر اجتماع الفيدرالي الأمريكي لشهر ديسمبر والذي اتسم بالنبرة الصقورية، مشيراً إلى مخاوف متصاعدة بشأن التضخم واحتمال إقرار زيادات إضافية في أسعار الفائدة، إلى جانب الاحتكاكات الجيوسياسية المستمرة المحيطة بالضربات الأمريكية على كوبا.",
+    "risk_radar": {
+      "overall_score": 62,
+      "regime_label": "توترات جيوسياسية وبيئة كلية حذرة",
+      "summary": "الأحداث الأمنية الإقليمية المرتفعة تزامناً مع إشارات البنوك المركزية العالمية المتشددة تبقي الموقف الاستثماري دفاعياً مع اقتراب نهاية العام.",
+      "dimensions": [
+        {
+          "label": "استقرار السعودية ودول مجلس التعاون",
+          "score": 45,
+          "status": "Elevated",
+          "rationale": "الاستهداف المباشر للحوثيين بنية الطاقة والنقل التحتية في السعودية يعزز اليقظة الأمنية التكتيكية في مختلف أنحاء المملكة."
+        },
+        {
+          "label": "جيوسياسات الشرق الأوسط",
+          "score": 75,
+          "status": "High",
+          "rationale": "تصاعد تهديدات المقذوفات عابرة الحدود والطائرات المسيرة يفاقم المخاطر الأمنية البحرية القائمة في مضيق هرمز وشمال لبنان."
+        },
+        {
+          "label": "الاقتصاد الكلي العالمي وأسعار الفائدة",
+          "score": 62,
+          "status": "Elevated",
+          "rationale": "يظهر محضر اجتماع الفيدرالي لشهر ديسمبر توجهاً قوياً نحو مواصلة رفع أسعار الفائدة والمخاوف المستمرة بشأن التضخم."
+        },
+        {
+          "label": "تقلبات الطاقة والسلع",
+          "score": 66,
+          "status": "Elevated",
+          "rationale": "خام برنت عند 87.08 دولاراً للبرميل وخام غرب تكساس الوسيط عند 77.43 دولاراً للبرميل يعكسان صراعاً بين هشاشة إمدادات الشرق الأوسط وزيادة مخزونات الخام الأمريكية."
+        }
+      ]
+    },
+    "saudi_gcc_pulse": {
+      "oil_fiscal_signal": "خام برنت عند 87.08 دولاراً للبرميل لا يزال أعلى بكثير من متطلبات التعادل المالي في الميزانية السعودية، رغم أن المخاطر الحركية الإقليمية المستمرة تضيف علاوة مخاطر أمنية متواصلة على التدفقات الفعلية.",
+      "sar_liquidity_tone": "يتداول زوج الدولار/الريال السعودي بشكل مستقر عند 3.7535، محفاظاً على صلابة وسلامة الربط النقدي بينما يعكس البنك المركزي السعودي (ساما) الاستقرار النقدي الأوسع وسط توقعات أسعار الفائدة العالمية المتغيرة.",
+      "tadawul_flow_bias": "أغلق صندوق إي إشيرز إم إس سي آي السعودية (KSA) منخفضاً بشكل طفيف عند 33.36 دولاراً (-0.33%)، مما يعكس حالة التبريد الأوسع في الأسهم العالمية، في حين تمنح تدفقات السيولة المحلية الأولوية للإصدارات السيادية عالية الجودة وتنفيد مشاريع رؤية السعودية 2030.",
+      "strategic_note": "توجه توطين قطاع النقل والخدمات اللوجستية الجديد المقرر في يونيو 2027 يعزز أهداف توطين العمالة المحلية، حتى مع رفع مستوى بروتوكولات أمن البنية التحتية في أعقاب الهجمات عابرة الحدود الأخيرة."
+    },
+    "what_changed": [
+      "شنت عناصر حوثية هجمات منسقة استهدفت مواقع سعودية متعددة شملت موانئ ومطاراً ومحطة كهرباء.",
+      "كشف محضر اجتماع الاحتياطي الفيدرالي لشهر ديسمبر عن نزعات صقورية غير متوقعة مع انفتاح المسؤولين على زيادات إضافية في أسعار الفائدة بسبب التضخم المستمر.",
+      "شهدت الأسهم العالمية تراجعاً لليوم الثالث على التوالي في تداولات نهاية العام، حيث انخفض مؤشر إس آند بي 500 إلى 7,331.44 نقطة."
+    ],
+    "urgent_alerts": [
+      {
+        "rank": 1,
+        "urgency": "CRITICAL",
+        "headline": "الحوثيون في اليمن يشنون هجمات منسقة تستهدف موانئ ومطاراً ومحطة طاقة في السعودية",
+        "summary": "أعلنت قوات الحوثي اليمنية مسؤوليتها عن هجمات متعددة استهدفت مواقع بنية تحتية حيوية في مختلف أنحاء المملكة العربية السعودية، بما في ذلك موانئ ومطار ومحطة توليد كهرباء. وقد استجابت الدفاعات الجوية الإقليمية والقوات الأمنية لتحييد التهديدات القادمة.",
+        "impact": "يؤدي بشكل مباشر إلى رفع علاوات المخاطر الأمنية للبنية التحتية للطاقة وممرات النقل البحري في دول مجلس التعاون الخليجي.",
+        "source_name": "The Guardian",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+      },
+      {
+        "rank": 2,
+        "urgency": "HIGH",
+        "headline": "محضر اجتماع الاحتياطي الفيدرالي لشهر ديسمبر يشير إلى ميل قوي نحو المزيد من رفع الفائدة",
+        "summary": "أظهر محضر اجتماع الفيدرالي الذي عُقد يومي 8 و9 ديسمبر وصدر اليوم قلق صانعي السياسات البالغ حيال التضخم اللزج، مع انفتاح العديد من المسؤولين على زيادات إضافية في أسعار الفائدة أو تحركات هجومية في عام 2027. وقد تفاعلت الأسواق بحذر متجدد مع تراجع الأسهم.",
+        "impact": "يعزز قوة الدولار الأمريكي (مؤشر الدولار عند 106.95) ويشكل ضغطاً على تقييمات أسهم النمو العالمية وسيولة الأسواق الناشئة.",
+        "source_name": "Reuters",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+      },
+      {
+        "rank": 3,
+        "urgency": "HIGH",
+        "headline": "بدء سريان هدنة روسية-أوكرانية ثانية مدتها 48 ساعة وسط قصف عنيف يسبقها",
+        "summary": "دخل اتفاق وقف إطلاق النار بمناسبة رأس السنة بين روسيا وأوكرانيا حيز التنفيذ في أعقاب وابل مكثف من الصواريخ التي ضربت كييف ومدناً أوكرانية أخرى. وأشارت مصادر الكرملين إلى أنه يمكن دراسة محادثات سلام شاملة خلال شهر يناير.",
+        "impact": "يصوغ معنويات قطاع الطاقة الأوروبي ومشاعر المخاطر الكلية مع إطلالة الربع الأول من عام 2027.",
+        "source_name": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "rank": 4,
+        "urgency": "ELEVATED",
+        "headline": "أسعار النفط تتراجع مع تعويض ارتفاع المخزونات الأمريكية لمخاطر إمدادات الشرق الأوسط",
+        "summary": "انخفض خام برنت إلى 87.08 دولاراً للبرميل (-2.56%) وتراجع خام غرب تكساس الوسيط إلى 77.43 دولاراً للبرميل (-1.90%) في ظل طغيان بناء المخزونات الأمريكية الأولية على اضطرابات إمدادات الشرق الأوسط المستمرة وقلق المرور في مضيق هرمز.",
+        "impact": "يؤثر بشكل مباشر على تخطيط الإيرادات المالية على المدى القريب لمنتجي أوبك+ مع خفض ضغوط تكاليف الطاقة الأوسع نطاقاً.",
+        "source_name": "Wall Street Journal",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5"
+      },
+      {
+        "rank": 5,
+        "urgency": "ELEVATED",
+        "headline": "وزير الخارجية الكوبي يدين مبادرة \"درع الأمريكتين\" الأمريكية مع تعمق العزلة الدبلوماسية",
+        "summary": "تستمر التداعيات الدبلوماسية على خلفية الضربات العسكرية الأمريكية التي استهدفت قاعدة عسكرية كوبية، حيث انتقدت هافانا اجتماعات واشنطن الدبلوماسية الإقليمية ووصفاتها بالتعاملية والقسرية. وما زال أعضاء مجلس الأمن الدولي منقسمين بشدة.",
+        "impact": "يسلط الضوء على التشرذم النصف كروي المتصاعد ويخلق اعتبارات امتثال ثانوية للشركات متعددة الجنسيات.",
+        "source_name": "The Guardian World",
+        "source_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+      }
+    ],
+    "regional_article": {
+      "section_label": "المقال 1 · المملكة العربية السعودية ودول مجلس التعاون الخليجي والشرق الأوسط",
+      "headline": "تشديد اليقظة الأمنية في عموم المملكة في أعقاب هجمات البنية التحتية الحوثية المنسقة",
+      "subheadline": "التصعيدات الحركية في اليمن تتقاطع مع اضطرابات العبور الإقليمية، مما يختبر الهيكل الدفاعي الخليجي ومرونة سلاسل الإمداد.",
+      "paragraphs": [
+        "واجهت المنشآت الاستراتيجية في المملكة العربية السعودية عملاً عدائياً منسقاً يوم الثلاثاء حيث أعلنت قوات الحوثي مسؤوليتها عن ضربات بطائرات مسيرة وصواريخ استهدفت أربعة مواقع رئيسية، شملت موانئ ومطاراً ومحطة رئيسية لتوليد الكهرباء. وتم تفعيل الدفاعات الجوية للمملكة وفرق الاستجابة للطوارئ فوراً، مما يؤكد التهديدات الحركية المستمرة القادمة من الحدود الجنوبية على الرغم من الانخراط الدبلوماسي المستمر وجهود خفض التصعيد الإقليمي.",
+        "عبر النطاق الأوسع لدول مجلس التعاون الخليجي، تبقى ممرات الطاقة والمراكز اللوجستية في حالة تأهب قصوى. وتواصل دولة الإمارات العربية المتحدة والدول المجاورة إدارة تدفقات التصدير البديلة وتعزيز الأمن البحري حول مضيق هرمز ومضيق باب المندب. وفي غضون ذلك، تمضي الإصلاحات الاقتصادية المحلية قدماً، مع جدولة متطلبات توطين النقل والخدمات اللوجستية الجديدة لشهر يونيو 2027، مما يبرز التزام الرياض الراسخ بتحول القوى العاملة وفق رؤية 2030 حتى وسط الرياح المعاكسة الجيوسياسية الخارجية.",
+        "تستمر بؤر التوتر الأوسع في الشرق الأوسط - بما في ذلك الضربات الإسرائيلية في شمال لبنان ومحادثات اندماج الفصائل الإقليمية المتعثرة في العراق - في توليد تداعيات جانبية معقدة. وبالنسبة للرياض، يظل الحفاظ على وضعية ردع قوية مع دفع عجلة التنويع الاقتصادي الاستراتيجي أمراً بالغ الأهمية بينما تختبر المخاطر الجيوسياسية لن نهاية العام مرونة الأسواق المالية الخليجية."
+      ],
+      "key_points": [
+        "جماعات الحوثي تتبنى هجمات منسقة على موانئ ومطار ومحطة طاقة سعودية.",
+        "ربط الدولار بالريال السعودي في المملكة يظل راسخاً وصلباً عند 3.7535 جنباً إلى جنب مع الاستقرار القوي للسياسة النقدية.",
+        "متطلبات توطين الخدمات اللوجستية الجديدة والمقررة في يونيو 2027 تؤكد الإصلاحات الهيكلية العميقة للعمالة."
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
+        },
+        {
+          "name": "BAL Immigration Law",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT1NQMVc0dWxDdU95dEpvRmQ4VTdNUXR6R0wxVkpCTE4xTTVBZkJGNnJGcFZPOEZJZVQ2enQxbURCY3hWZmpBMjNJeGFJU1JXQnpGME4teVZXM1BqVE9lQXhkOXp4N2ZOalZZdXhqQUdmeFhaMi1xeGMxUWtXNnpyV0VBRTVUUHlFWEV5azEtd3UtWVMyTmFEZkpzZlp3MHR1akFucVVhaktuTFFqN2V4WnB6TUYtNkVDYmpzNll6Wk5fN1hVemwwbDJza003eFpnZV9BZFR3?oc=5"
+        }
+      ]
+    },
+    "global_article": {
+      "section_label": "المقال 2 · السياسة العالمية والاقتصاد الكلي",
+      "headline": "الأسواق العالمية تتعثر نحو نهاية العام مع اصطدام محضر الفيدرالي المتشدد بالاحتكاكات الجيوسياسية",
+      "subheadline": "وول ستريت تمدد خسائرها مع كشف محاضر اجتماع اللجنة الفيدرالية للسوق المفتوحة لشهر ديسمبر عن إصرار غير متوقع بين صانعي السياسات فيما يتعلق بزيادات الفائدة المستقبلية.",
+      "paragraphs": [
+        "شهدت الأسواق المالية العالمية ضغوطاً هبوطية إضافية في اللحظات الأخيرة من عام 2026، حيث انخفضت الأسهم الأمريكية للجلسة الثالثة على التوالي. وقد تراجعت معنويات المستثمرين بسبب صدور محضر اجتماع مجلس الاحتياطي الفيدرالي لشهر ديسمبر، والذي كشف عن ميل واضح نحو التشدد ومخاوف متزايدة بشأن الضغوط التضخمية المستمرة. وينقسم متداولو أسواق التوقعات بشكل متزايد حول مسار أسعار الفائدة لعام 2027، حيث يقوم المشاركون بتسعير احتمالات متساوية لتعديلات بواقع 25 أو 50 أو 75 نقطة أساس العام المقبل.",
+        "تستمر التوترات الجيوسياسية في إلقاء ظلال قاتمة على محفظة الأصول المتعددة. فقد احتدمت التداعيات الدبلوماسية المحيطة بالضربات العسكرية الأمريكية على كوبا، حيث أدان المسؤولون الكوبيون اجتماعات التحالف الإقليمي لواشنطن. وفي الوقت نفسه، وفي أوروبا الشرقية، دخلت هدنة ثانية لمدة 48 ساعة بمناسبة رأس السنة بين روسيا وأوكرانيا حيز التنفيذ في أعقاب قصف صاروخي مكثف على كييف، مما أبقى أسواق الطاقة الأوروبية شديدة الحساسية تجاه أي صدمات محتملة في الإمدادات.",
+        "عكست أسواق السلع الأساسية هذا التقاطع المعقد للاقتصاد الكلي. وتراجعت العقود الآجلة للذهب في بورصة كوميكس بنسبة 0.76% إلى 3,537.00 دولاراً للأوقية بينما حافظ مؤشر الدولار الأمريكي على استقراره قرب 106.95 نقطة. وفي الوقت ذاته، سجلت بيتكوين وإيثريوم تعافياً طفيفاً فوق مستويات 49,500 دولار و1,583 دولاراً على التوالي، مما يبرز مرونتهما حتى مع مواجهة المؤشرات الرئيسية للأسهم التقليدية وقطاعات النمو لعمليات ضغط التقييمات."
+      ],
+      "key_points": [
+        "محضر اجتماع الفيدرالي لشهر ديسمبر يشير إلى دعم قوي لاحتمال فرض زيادات إضافية في الفائدة بسبب التضخم اللزج.",
+        "أسهم وول ستريت تهبط لليوم الثالث على التوالي، مما يجر المؤشرات العالمية الكبرى نحو الانخفاض.",
+        "بدء سريان هدنة رأس السنة بين روسيا وأوكرانيا لمدة 48 ساعة وسط ضربات عنيفة تسبق العطلة."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGU1R1k3RXJha1pfdnROc1RNUkkwME9QdjZvbWJzVUE4SUlEVFhTNWdtcTJUZWEzdENqTkMtWXlYRWQ1YnVHdHhTNXpHenprUVJHV01sQk1zcWl1ZVFrdHRpVG82MDV1b3JPQ0tLNWRSUTFDVjdkdUJpVFFKbWZIUU5KRlJ6RFhMYUQycFlNakl4dkJBX2c?oc=5"
+        }
+      ]
+    },
+    "market_outlook": [
+      {
+        "asset_class": "USD",
+        "benchmark": "مؤشر الدولار عند 106.95 نقطة (+0.14%) | اليورو/الدولار 1.0599 | الدولار/الريال 3.7535",
+        "main_driver": "محضر اجتماع الفيدرالي المتشدد الذي يشدد على مخاطر التضخم المستمرة واحتمال إجراء زيادات إضافية في أسعار الفائدة.",
+        "direction": "Bullish",
+        "watch_next": "طلبات إعانة البطالة الأولية في الولايات المتحدة ومؤشرات العمالة القادمة.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "مقاومة مؤشر الدولار: 107.20؛ الدعم: 106.50"
+      },
+      {
+        "asset_class": "Global Stocks",
+        "benchmark": "إس آند بي 500: 7,331.44 نقطة (-0.84%) | ناسداك: 24,729.82 نقطة (-0.83%)",
+        "main_driver": "عمليات جني الأرباح في نهاية العام، والدوران الخارجي من أسهم النمو، وإعادة تسعير أسعار الفائدة المرتفعة لفترة أطول من الفيدرالي.",
+        "direction": "Bearish",
+        "watch_next": "حجم التداولات الضعيف بسبب العطلات وتدفقات التموضع لشهر يناير.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم إس آند بي 500: 7,300 نقطة؛ المقاومة: 7,420 نقطة"
+      },
+      {
+        "asset_class": "Saudi Stocks (Tadawul)",
+        "benchmark": "صندوق إي إشيرز إم إس سي آي السعودية (KSA): 33.36 دولاراً (-0.33%)",
+        "main_driver": "معنويات المخاطر العالمية الهادئة التي تقابلها أساسيات اقتصادية محلية قوية وزخم رؤية 2030.",
+        "direction": "Neutral",
+        "watch_next": "الإفصاحات الشركاتية في تداول والإعلانات المقبلة للإنفاق الرأسمالي للربع الأول.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم صندوق KSA: 33.10 دولاراً؛ المقاومة: 33.80 دولاراً"
+      },
+      {
+        "asset_class": "Crypto",
+        "benchmark": "بتكوين/دولار: 49,574.00 دولاراً (+3.32%) | إيثريوم/دولار: 1,583.29 دولاراً (+3.21%)",
+        "main_driver": "ارتداد مضاربي في نهاية العام وتغطية المراكز القصيرة بعد تقلبات العطلات الأخيرة.",
+        "direction": "Bullish",
+        "watch_next": "مقاييس الرافعة المالية للمشتقات وتحولات سيولة البورصات.",
+        "conviction": "Low",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم البتكوين: 48,000 دولار؛ المقاومة: 50,500 دولار"
+      },
+      {
+        "asset_class": "Gold",
+        "benchmark": "عقود الذهب الآجلة (COMEX): 3,537.00 دولاراً للأوقية (-0.76%)",
+        "main_driver": "دولار أمريكي أقوى وعوائد خزانة مرتفعة في أعقاب اتصالات الفيدرالي المتشددة.",
+        "direction": "Bearish",
+        "watch_next": "تحركات العائد الحقيقي وتدفق العناوين الجيوسياسية.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "الدعم: 3,510 دولارات للأوقية؛ المقاومة: 3,570 دولاراً للأوقية"
+      },
+      {
+        "asset_class": "Oil",
+        "benchmark": "برنت: 87.08 دولاراً للبرميل (-2.56%) | غرب تكساس الوسيط: 77.43 دولاراً للبرميل (-1.90%)",
+        "main_driver": "ارتفاع بناء مخزونات الخام الأمريكية الذي يعوض المخاطر الأمنية الحركية في الشرق الأوسط.",
+        "direction": "Neutral",
+        "watch_next": "تقارير مخزونات معهد البترول الأمريكي وإدارة معلومات الطاقة وتحديثات أمن العبور في مضيق هرمز.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم برنت: 85.50 دولاراً؛ المقاومة: 88.80 دولاراً"
+      }
+    ],
+    "upcoming_catalysts": [
+      {
+        "timing": "خلال 24 ساعة القادمة",
+        "event": "إغلاقات أسواق العطلات العالمية عشية رأس السنة الميلادية وظروف التداول منخفضة السيولة في العطلات",
+        "focus": "الأسهم العالمية / العملات الأجنبية",
+        "impact": "High"
+      },
+      {
+        "timing": "هذا الأسبوع",
+        "event": "انتهاء الهدنة الروسية-الأوكرانية بمناسبة رأس السنة لمدة 48 ساعة (مساء 1 يناير)",
+        "focus": "الطاقة / الأسواق الأوروبية",
+        "impact": "High"
+      },
+      {
+        "timing": "الجلسة القادمة",
+        "event": "صدور بيانات مخزونات النفط الخام الأسبوعية الصادرة عن معهد البترول الأمريكي وإدارة معلومات الطاقة",
+        "focus": "النفط / دول مجلس التعاون الخليجي",
+        "impact": "Medium"
+      },
+      {
+        "timing": "أوائل يناير 2027",
+        "event": "الاستئناف المحتمل لمحادثات السلام الدبلوماسية رفيعة المستوى بشأن أوكرانيا",
+        "focus": "الاقتصاد الكلي العالمي / الجيوسياسات",
+        "impact": "High"
+      }
+    ],
+    "analyst_takeaways": [
+      {
+        "title": "انفصال مخاطر الطاقة الفعلية عن تسعير النفط الورقي",
+        "analysis": "في حين أن الهجمات الحركية على البنية التحتية السعودية وتوترات عبور هرمز المستمرة تعني ضعف إمدادات شديد، فإن أسواق النفط الورقية تهيمن عليها حالياً بناء المخزونات الأمريكية والتموضع الكلي لنهاية العام، مما يخلق انفصالاً مؤقتاً بين علاوات المخاطر الفعلية وتسعير العقود الآجلة.",
+        "hidden_risk": "التصعيد المفاجئ في اضطرابات الشحن أو الموانئ قد يطلق شرارة ضغط بيعي عكسي عنيف في برنت إذا وجد المتداولون الخوارزميون أنفسهم غير محوطين بشكل كافٍ."
+      },
+      {
+        "title": "تشدد الفيدرالي مقابل مرونة ديون الأسواق الناشئة",
+        "analysis": "يُظهر محضر اجتماع اللجنة الفيدرالية للسوق المفتوحة لشهر ديسمبر أن السياسة النقدية الأمريكية ستظل تقييدية لفترة أطول مما توقعه الإجماع سابقاً. وتظل اقتصاديات دول مجلس التعاون الخليجي بمعزل بفضل الميزانيات العمومية السيادية القوية والربط الثابت للعملات، لكن الأسواق الناشئة الهامشية تواجه ضغوط خدمة ديون متجددة.",
+        "hidden_risk": "العوائد الأمريكية المرتفعة والمستمرة قد تسرع من هروب رؤوس الأموال من أسهم النمو العالمية إلى الدخل الثابت، مما يضغط على التقييمات بصورة أكبر مما تتوقعه النماذج القياسية."
+      }
+    ]
+  }
+}
