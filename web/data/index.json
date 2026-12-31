@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "31 Dec 2026, 15:51 AST",
-  "updated_at_utc": "2026-12-31 12:51 UTC",
-  "total_editions": 44,
+  "updated_at_riyadh": "01 Jan 2027, 01:27 AST",
+  "updated_at_utc": "2026-12-31 22:27 UTC",
+  "total_editions": 45,
   "editions": [
+    {
+      "edition_id": "2026-12-31-2227-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "01 Jan 2027, 01:27 AST",
+      "generated_at_utc": "2026-12-31 22:27 UTC",
+      "executive_summary": "Brent crude climbed past $90/bbl and gold breached $3,588/oz as U.S. consideration of fresh military strikes against Iran and intensifying Houthi threats against regional maritime choke points and infrastructure heightened geopolitical stress. Global equities finished 2026 on a defensive note, with the S&P 500 slipping 0.90% to wrap up the year under macro and trade friction.",
+      "top_headline": "Oil Surges Past $90 as U.S. Weighs Fresh Strikes on Iran and Houthi Threats Mount",
+      "risk_score": 64,
+      "regime_label": "Geopolitical Stress & Risk-Off",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 2,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-31-2227-morning.json"
+    },
     {
       "edition_id": "2026-12-31-1251-midday",
       "edition": "Midday Edition",
