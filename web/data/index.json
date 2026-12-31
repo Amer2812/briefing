@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "31 Dec 2026, 01:39 AST",
-  "updated_at_utc": "2026-12-30 22:39 UTC",
-  "total_editions": 43,
+  "updated_at_riyadh": "31 Dec 2026, 15:51 AST",
+  "updated_at_utc": "2026-12-31 12:51 UTC",
+  "total_editions": 44,
   "editions": [
+    {
+      "edition_id": "2026-12-31-1251-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "31 Dec 2026, 15:51 AST",
+      "generated_at_utc": "2026-12-31 12:51 UTC",
+      "executive_summary": "Brent crude surged past $89/bbl following reports that the U.S. is weighing major new military strikes against Iran, compounding regional security risks after Houthi missile provocations targeting Riyadh. Global equities face late-year profit-taking while commodities rally sharply on heightened geopolitical stress and dollar resilience.",
+      "top_headline": "Oil Prices Surge 6% as U.S. Reportedly Weighs Major New Strikes on Iran",
+      "risk_score": 64,
+      "regime_label": "Geopolitical Stress & Oil Surge",
+      "critical_alerts": 1,
+      "bullish_markets": 4,
+      "bearish_markets": 1,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2026-12-31-1251-midday.json"
+    },
     {
       "edition_id": "2026-12-30-2239-morning",
       "edition": "Morning Edition",
