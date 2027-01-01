@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "01 Jan 2027, 16:23 AST",
-  "updated_at_utc": "2027-01-01 13:23 UTC",
-  "total_editions": 46,
+  "updated_at_riyadh": "02 Jan 2027, 01:31 AST",
+  "updated_at_utc": "2027-01-01 22:31 UTC",
+  "total_editions": 47,
   "editions": [
+    {
+      "edition_id": "2027-01-01-2231-morning",
+      "edition": "Morning Edition",
+      "generated_at_riyadh": "02 Jan 2027, 01:31 AST",
+      "generated_at_utc": "2027-01-01 22:31 UTC",
+      "executive_summary": "Brent crude holds firm at $90.15/bbl alongside gold at $3,588.90/oz as Middle East security frictions and U.S.-Iran posturing sustain robust geopolitical risk premiums entering 2027. Saudi Arabia has approved an ambitious $67 billion borrowing plan for 2027 to navigate economic pressures while advancing strategic domestic transformation. Meanwhile, global risk assets remain defensive amid tightening regional mandates and geopolitical escalation.",
+      "top_headline": "UK Withdraws Embassy Staff From Iran Amid U.S. Strike Deliberations",
+      "risk_score": 62,
+      "regime_label": "Geopolitical Stress & Defensive Macro",
+      "critical_alerts": 1,
+      "bullish_markets": 3,
+      "bearish_markets": 2,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2027-01-01-2231-morning.json"
+    },
     {
       "edition_id": "2027-01-01-1323-midday",
       "edition": "Midday Edition",
