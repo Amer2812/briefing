@@ -1,8 +1,23 @@
 {
-  "updated_at_riyadh": "02 Jan 2027, 01:31 AST",
-  "updated_at_utc": "2027-01-01 22:31 UTC",
-  "total_editions": 47,
+  "updated_at_riyadh": "02 Jan 2027, 14:56 AST",
+  "updated_at_utc": "2027-01-02 11:56 UTC",
+  "total_editions": 48,
   "editions": [
+    {
+      "edition_id": "2027-01-02-1156-midday",
+      "edition": "Midday Edition",
+      "generated_at_riyadh": "02 Jan 2027, 14:56 AST",
+      "generated_at_utc": "2027-01-02 11:56 UTC",
+      "executive_summary": "Intensifying U.S.-Israeli military strikes against Iran have triggered direct regional retaliation, including reported drone and missile impacts near diplomatic missions in Riyadh and regional aviation disruptions, pushing Brent crude toward $90.33/bbl and safe-haven gold to $3,588.90/oz. Global risk assets remain deeply defensive with equities sliding and cryptocurrencies experiencing sharp liquidations amid escalating Middle East friction.",
+      "top_headline": "US Embassy in Riyadh Hit by Iranian Strikes, Sparking Regional Security Emergency",
+      "risk_score": 74,
+      "regime_label": "Geopolitical Stress Risk-Off",
+      "critical_alerts": 2,
+      "bullish_markets": 3,
+      "bearish_markets": 2,
+      "provider_used": "Gemini gemini-3.5-flash-lite",
+      "path": "history/2027-01-02-1156-midday.json"
+    },
     {
       "edition_id": "2027-01-01-2231-morning",
       "edition": "Morning Edition",

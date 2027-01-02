@@ -1,0 +1,1107 @@
+{
+  "edition": "Midday Edition",
+  "generated_at_riyadh": "02 Jan 2027, 14:56 AST",
+  "generated_at_utc": "2027-01-02 11:56 UTC",
+  "executive_summary": "Intensifying U.S.-Israeli military strikes against Iran have triggered direct regional retaliation, including reported drone and missile impacts near diplomatic missions in Riyadh and regional aviation disruptions, pushing Brent crude toward $90.33/bbl and safe-haven gold to $3,588.90/oz. Global risk assets remain deeply defensive with equities sliding and cryptocurrencies experiencing sharp liquidations amid escalating Middle East friction.",
+  "urgent_alerts": [
+    {
+      "rank": 1,
+      "urgency": "CRITICAL",
+      "headline": "US Embassy in Riyadh Hit by Iranian Strikes, Sparking Regional Security Emergency",
+      "summary": "Reports indicate that the U.S. Embassy in Riyadh was struck by missiles or drones during retaliatory Iranian attacks, causing a fire but no immediate casualties. Similar security incidents were reported at diplomatic missions in Iraq as the U.S.-Iran conflict widens.",
+      "impact": "Directly tests GCC capital security frameworks and elevates threat levels across the entire Arabian Peninsula.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "urgency": "CRITICAL",
+      "headline": "U.S. and Israel Launch Major New Airstrikes on Iran as Tehran Vows Unprecedented Retaliation",
+      "summary": "President Trump confirmed that the U.S. has executed heavy airstrikes—reportedly including heavy non-nuclear munitions—against Iranian infrastructure. Tehran's top security officials have vowed a severe and uncompromising response.",
+      "impact": "Drives a major flight to safety, boosts safe-haven assets, and elevates geopolitical risk premiums globally.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss"
+    },
+    {
+      "rank": 3,
+      "urgency": "HIGH",
+      "headline": "Regional Air Travel and Logistics Disrupted Across the Middle East Following Strikes",
+      "summary": "Airlines across the Gulf have delayed, diverted, or cancelled flights as airspace security tightens following the latest U.S.-Iran military escalation. Passengers face severe disruptions with flights rerouted to alternate hubs like Muscat.",
+      "impact": "Disrupts regional business travel, tourism, and logistics corridors vital to GCC economic integration.",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+    },
+    {
+      "rank": 4,
+      "urgency": "HIGH",
+      "headline": "IRGC Claims Target on U.S. Fifth Fleet in Bahrain Amid Wider Regional Salvo",
+      "summary": "The Iranian Revolutionary Guard Corps claimed responsibility for targeting regional assets, including strikes impacting locations in Dubai and Bahrain. Regional governments have issued urgent travel warnings and heightened defensive postures.",
+      "impact": "Increases maritime shipping risks in the Arabian Gulf and Strait of Hormuz, threatening key energy transit lanes.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWwwUFpCVnFLZW9VZkstc09pM1RONzNabUttRjMzLXgtWFk3XzMzRzlFQm51bk1QYmswZnhCRUJ2SEVCclcxbXB5YVY4UFoxYU40ZGxFeTk1UmhqNml2UTdCMklvMldGZlExME5VREVOSmpwN1FLaWZ1Ti1QRGJrd05zaW1oMWFVM1hFTmNVTmR2VWtVbUplX0tmMWpkY2ZEMTFKeTJyaU10SURXRExLM3V0VGdoc1dBcElqdUpVcEVFONIBxAFBVV95cUxPTlJoeEg3ekl0MC1Mam5yakZhU08tRFpUemJjQTJEZ3kzNnZDSHhPMzJ4d0UzQjI4RmJYa0UxOFlJRVlKMXpzenBjc0djc2Y4M1BLNFRuUkNNMXhtQnpJMGFLa3dNajc1LUMyXzZXSUFpUXZKU254c0xiX2MzYTR5bHVnVk52S2VoOW5laHhuSzZSU3EwREJRV1ZxWWw4enpJUml4ZnVmRFpzSGJLWndfcjB5S0VRVVVuR1poOFRHeEVaMXRM?oc=5"
+    },
+    {
+      "rank": 5,
+      "urgency": "ELEVATED",
+      "headline": "EU and Global Powers Urge Maximum Restraint Amid Fears of Uncontrolled Escalation",
+      "summary": "European Union officials, alongside China and other international actors, have expressed grave concern that the Middle East escalation threatens global stability and peace, urging an immediate return to diplomatic channels.",
+      "impact": "Highlights international diplomatic friction and multilateral pressure on Washington and Tehran to contain hostilities.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXZHcUxZNHBHTUN6cG9xTk1OMDlOMmducGhSSE8yclNpaUtyN1R0b1lwaUFIUV9NbEtVUkJsUVdDQkJ3Z1J1enZMNFlPMXN5QXc0REtzdXhPNmFqaDhBV3hNcGpTYnM2X0ZwSkYxdGpoVVN0ajllMG5jS01qSF8ySi1iN2RNZUJNc3l5UVJ6UHdhM2h6djdJQll2SGhneXBQMkZIcUJZQkliblRFYnBGclFWZzR1NUU2MW12ek5vTWlpdDBHZ1J1R2ZR?oc=5"
+    }
+  ],
+  "regional_article": {
+    "section_label": "ARTICLE 1 · SAUDI ARABIA, GCC & MIDDLE EAST",
+    "headline": "Geopolitical Shockwaves Hit Riyadh and the Gulf as U.S.-Iran Conflict Enters Dangerous New Phase",
+    "subheadline": "Direct military escalations and strikes near diplomatic missions in Riyadh test regional security resilience while propelling oil prices higher.",
+    "paragraphs": [
+      "The security landscape across the Gulf shifted dramatically following renewed U.S. and Israeli airstrikes on Iran and subsequent retaliatory actions. Reports confirming missile and drone impacts near the U.S. Embassy in Riyadh highlight the immediate spillover risks facing Saudi Arabia's capital. Despite these heightened tensions, Saudi authorities have moved swiftly to secure critical infrastructure and maintain institutional stability, demonstrating the resilience of the Kingdom's national security apparatus as it pursues its Vision 2030 developmental milestones.",
+      "Across the broader GCC, economic and logistical shockwaves are reverberating. Major Gulf hubs like Dubai and Bahrain have experienced security alerts and flight suspensions, prompting regional carriers to divert routes and shelter assets. Concurrently, the spike in Brent crude to $90.33/bbl provides an unexpected fiscal windfall for GCC hydrocarbon exporters, though monetary authorities remain vigilant against potential imported inflation and capital volatility.",
+      "Wider Middle East dynamics—including Lebanon’s efforts to insulate itself from wider conflict and European diplomatic appeals for maximum restraint—underscores the fragile equilibrium in the region. For Riyadh and its GCC partners, the imperative is balancing robust defense and strategic deterrence with active diplomatic engagement to prevent a wider conflagration that could disrupt vital trade and energy corridors."
+    ],
+    "key_points": [
+      "U.S. and Israeli military strikes on Iran have triggered direct retaliatory drone and missile activity affecting diplomatic compounds in Riyadh.",
+      "Brent crude at $90.33/bbl and WTI at $80.64/bbl reinforce GCC fiscal buffers while elevating energy market volatility.",
+      "Regional aviation and transit networks face temporary disruptions, prompting heightened security measures across all Gulf capitals."
+    ],
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east"
+      }
+    ]
+  },
+  "global_article": {
+    "section_label": "ARTICLE 2 · GLOBAL POLITICS & MACROECONOMY",
+    "headline": "Global Markets Reel as Geopolitical Flashpoints in the Middle East and Caribbean Test Investor Confidence",
+    "subheadline": "Simultaneous U.S. military interventions in Iran and Cuba inject extreme volatility into cross-asset portfolios at the start of 2027.",
+    "paragraphs": [
+      "The opening days of 2027 have been defined by aggressive geopolitical maneuvers by Washington, with military strikes launched against both Cuba and Iran. Coming during a lame-duck political transition period ahead of a new congressional term, these actions have unnerved international allies and adversaries alike. European capitals and Asian economic powers have condemned the escalation, warning that a lack of multilateral guardrails creates a perilous global operating environment.",
+      "On the macroeconomic front, central banks and global investors are grappling with the inflationary implications of surging energy prices. With Brent crude testing $90/bbl and gold holding near safe-haven highs of $3,588.90/oz, bond yields and equity indices are under pressure. U.S. equity benchmarks closed the previous session defensively (S&P 500 down 0.90% to 7,265.61), while digital assets suffered steep liquidations as leveraged positions unwound.",
+      "The convergence of geopolitical instability, shifting trade routes, and tightening regulatory mandates—such as new AI compliance laws—creates a complex macro backdrop. Institutional allocators are aggressively rotating out of risk-on assets into cash, precious metals, and high-grade sovereign debt until the trajectory of the Middle East conflict clarifies."
+    ],
+    "key_points": [
+      "Simultaneous U.S. interventions in Cuba and Iran have heightened global geopolitical anxiety at the start of 2027.",
+      "Global equities remain defensive, with the S&P 500 and Nasdaq sliding nearly 1% ahead of the new congressional session.",
+      "Safe-haven demand has propelled gold to $3,588.90/oz and kept upward pressure on global energy benchmarks."
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+      },
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+      }
+    ]
+  },
+  "market_outlook": [
+    {
+      "asset_class": "USD",
+      "benchmark": "DXY at 107.44 pts | EUR/USD 1.0540 | USD/SAR 3.7525",
+      "main_driver": "Safe-haven dollar demand buoyed by escalating Middle East hostilities and global risk aversion.",
+      "direction": "Bullish",
+      "watch_next": "U.S. employment data and congressional developments.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "DXY resistance at 107.80, support at 107.10"
+    },
+    {
+      "asset_class": "Global Stocks",
+      "benchmark": "S&P 500 (7,265.61 pts) | Nasdaq Composite (24,493.17 pts)",
+      "main_driver": "Risk-off sentiment driven by military escalation in the Middle East and unwinding of year-end positioning.",
+      "direction": "Bearish",
+      "watch_next": "Geopolitical headlines out of Tehran and Washington.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "S&P 500 support at 7,200 pts"
+    },
+    {
+      "asset_class": "Saudi Stocks (Tadawul)",
+      "benchmark": "iShares MSCI Saudi ETF (KSA) at $33.45 | TASI",
+      "main_driver": "Strong oil revenue fundamentals offset by near-term regional security risk premium.",
+      "direction": "Neutral",
+      "watch_next": "Local security updates and Tadawul corporate liquidity flows.",
+      "conviction": "Medium",
+      "time_horizon": "24-72h",
+      "key_levels": "KSA ETF support at $33.00, resistance at $34.00"
+    },
+    {
+      "asset_class": "Crypto",
+      "benchmark": "BTC-USD ($47,123) | ETH-USD ($1,530.51) | SOL-USD ($57.66)",
+      "main_driver": "Broad risk asset liquidation and forced deleveraging triggered by sudden geopolitical shock.",
+      "direction": "Bearish",
+      "watch_next": "Derivatives liquidation data and broader equity market trajectory.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "BTC support at $45,000; resistance at $49,000"
+    },
+    {
+      "asset_class": "Gold",
+      "benchmark": "COMEX Gold Futures ($3,588.90/oz)",
+      "main_driver": "Intense safe-haven buying amid U.S.-Iran military escalation and global uncertainty.",
+      "direction": "Bullish",
+      "watch_next": "Middle Eastern diplomatic updates and U.S. treasury yields.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "Support at $3,550/oz; resistance at $3,620/oz"
+    },
+    {
+      "asset_class": "Oil",
+      "benchmark": "Brent Crude ($90.33/bbl) | WTI Crude ($80.64/bbl)",
+      "main_driver": "Direct supply disruption fears, Middle East transit risks, and retaliatory threats against energy assets.",
+      "direction": "Bullish",
+      "watch_next": "OPEC+ statements and Strait of Hormuz shipping updates.",
+      "conviction": "High",
+      "time_horizon": "24-72h",
+      "key_levels": "Brent resistance at $92.50/bbl, support at $88.50/bbl"
+    }
+  ],
+  "analyst_takeaways": [
+    {
+      "title": "The Decoupling of Hydrocarbon Fundamentals from Broader Equities",
+      "analysis": "While global equities are repricing lower on geopolitical shock and risk aversion, energy commodities are aggressively bidding due to physical supply disruption fears. This creates a lucrative divergence where GCC sovereign balance sheets strengthen even as global risk assets face headwinds.",
+      "hidden_risk": "Prolonged disruption to regional aviation and logistics could inadvertently choke non-oil trade and tourism targets under Vision 2030 if security perceptions lag reality."
+    },
+    {
+      "title": "Cryptocurrency Vulnerability as a Liquidity Shock Absorber",
+      "analysis": "Digital assets acted as immediate liquidity providers during the weekend/holiday onset of the U.S.-Iran strikes, suffering steep 5% drawdowns as leveraged retail and institutional accounts deleveraged ahead of traditional market openings.",
+      "hidden_risk": "Continued macro-geopolitical stress could trigger cascading margin liquidations in crypto markets, spilling over into broader risk sentiment indicators."
+    },
+    {
+      "title": "The Lame-Duck Geopolitical Premium",
+      "analysis": "The current U.S. administration's willingness to execute major military interventions shortly before a congressional power shift signals a structural shift toward unilateral escalation that traditional risk models underprice.",
+      "hidden_risk": "Markets may be prematurely pricing a contained retaliation cycle, ignoring the risk of asymmetric cyber or proxy attacks on critical regional infrastructure."
+    }
+  ],
+  "provider_used": "Gemini gemini-3.5-flash-lite",
+  "edition_id": "2027-01-02-1156-midday",
+  "risk_radar": {
+    "overall_score": 74,
+    "regime_label": "Geopolitical Stress Risk-Off",
+    "summary": "Escalating direct military engagements across the Middle East have elevated regional and commodity risks, driving a defensive posture across global asset classes.",
+    "dimensions": [
+      {
+        "label": "Saudi & GCC Stability",
+        "score": 65,
+        "status": "Elevated",
+        "rationale": "Direct security spillovers from U.S.-Iran escalations, including incidents near diplomatic missions in Riyadh, require heightened defensive postures."
+      },
+      {
+        "label": "Middle East Geopolitics",
+        "score": 92,
+        "status": "High",
+        "rationale": "Renewed U.S.-Israeli strikes and Iranian retaliation threats have created active military friction across multiple regional hubs."
+      },
+      {
+        "label": "Global Macro & Rates",
+        "score": 58,
+        "status": "Moderate",
+        "rationale": "Global markets navigate geopolitical shocks just as political transitions in Washington and regulatory shifts take center stage."
+      },
+      {
+        "label": "Energy & Commodity Vol",
+        "score": 82,
+        "status": "High",
+        "rationale": "Brent crude holds firm above $90/bbl and gold remains near $3,588/oz as supply disruption fears grip commodity markets."
+      }
+    ]
+  },
+  "what_changed": [
+    "U.S. and Israeli forces launched major new airstrikes on Iran, prompting Iranian retaliatory drone and missile attacks that impacted diplomatic areas in Riyadh and Gulf transportation hubs.",
+    "Brent crude and WTI extended gains, consolidating above $90.33/bbl and $80.64/bbl respectively, while cryptocurrencies faced heavy liquidations (Bitcoin dropping over 4.6% to $47,123).",
+    "Major Gulf and international carriers suspended or rerouted regional flights, causing widespread disruptions to Middle East air travel and trade logistics."
+  ],
+  "upcoming_catalysts": [
+    {
+      "timing": "Next 24h",
+      "event": "Emergency Security Briefings and GCC Ministerial Consultations",
+      "focus": "Saudi & GCC / Regional Security",
+      "impact": "High"
+    },
+    {
+      "timing": "This Week",
+      "event": "U.S. Non-Farm Payrolls and Employment Report",
+      "focus": "USD / Rates / Global Macro",
+      "impact": "High"
+    },
+    {
+      "timing": "Upcoming Session",
+      "event": "OPEC+ Joint Ministerial Monitoring Committee (JMMC) commentary on regional security",
+      "focus": "Oil / Energy Markets",
+      "impact": "High"
+    },
+    {
+      "timing": "This Week",
+      "event": "New U.S. Congress swearing-in and administration policy debates on Iran",
+      "focus": "Global Geopolitics",
+      "impact": "High"
+    }
+  ],
+  "saudi_gcc_pulse": {
+    "oil_fiscal_signal": "Brent at $90.33/bbl and WTI at $80.64/bbl provide robust revenue buffers above Saudi fiscal break-even targets, reinforcing the Kingdom's capacity to fund Vision 2030 transformations despite ambitious 2027 borrowing plans.",
+    "sar_liquidity_tone": "The USD/SAR peg remains rock-solid at 3.7525, with SAMA maintaining disciplined liquidity management as regional security frictions test local capital flows.",
+    "tadawul_flow_bias": "Saudi equities remain resilient—reflected by the iShares MSCI Saudi ETF (KSA) holding near $33.45 (+0.27%)—though regional headline risk warrants selective positioning and close monitoring of energy and banking heavyweights.",
+    "strategic_note": "Recent regional security incidents underscore the urgency of robust infrastructure hardening and integrated air defense architectures as the Kingdom advances its multi-billion-dollar economic diversification agenda."
+  },
+  "grounding_sources": [],
+  "raw_market_quotes": [
+    {
+      "category": "USD",
+      "name": "US Dollar Index (DXY)",
+      "symbol": "DXY",
+      "price": 107.44,
+      "currency": "pts",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-31",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "EUR/USD",
+      "symbol": "EUR/USD",
+      "price": 1.054,
+      "currency": "USD",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2026-12-31T19:03:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "USD",
+      "name": "USD/SAR",
+      "symbol": "USD/SAR",
+      "price": 3.7525,
+      "currency": "SAR",
+      "change": -0.0001,
+      "change_pct": -0.0027,
+      "five_day_pct": null,
+      "as_of": "2026-12-31T18:18:00.000-0500",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price": 7265.61,
+      "currency": "pts",
+      "change": -65.83,
+      "change_pct": -0.9,
+      "five_day_pct": null,
+      "as_of": "2026-12-31",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nasdaq Composite",
+      "symbol": "^IXIC",
+      "price": 24493.168,
+      "currency": "pts",
+      "change": -236.651,
+      "change_pct": -0.96,
+      "five_day_pct": null,
+      "as_of": "2026-12-31",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "price": 10960.29,
+      "currency": "pts",
+      "change": 11.66,
+      "change_pct": 0.11,
+      "five_day_pct": null,
+      "as_of": "2026-12-31",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Global Stocks",
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "price": 61060.46,
+      "currency": "pts",
+      "change": 304.65,
+      "change_pct": 0.5,
+      "five_day_pct": null,
+      "as_of": "2026-12-30",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Saudi Stocks",
+      "name": "iShares MSCI Saudi ETF",
+      "symbol": "KSA",
+      "price": 33.45,
+      "currency": "USD",
+      "change": 0.09,
+      "change_pct": 0.27,
+      "five_day_pct": null,
+      "as_of": "2026-12-31",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitcoin (BTC)",
+      "symbol": "BTC-USD",
+      "price": 47123.0,
+      "currency": "USD",
+      "change": null,
+      "change_pct": -4.6825784711442004,
+      "five_day_pct": null,
+      "as_of": "2027-01-02 11:56 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Ethereum (ETH)",
+      "symbol": "ETH-USD",
+      "price": 1530.51,
+      "currency": "USD",
+      "change": null,
+      "change_pct": -5.099346297941275,
+      "five_day_pct": null,
+      "as_of": "2027-01-02 11:56 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Crypto",
+      "name": "Solana (SOL)",
+      "symbol": "SOL-USD",
+      "price": 57.66,
+      "currency": "USD",
+      "change": null,
+      "change_pct": -4.927636151209165,
+      "five_day_pct": null,
+      "as_of": "2027-01-02 11:56 UTC",
+      "provider": "CoinGecko"
+    },
+    {
+      "category": "Gold",
+      "name": "Gold Futures (COMEX)",
+      "symbol": "GC=F",
+      "price": 3588.9,
+      "currency": "USD/oz",
+      "change": 55.3,
+      "change_pct": 1.56,
+      "five_day_pct": null,
+      "as_of": "2027-01-01",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "Brent Crude",
+      "symbol": "BZ=F",
+      "price": 90.33,
+      "currency": "USD/bbl",
+      "change": null,
+      "change_pct": null,
+      "five_day_pct": null,
+      "as_of": "2027-01-01",
+      "provider": "CNBC"
+    },
+    {
+      "category": "Oil",
+      "name": "WTI Crude",
+      "symbol": "CL=F",
+      "price": 80.64,
+      "currency": "USD/bbl",
+      "change": 4.28,
+      "change_pct": 5.61,
+      "five_day_pct": null,
+      "as_of": "2027-01-01",
+      "provider": "CNBC"
+    }
+  ],
+  "raw_regional_news": [
+    {
+      "title": "Iran’s top security official vows retaliation",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 11:38 UTC",
+      "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+      "region": "regional",
+      "published_ts": 1798889923.0
+    },
+    {
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 11:19 UTC",
+      "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+      "region": "regional",
+      "published_ts": 1798888799.0
+    },
+    {
+      "title": "US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkhoVVZOaHYtUllMTjZkSEQ1ZGJKaG1mcmNtSnQ3bDdsS3drV3BxMVI4enhuQXZWMnFZRV9xMGx3MG9PcUs1V3V3YWFiNlBVQklGcWNRejlKTDNNa19BZFNiRm45NUxWM2VnM2dHLXM1THVJWURUZ2VjNHdHckpvbTBOaDZHb1RIaGpWSzlkaFl6bHM3N285MmV4TDVvdWJMVGllM0pMZ3h1WVBVd2tpWmFIdEUwUlN0YVJERjZNLWVJeW5JY0HSAc4BQVVfeXFMT2tNdmZFQ2FLaWYxME5ONGY5c1FaQzUybVJvZlNvU1RsbUdkcXFUNjNKVV9HLVdvSWVMTGtuZG8zSkR1bmhXOEFaemF4N2swOHBRM0JYVmg1ci1CeEIxV3VlRzB5cGtOTHBaZWJfZW1JbHptbEhiZ0ZtbUU0d055S0h0RjM3c0YxbEVUZl9xWkRRVk9PeTJPOFpNYjdJY3JJS2RHRUNsX2h5ZTVWdGRUQXdZQnBPT2NJalluMlZqRHZSWVRyYXNLbFFwVXZVdmc?oc=5",
+      "source": "NDTV",
+      "published": "2027-01-02 11:19 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798888786.0
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Middle East",
+      "published": "2027-01-02 11:13 UTC",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "region": "regional",
+      "published_ts": 1798888438.0
+    },
+    {
+      "title": "America’s military supremacy is exposing the limits of its power",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 11:02 UTC",
+      "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+      "region": "regional",
+      "published_ts": 1798887746.0
+    },
+    {
+      "title": "EU warns Middle East escalation threatens global stability, urges 'maximum restraint'",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckpKVVd5Y1BzYW1URzNJWXk3SDRjdXdCdW1mRGpVeW1ENGpBZFBQcEFZSzNJc0ZQcGJBNUx6QmtsSUZvVUZxNmxPMkNPbktSTkcyLTFJVnJTWkJHeThPbDN3cGp4eUdmWC05WDM4NU1QTWtyYV9hcC1XQjNxSVN0QWNtS2JqZDZrVUZQcHpySFQzaThTSFJ2dVpvZENoNFBoUEJNNXhEMGVNM2FhR0oyZVRBWUd6VTFMc2RvZWpxNA?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2027-01-02 10:58 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798887526.0
+    },
+    {
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 10:43 UTC",
+      "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+      "region": "regional",
+      "published_ts": 1798886637.0
+    },
+    {
+      "title": "Middle East nations deal with missile threats after US and Israel attack Iran",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3VHSFpXakRUaDAyVDg5eVVLNVZSTENGVDJndEJKYXFEMF8wV1dXVXljSjg1ekF2M21rSzItRkRnUjJnb1ZTZnRzVTVfbnFMWGhKaXdhYWw4dWZKd3E4cUE4MXVxN2pzQUJJaDZidDNLNmdUVWVtdTBQeEZLUGlEV2J5MTdqQms3empvd1RSUFlHeGNsaktEcEZCLXJXZzY4OGotQWU2RVJPaUt1cU4wZzY0U191bzluU3F3NVRQdXk?oc=5",
+      "source": "Arab News",
+      "published": "2027-01-02 10:36 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798886167.0
+    },
+    {
+      "title": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXZHcUxZNHBHTUN6cG9xTk1OMDlOMmducGhSSE8yclNpaUtyN1R0b1lwaUFIUV9NbEtVUkJsUVdDQkJ3Z1J1enZMNFlPMXN5QXc0REtzdXhPNmFqaDhBV3hNcGpTYnM2X0ZwSkYxdGpoVVN0ajllMG5jS01qSF8ySi1iN2RNZUJNc3l5UVJ6UHdhM2h6djdJQll2SGhneXBQMkZIcUJZQkliblRFYnBGclFWZzR1NUU2MW12ek5vTWlpdDBHZ1J1R2ZR?oc=5",
+      "source": "Reuters",
+      "published": "2027-01-02 10:30 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798885853.0
+    },
+    {
+      "title": "US Embassy Saudi Arabia Hit and on Fire: Is an Embassy a Lawful Target?",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTlVvWmdqVmVBTGtsQ2JjUUVOYzRsdVExbU5lMzNXeXNMWDhfRFgzX211NjEyTDUyck9la2Y5OEItVXhqVHVVY2tQeHZ3YWF2Q21TUkFCUFk0b2V2ZDhnVXR6N2dzclpfSTgtUVM0SkIzRm5oanhBQnp5aXY1NF9hVndR?oc=5",
+      "source": "Diplomacy and Law",
+      "published": "2027-01-02 10:29 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798885753.0
+    },
+    {
+      "title": "Fire breaks out in US Embassy in Riyadh following Iranian strike - report",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4ybUN3THZiQkkyZ1BVc3VXTm1NUDE0bHZrVVZWZk5ISk1CTDVtS21jZjI0NEhLeUNGSWpsOEZ3V3B5VldFUXRDN1RheV8zY1dfcWNaelVxbmxLS21R?oc=5",
+      "source": "The Jerusalem Post",
+      "published": "2027-01-02 10:20 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798885208.0
+    },
+    {
+      "title": "US embassies in Saudi Arabia and Iraq attacked",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrMXJPb3hUdWNXdWNvQUlCUmxjOHNSR1oza2hHUktuTDczd1NXUm9HN0JMM0FmLWxSOEhDX3d3cExhNmwxUmxOSGxBTlNNUFgzaVBLZTFLS0s5OUItSHdDMHBZN2JBbzJvM1JEenkxcXdmakNkckhNUk96XzI2UGvSAYQBQVVfeXFMTzhUczV5TW5HanBvTjRabXNDbG5oOFBrRTVYMEw2SmNkY2N0NllfYzlscld6RGdsbXczeWNqeTdJRWRRWjhlZFlJTFB0b3NSVlZzYjhWRFRJTWZpR0x0WTlmNlBQbF90bmVCeEJlb3h3YUh0NFNOTUtXVWZpaGVwV3EwbFF1?oc=5",
+      "source": "NewsNation",
+      "published": "2027-01-02 10:05 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798884324.0
+    },
+    {
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 10:00 UTC",
+      "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+      "region": "regional",
+      "published_ts": 1798884045.0
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Middle East",
+      "published": "2027-01-02 09:57 UTC",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "region": "regional",
+      "published_ts": 1798883822.0
+    },
+    {
+      "title": "Colombia’s president says strike on drug trafficking group kills 31",
+      "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 09:48 UTC",
+      "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+      "region": "regional",
+      "published_ts": 1798883293.0
+    },
+    {
+      "title": "Developing | China condemns US-Israel strikes on Iran as Middle East air and oil traffic stall",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTEzYUwzQnlLNTdCMkxPSmhLYmVBTVI2NDFackpvbENHWnNQTVhsTkxNZ0locVNQVHFpMGs3Y3ExXy1SbUVLMVZKSzVZS0lGTkFTYjZCNFJ4LTdfemJkQWk4SU5KWXFmUGI3bzQzMUVtS3JYdURYUk82SlV1b0xwZ1laNUJaVEJwOTBIWmtWRzBXZmo1VWpaTktVdWVwOFNOYWRuMUluSG4yZ19XYk41Zm9LTWzSAbQBQVVfeXFMT3g2OUtjWWVNX3laSXowZHRrV0JRWkE4ZjV6Q0t3cUU0bC1JYUpMTkc1QjJWcmRLVkRxcnFZNEx3SXN2UFZoa3g4WEMyWGpteF92TjRvVjNNbkR1QlJJczN4SUJYQzhxQTFWT3ZFRVpiM2RucS1mU1JVTzFfVTZFMDV5eUpRUUtqNm9hODh5emZRVGk0cXdCaGR5UWRiY3QzMndOMXNPMHdYRVQ1WnlKb3FVM1FI?oc=5",
+      "source": "South China Morning Post",
+      "published": "2027-01-02 09:44 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798883077.0
+    },
+    {
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 09:43 UTC",
+      "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+      "region": "regional",
+      "published_ts": 1798883028.0
+    },
+    {
+      "title": "Brighton vs Manchester United LIVE: Premier League",
+      "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02 09:32 UTC",
+      "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+      "region": "regional",
+      "published_ts": 1798882370.0
+    },
+    {
+      "title": "2026 rewired the Middle East’s oil future. What's next?",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb3kwaHFNSnduUnBmci1XZUwxTDJhZXU0TE85MjVlMDJ2WnpLZjdlTkZTUkhWNkZReG9URXlpWDE4aHQ5dHhDLU42cU1xWjBpeHVKMGdlamduMGZBQVFpR1IzQWM0djVWS2x0Mm1RUTZLY3lkbXp2QzBHWlFnSGhGbXdXdGs0UUhsRXJETWRpZFBaRFdTT0Nr?oc=5",
+      "source": "Al-Monitor",
+      "published": "2027-01-02 09:20 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798881653.0
+    },
+    {
+      "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5",
+      "source": "Reuters",
+      "published": "2027-01-02 09:12 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798881127.0
+    },
+    {
+      "title": "US-Israeli Strikes On Iran Trigger Regional Attacks, Disrupt Flights And Push Oil Higher",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORUpxNGZVUmlYTnpIZ0hYLWhPUVNQRlo5MGlXZ2h4dDduWWRlM3lNbFlBVG5tR2hYb3NSMnNyVjczeHhuYTRKb19nTjJfNHliVTZjVVJXWnJsanN4dWptZzdrcS1TcTd1VF9uR3I2aFBHb01hajR1SU90Vm1OSDR0eldnMWM3bWwtOTBQaldscWpXQkxMMS1DSzhLZ0tnbEJuQ0xfR1J1Y1ZLNHFrYWR6aGhnMjYyazJqSzc0c3lWdjlMaHB3ZUZ0bzFRdUxBNThIUnc?oc=5",
+      "source": "Forbes Middle East",
+      "published": "2027-01-02 09:02 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798880575.0
+    },
+    {
+      "title": "US embassy in Riyadh hit at least twice as Iran war spreads across region",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtS2lMUXVfWmFiV1lmN2xLSzRPN3FZTlBWU1ZuSDd0SlVxM3lfc203SFk1bldSS0thVnhEZWcxYmo0N09ucFdXV0NsZnF6aU5OR0E?oc=5",
+      "source": "Iran International",
+      "published": "2027-01-02 09:00 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798880432.0
+    },
+    {
+      "title": "US Embassy in Riyadh hit by Iranian strikes as fire breaks out | Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlRaaEtwWWU4d253ZmZQOGhwTzJJaWNKSFcwOXFBaFFvWnpWT3AxRTVfT0o2Ry1SdE10SmtLTDVpTHB4X1N0azZYM0VWbGNjRDFoZjc5b2RhMUQwZTdabFVxUWhPM3lUTUVtV3Q0cGpFZkVyX0JzT2ZXRlhOaDVvRkZ1Q3h6cldhRVU4N1EzOC1uWGZhQU9abG1RSWwyMEhyX0lJNnJhMNIBrAFBVV95cUxOWmk5amFYdWhQTEFzeHNFa2RKdW9yd0hTVjJObzBsM01sMWJyLUR0NVZxSjcweGpZUWVQVkUwMk5tT2JBUUs5Z3NVMl9oa3d3N1daUUMyTlRuTWVoODZvTExuZlJLZnV4aEZ1XzFSQy1wNmgtbFVYc19iTFFRbG5BOXByS0xzWW9JNHYtdm5YbXVHUXN2ZEREcjVJcHBWUWxPcHhyOFRrbWI5QTdo?oc=5",
+      "source": "Daily Sabah",
+      "published": "2027-01-02 08:42 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798879320.0
+    },
+    {
+      "title": "2 missiles hit US Embassy in Saudi Arabia's capital Riyadh",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0dlcWlXY0ZnaUlGZjFNUkVlRy0ySnNSRkViVDBBbnNIUTJBMElkVWVrc21qdUpfYzZQNWFPcWNPVmlYZEJHMndEWDhoaHgza0JLeUdtOUd5RkR2eWZocU1uR1ZmZFVyek1ucU1nUTZnY1c1cmZTWEVCaFctVVpKRmJQUVAwUHBSS0YtNzU0eDg5SlJDY3dWUTRTNnE5dnd2RzI4aQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "2027-01-02 08:29 UTC",
+      "summary": "",
+      "region": "regional",
+      "published_ts": 1798878591.0
+    }
+  ],
+  "raw_global_news": [
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC Top News",
+      "published": "2027-01-02 11:37 UTC",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "region": "global",
+      "published_ts": 1798889876.0
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-02 11:13 UTC",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "region": "global",
+      "published_ts": 1798888438.0
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "source": "CNBC Top News",
+      "published": "2027-01-02 10:42 UTC",
+      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "region": "global",
+      "published_ts": 1798886520.0
+    },
+    {
+      "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "source": "CNBC Top News",
+      "published": "2027-01-02 10:28 UTC",
+      "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+      "region": "global",
+      "published_ts": 1798885703.0
+    },
+    {
+      "title": "One runway reopens at Fort Lauderdale-Hollywood International Airport after aircraft emergency",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTlmSTFkb1pDMUlQdzA4eFBqak02QnVFcDRTRjhpTl9FLXlnSXVBN0VTSHR6NVpuRlpSX1Rxc1RTSlFuNnZfZ3NYN2dWWE9tSGNBZDZjaFRFb0ZXamlxcjh0SW1wNEd2TGx2bGR3M1hQVThfN3dsSkZkQS12MVNqZkJkb3hqYUJ0RUVhd2lHMUQ1LXN0dlFXb2VIY0o1SDBtNDZRWUFaMGxMZVhQZ1ltX2liYVNEQ1pJWlF1cEpnSC0?oc=5",
+      "source": "WPBF",
+      "published": "2027-01-02 09:31 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798882260.0
+    },
+    {
+      "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+      "source": "Reuters",
+      "published": "2027-01-02 09:14 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798881256.0
+    },
+    {
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "source": "The Guardian World",
+      "published": "2027-01-02 09:01 UTC",
+      "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them…",
+      "region": "global",
+      "published_ts": 1798880495.0
+    },
+    {
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "source": "Reuters",
+      "published": "2027-01-02 08:31 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798878716.0
+    },
+    {
+      "title": "1 killed in Dubai amid Iranian attack; IRGC says it targeted US Navy’s Fifth Fleet in Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWwwUFpCVnFLZW9VZkstc09pM1RONzNabUttRjMzLXgtWFk3XzMzRzlFQm51bk1QYmswZnhCRUJ2SEVCclcxbXB5YVY4UFoxYU40ZGxFeTk1UmhqNml2UTdCMmtWbzBXZFZxMU5KRE5HanA3UUxmdU4tUGRia3dOc2ltaDl1YTNXRUNqVE5kdlVrUmVKMl9LZjFqZGNmRDExSnkyckltdUlEVFdLM3V0VGdoc1dBcElqdUpVcEVFONIBxAFBVV95cUxPTlJoeEg3ekl0MC1Mam5yakZhU08tRFpUemJjQTJEZ3kzNnZDSHhPMzJ4d0UzQjI4RmJYa0UxOFlJRVlKMXpzenBjc0djc2Y4M1BLNFRuUkNNMXhtQnpJMGFLa3dNajc1LUMyXzZXSUFpUXZKU254c0xiX2MzYTR5bHVnVk52S2VoOW5laEhuSzZSU3EwREJRV1ZxWWw4enpJUml4ZnVmRFpzSGJLWndfcjB5S0VRVVVuR1poOFRHeEVaMXRM?oc=5",
+      "source": "The Times of Israel",
+      "published": "2027-01-02 08:19 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798877978.0
+    },
+    {
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-02 06:53 UTC",
+      "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "region": "global",
+      "published_ts": 1798872792.0
+    },
+    {
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-02 06:01 UTC",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "region": "global",
+      "published_ts": 1798869682.0
+    },
+    {
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC Top News",
+      "published": "2027-01-02 05:01 UTC",
+      "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+      "region": "global",
+      "published_ts": 1798866061.0
+    },
+    {
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-02 03:28 UTC",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "region": "global",
+      "published_ts": 1798860533.0
+    },
+    {
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-02 02:33 UTC",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "region": "global",
+      "published_ts": 1798857232.0
+    },
+    {
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "The Guardian World",
+      "published": "2027-01-02 02:24 UTC",
+      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an oppone…",
+      "region": "global",
+      "published_ts": 1798856680.0
+    },
+    {
+      "title": "US State Department Issues 'Do Not Travel' Warning For Dubai And Other Middle East Destinations, But Not Israel",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUzZVRjF5NmkxcEx5d3ppUzlEVjVEZnFkeERSQm85NldMS2tmX2o1Qk1UaFhzZTZiQm52MkFlR2Fuc3hBbGljdGlYVFI5aVUyaHdHOU02bFUwbENfT19oNDZoZFlERlpPWkdYZURQdmRXMjdFelY3QkVybEE0ZzRHR21sVXcwaExEVVZtTHJzbENZWFUxVTg3d2NNenVpbHVvYUNJTURfVEQ2Y1I2VXkzTUhkbDJMOHZXMDUycW9SVFRZSmxfblNjSnRreW9sSkNIUnhoc3hyVXVrX1ZrRlBXRGdnWTRUR1ZOd2Yw?oc=5",
+      "source": "PYOK",
+      "published": "2027-01-02 01:38 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798853920.0
+    },
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+      "source": "CNBC Top News",
+      "published": "2027-01-02 00:01 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798848114.0
+    },
+    {
+      "title": "Balcony solar panels offer a new way to cut utility bills",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUtGZ1BOc0hET3FUTGN2dzRLbjZyalBfeWRpaEViT092eEx6SUdwdVhMdEM4aGFwT0RQQl85VDJaMGwwbk5jb0FRY0tuU3VHSkhDaF9ESmhrb0xKekNxdi1reTZfcmJJZWt4WjZfZHJyNWczLUJMNkU0ekE1YWN4eGJEeGtwaG9lX1FlLUlsajdOcGJWakE?oc=5",
+      "source": "PBS",
+      "published": "2027-01-01 23:25 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798845952.0
+    },
+    {
+      "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5",
+      "source": "Engadget",
+      "published": "2027-01-01 22:36 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798842960.0
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-01 22:20 UTC",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "region": "global",
+      "published_ts": 1798842053.0
+    },
+    {
+      "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+      "source": "AP News",
+      "published": "2027-01-01 22:08 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798841280.0
+    },
+    {
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-01 21:48 UTC",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "region": "global",
+      "published_ts": 1798840127.0
+    },
+    {
+      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5",
+      "source": "PBS",
+      "published": "2027-01-01 21:42 UTC",
+      "summary": "",
+      "region": "global",
+      "published_ts": 1798839770.0
+    },
+    {
+      "title": "Truck explosion in New York City injures eight people",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2027-01-01 20:38 UTC",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "region": "global",
+      "published_ts": 1798835919.0
+    }
+  ],
+  "ar": {
+    "edition": "نشرة منتصف اليوم",
+    "executive_summary": "أدت الضربات العسكرية الأمريكية-الإسرائيلية المكثفة ضد إيران إلى ردود فعل انتقامية إقليمية مباشرة، تضمنت تقارير عن تأثيرات طائرات مسيرة وصواريخ بالقرب من البعثات الدبلوماسية في الرياض، فضلاً عن تعطيل حركة الطيران الإقليمية، مما دفع خام برنت نحو 90.33 دولاراً للبرميل، وصعد بالذهب (الملاذ الآمن) إلى 3,588.90 دولاراً للأوقية. وتظل الأصول العالمية ذات المخاطر في وضع دفاعي عميق مع تراجع الأسهم وشهدت العملات المشفرة عمليات تصفية حادة وسط تصاعد الاحتكاكات في الشرق الأوسط.",
+    "risk_radar": {
+      "overall_score": 74,
+      "regime_label": "خطر التوتر الجيوسياسي وتجنب المخاطر",
+      "summary": "أدى التصعيد في العمليات العسكرية المباشرة في جميع أنحاء الشرق الأوسط إلى رفع المخاطر الإقليمية والسلعية، مما دفع نحو تبني موقف دفاعي عبر مختلف فئات الأصول العالمية.",
+      "dimensions": [
+        {
+          "label": "استقرار السعودية ودول مجلس التعاون الخليجي",
+          "score": 65,
+          "status": "Elevated",
+          "rationale": "تتطلب التداعيات الأمنية المباشرة الناتجة عن التصعيد بين أمريكا وإيران، بما في ذلك الحوادث قرب البعثات الدبلوماسية في الرياض، تعزيز المواقف الدفاعية."
+        },
+        {
+          "label": "جيوسياسات الشرق الأوسط",
+          "score": 92,
+          "status": "High",
+          "rationale": "أدت الضربات الأمريكية-الإسرائيلية المتجددة وتهديدات الرد الإيراني إلى خلق احتكاك عسكري نشط عبر عدة مراكز إقليمية."
+        },
+        {
+          "label": "الاقتصاد الكلي العالمي وأسعار الفائدة",
+          "score": 58,
+          "status": "Moderate",
+          "rationale": "تتعامل الأسواق العالمية مع الصدمات الجيوسياسية في وقت تتصدر فيه التحولات السياسية في واشنطن والتغيرات التنظيمية المشهد."
+        },
+        {
+          "label": "تقلبات الطاقة والسلع",
+          "score": 82,
+          "status": "High",
+          "rationale": "يستقر خام برنت فوق 90 دولاراً للبرميل ويبقى الذهب قرب 3,588 دولاراً للأوقية مع سيطرة مخاوف تعطل الإمدادات على أسواق السلع."
+        }
+      ]
+    },
+    "saudi_gcc_pulse": {
+      "oil_fiscal_signal": "يوفر تداول خام برنت عند 90.33 دولاراً للبرميل وخام غرب تكساس عند 80.64 دولاراً للبرميل هوامش إيرادات قوية أعلى من مستويات التعادل المالي في الميزانية السعودية، مما يعزز قدرة المملكة على تمويل تحولات رؤية 2030 على الرغم من خطط الاقتراض الطموحة لعام 2027.",
+      "sar_liquidity_tone": "يظل ربط الريال بالدولار مستقراً وصلباً للغاية عند 3.7525، مع الحفاظ على إدارة منضبطة للسيولة من قبل البنك المركزي السعودي (ساما) في وقت تختبر فيه الاحتكاكات الأمنية الإقليمية تدفقات رؤوس الأموال المحلية.",
+      "tadawul_flow_bias": "تتمتع الأسهم السعودية بالمرونة - وينعكس ذلك في استقرار صندوق (iShares MSCI Saudi ETF (KSA قرب 33.45 دولاراً (+0.27٪) - رغم أن مخاطر العناوين الإقليمية تبرر التمركز الانتقائي والمتابعة الكثيفة للأسهم القيادية في قطاعي الطاقة والبنوك.",
+      "strategic_note": "تؤكد الحوادث الأمنية الإقليمية الأخيرة على إلحاح تعزيز البنية التحتية وهياكل الدفاع الجوي المدمجة بينما تواصل المملكة دفع أجندتها الطموحة للتنويع الاقتصادي متعددة مليارات الدولارات."
+    },
+    "what_changed": [
+      "شنت القوات الأمريكية والإسرائيلية غارات جوية جديدة رئيسية على إيران، مما أثار هجمات انتقامية إيرانية بطائرات مسيرة وصواريخ أثرت على مناطق دبلوماسية في الرياض ومراكز النقل الخليجية.",
+      "مدد خام برنت وخام غرب تكساس مكاسبهما ليستقرا فوق 90.33 دولاراً و80.64 دولاراً للبرميل على التوالي، بينما واجهت العملات المشفرة عمليات تصفية كثيفة (انخفض بيتكوين بأكثر من 4.6% إلى 47,123 دولاراً).",
+      "علقت شركات الطيران الخليجية والدولية الرئيسية رحلاتها الإقليمية أو أعادت توجيهها، مما أسباب اضطرابات واسعة النطاق في حركة السفر الجوي ولوجستيات التجارة في الشرق الأوسط."
+    ],
+    "urgent_alerts": [
+      {
+        "rank": 1,
+        "urgency": "CRITICAL",
+        "headline": "استهداف السفارة الأمريكية في الرياض بضربات إيرانية يثير حالة طوارئ أمنية إقليمية",
+        "summary": "تشير التقارير إلى تعرض السفارة الأمريكية في الرياض لهجوم بصواريخ أو طائرات مسيرة خلال الهجمات الإيرانية الانتقامية، مما أدى إلى اندلاع حريق دون تسجيل إصابات فورية. وتم الإبلاغ عن حوادث أمنية مشابهة في بعثات دبلوماسية بالعراق مع اتساع نطاق الصراع الأمريكي-الإيراني.",
+        "impact": "يختبر بشكل مباشر أطر الأمن في العواصم الخليجية ويرفع مستويات التهديد في جميع أنحاء شبه الجزيرة العربية.",
+        "source_name": "رويترز",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
+      },
+      {
+        "rank": 2,
+        "urgency": "CRITICAL",
+        "headline": "الولايات المتحدة وإسرائيل تشنان غارات جوية جديدة رئيسية على إيران وسط توعد طهران برتّب رد غير مسبوق",
+        "summary": "أكد الرئيس ترامب أن الولايات المتحدة نفذت غارات جوية مكثفة -شملت بحسب التقارير ذخائر ثقيلة غير نووية- ضد البنية التحتية الإيرانية. وقد توعد كبار مسؤولي الأمن في طهران برد قاسٍ ولا يتسامح.",
+        "impact": "يدفع باتجاه هروب كبير نحو الأصول الآمنة، ويعزز أصول الملاذ الآمن، ويرفع علاوات المخاطر الجيوسياسية عالمياً.",
+        "source_name": "الجزيرة",
+        "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss"
+      },
+      {
+        "rank": 3,
+        "urgency": "HIGH",
+        "headline": "اضطراب السفر الجوي الإقليمي والخدمات اللوجستية عبر الشرق الأوسط في أعقاب الضربات",
+        "summary": "قامت شركات الطيران في الخليج بتأخير أو تحويل أو إلغاء الرحلات الجوية مع تشديد أمن المجال الجوي في أعقاب التصعيد العسكري الأخير بين أمريكا وإيران. يواجه المسافرون اضطرابات حادة مع إعادة توجيه الرحلات إلى مراكز بديلة مثل مسقط.",
+        "impact": "يعطل سفر الأعمال الإقليمي، والسياحة، والممرات اللوجستية الحيوية للتكامل الاقتصادي لدول مجلس التعاون الخليجي.",
+        "source_name": "سي إن بي سي - أخبار رئيسية",
+        "source_url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+      },
+      {
+        "rank": 4,
+        "urgency": "HIGH",
+        "headline": "الحرس الثوري الإيراني يعلن استهداف الأسطول الأمريكي الخامس في البحرين وسط موجة إقليمية واسعة",
+        "summary": "أعلن الحرس الثوري الإيراني مسؤوليته عن استهداف أصول إقليمية، بما في ذلك ضربات أثرت على مواقع في دبي والبحرين. وأصدرت الحكومات الإقليمية تحذيرات سفر عاجلة ورفعت مستويات الجاهزية الدفاعية.",
+        "impact": "يزيد من مخاطر الشحن البحري في الخليج العربي ومضيق هرمز، مهدداً ممرات عبور الطاقة الرئيسية.",
+        "source_name": "تايمز أوف إسرائيل",
+        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWwwUFpCVnFLZW9VZkstc09pM1RONzNabUttRjMzLXgtWFk3XzMzRzlFQm51bk1QYmswZnhCRUJ2SEVCclcxbXB5YVY4UFoxYU40ZGxFeTk1UmhqNml2UTdCMklvMldGZlExME5VREVOSmpwN1FLaWZ1Ti1QRGJrd05zaW1oMWFVM1hFTmNVTmR2VWtVbUplX0tmMWpkY2ZEMTFKeTJyaU10SURXRExLM3V0VGdoc1dBcElqdUpVcEVFONIBxAFBVV95cUxPTlJoeEg3ekl0MC1Mam5yakZhU08tRFpUemJjQTJEZ3kzNnZDSHhPMzJ4d0UzQjI4RmJYa0UxOFlJRVlKMXpzenBjc0djc2Y4M1BLNFRuUkNNMXhtQnpJMGFLa3dNajc1LUMyXzZXSUFpUXZKU254c0xiX2MzYTR5bHVnVk52S2VoOW5laHhuSzZSU3EwREJRV1ZxWWw4enpJUml4ZnVmRFpzSGJLWndfcjB5S0VRVVVuR1poOFRHeEVaMXRM?oc=5"
+      },
+      {
+        "rank": 5,
+        "urgency": "ELEVATED",
+        "headline": "الاتحاد الأوروبي والقوى العالمية يحثون على أقصى درجات ضبط النفس وسط مخاوف من تصعيد خارج عن السيطرة",
+        "summary": "أعرب مسؤولو الاتحاد الأوروبي، إلى جانب الصين وجهات دولية أخرى، عن قلقهم البالغ من أن التصعيد في الشرق الأوسط يهدد الاستقرار والسلام العالميين، حاتّين على العودة الفورية للقنوات الدبلوماسية.",
+        "impact": "يسلط الضوء على الاحتكاك الدبلوماسي الدولي والضغط متعدد الأطراف على واشنطن وطهران لاحتواء الأعمال العدائية.",
+        "source_name": "رويترز",
+        "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXZHcUxZNHBHTUN6cG9xTk1OMDlOMmducGhSSE8yclNpaUtyN1R0b1lwaUFIUV9NbEtVUkJsUVdDQkJ3Z1J1enZMNFlPMXN5QXc0REtzdXhPNmFqaDhBV3hNcGpTYnM2X0ZwSkYxdGpoVVN0ajllMG5jS01qSF8ySi1iN2RNZUJNc3l5UVJ6UHdhM2h6djdJQll2SGhneXBQMkZIcUJZQkliblRFYnBGclFWZzR1NUU2MW12ek5vTWlpdDBHZ1J1R2ZR?oc=5"
+      }
+    ],
+    "regional_article": {
+      "section_label": "المقال 1 · السعودية، دول مجلس التعاون الخليجي والشرق الأوسط",
+      "headline": "موجات صدمة جيوسياسية تضرب الرياض والخليج مع دخول الصراع الأمريكي-الإيراني مرحلة جديدة خطيرة",
+      "subheadline": "التصعيد العسكري المباشر والضربات بالقرب من البعثات الدبلوماسية في الرياض تختبر مرونة الأمن الإقليمي بالتزامن مع دفع أسعار النفط نحو الارتفاع.",
+      "paragraphs": [
+        "تغير المشهد الأمني في مختلف أنحاء الخليج بشكل جذري في أعقاب الغارات الجوية الأمريكية والإسرائيلية المتجددة على إيران والإجراءات الانتقامية اللاحقة. إن التقارير التي تؤكد تأثيرات الصواريخ والطائرات المسيرة بالقرب من السفارة الأمريكية في الرياض تسلط الضوء على مخاطر الامتداد المباشر التي تواجه عاصمة المملكة العربية السعودية. ورغم هذه التوترات المتصاعدة، تحركت السلطات السعودية بسرعة لتأمين البنية التحتية الحيوية والحفاظ على الاستقرار المؤسسي، مما يبرز مرونة جهاز الأمن القومي للمملكة بينما تواصل متابعة محطات التنمية الخاصة برؤية 2030.",
+        "وعلى امتداد دول مجلس التعاون الخليجي الأوسع نطاقاً، تتردد صدى الصدمات الاقتصادية واللوجستية. فقد شهدت المراكز الخليجية الرئيسية مثل دبي والبحرين تنبيهات أمنية وتعليقاً للرحلات الجوية، مما دفع الناقلات الإقليمية إلى تحويل المسارات وحماية الأصول. وفي الوقت نفسه، يوفر الارتفاع في خام برنت إلى 90.33 دولاراً للبرميل مكاسب مالية غير متوقعة لمُصدري الهيدروكربون في الخليج، على الرغم من أن السلطات النقدية تظل يقظة ضد التضخم المستورد المحتمل وتقلبات رأس المال.",
+        "إن ديناميكيات الشرق الأوسط الأوسع -بما في ذلك جهود لبنان لعزل نفسه عن الصراع الأوسع والنداءات الدبلوماسية الأوروبية لأقصى درجات ضبط النفس- تؤكد التوازن الهش في المنطقة. وبالنسبة للرياض وشركائها في مجلس التعاون الخليجي، فإن الضرورة تكمن في الموازنة بين الدفاع القوي والردع الاستراتيجي من جهة، والانخراط الدبلوماسي النشط من جهة أخرى لمنع صراع أوسع نطاقاً قد يعطل ممرات التجارة والطاقة الحيوية."
+      ],
+      "key_points": [
+        "أدت الضربات العسكرية الأمريكية والإسرائيلية على إيران إلى نشاط انتقامي مباشر بطائرات مسيرة وصواريخ أثر على المجمعات الدبلوماسية في الرياض.",
+        "يؤدي خام برنت عند 90.33 دولاراً للبرميل وخام غرب تكساس عند 80.64 دولاراً للبرميل إلى تعزيز المصدات المالية الخليجية مع رفع تقلبات أسواق الطاقة.",
+        "تواجه شبكات النقل الجوي واللوجستي الإقليمية اضطرابات مؤقتة، مما دفع إلى فرض تدابير أمنية مشددة عبر جميع عواصم الخليج."
+      ],
+      "sources": [
+        {
+          "name": "رويترز",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
+        },
+        {
+          "name": "الجزيرة",
+          "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east"
+        }
+      ]
+    },
+    "global_article": {
+      "section_label": "المقال 2 · السياسة العالمية والاقتصاد الكلي",
+      "headline": "الأسواق العالمية تترنح بينما تختبر النقاط الساخنة الجيوسياسية في الشرق الأوسط والكاريبي ثقة المستثمرين",
+      "subheadline": "التدخلات العسكرية الأمريكية المتزامنة في إيران和كوبا تضخ تقلباً شديداً في محافظ الأصول المتقاطعة مع بداية عام 2027.",
+      "paragraphs": [
+        "تميزت الأيام الأولى من عام 2027 بمناورات جيوسياسية عدوانية من قبل واشنطن، شملت ضربات عسكرية شُنت ضد كل من كوبا وإيران. وجاءت هذه الإجراءات خلال فترة انتقالية سياسية للبُطّ العرجاء قبيل ولاية كونغرس جديدة، لتثير قلق الحلفاء والخصوم الدوليين على حد سواء. فقد أدانت العواصم الأوروبية والقوى الاقتصادية الآسيوية هذا التصعيد، محذرة من أن غياب الضوابط متعددة الأطراف يخلق بيئة تشغيلية عالمية محفوفة بالمخاطر.",
+        "وعلى صعيد الاقتصاد الكلي، تتعامل البنوك المركزية والمستثمرون العالميون مع الآثار التضخمية الناجمة عن ارتفاع أسعار الطاقة. ومع اختبار خام برنت لمستوى 90 دولاراً للبرميل واستقرار الذهب بالقرب من مستويات الملاذ الآمن المرتفعة البالغة 3,588.90 دولاراً للأوقية، تتعرض عوائد السندات ومؤشرات الأسهم لضغوط هبوطية. وأغلقت مؤشرات الأسهم الأمريكية الجلسة السابقة بشكل دفاعي (انخفض مؤشر S&P 500 بنسبة 0.90% إلى 7,265.61 نقطة)، بينما تكبدت الأصول الرقمية عمليات تصفية حادة مع فك المراكز ذات الرافعة المالية.",
+        "إن تقارب عدم الاستقرار الجيوسياسي، وتغير طرق التجارة، وتشديد التفويضات التنظيمية -مثل قوانين الامتثال الجديدة للذكاء الاصطناعي- يخلق خلفية كلية معقدة. يقوم المخصصون المؤسسيون بالخروج بقوة من الأصول ذات المخاطر العالية نحو السيولة النقدية، والمعادن الثمينة، والدين السيادي عالي الجودة إلى أن تتضح مسار الصراع في الشرق الأوسط."
+      ],
+      "key_points": [
+        "أدت التدخلات الأمريكية المتزامنة في كوبا وإيران إلى زيادة القلق الجيوسياسي العالمي مع بداية عام 2027.",
+        "تظل الأسهم العالمية دفاعية، حيث تراجع مؤشرا S&P 500 وNasdaq بنحو 1% قبل جلسة الكونغرس الجديدة.",
+        "دفع الطلب على الملاذ الآمن الذهب إلى 3,588.90 دولاراً للأوقية وأبقى الضغط الصعودي على معايير الطاقة العالمية."
+      ],
+      "sources": [
+        {
+          "name": "سي إن بي سي - أخبار رئيسية",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        },
+        {
+          "name": "الغارديان",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+        }
+      ]
+    },
+    "market_outlook": [
+      {
+        "asset_class": "USD",
+        "benchmark": "مؤشر الدولار (DXY) عند 107.44 نقطة | زوج اليورو/دولار 1.0540 | زوج الدولار/ريال 3.7525",
+        "main_driver": "طلب الملاذ الآمن على الدولار المدعوم بتصاعد الأعمال العدائية في الشرق الأوسط وعزوف المخاطر العالمي.",
+        "direction": "Bullish",
+        "watch_next": "بيانات التوظيف الأمريكية وتطورات الكونغرس.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "مقاومة مؤشر الدولار عند 107.80، والدعم عند 107.10"
+      },
+      {
+        "asset_class": "Global Stocks",
+        "benchmark": "مؤشر S&P 500 (7,265.61 نقطة) | مؤشر ناسداك المركب (24,493.17 نقطة)",
+        "main_driver": "شعور تجنب المخاطر المدفوع بالتصعيد العسكري في الشرق الأوسط وفك تمركزات نهاية العام.",
+        "direction": "Bearish",
+        "watch_next": "العناوين الجيوسياسية الصادرة من طهران وواشنطن.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم مؤشر S&P 500 عند 7,200 نقطة"
+      },
+      {
+        "asset_class": "Saudi Stocks (Tadawul)",
+        "benchmark": "صندوق iShares MSCI Saudi ETF (KSA) عند 33.45 دولاراً | مؤشر تاسي (TASI)",
+        "main_driver": "أساسيات إيرادات النفط القوية يقابلها علاوة المخاطر الأمنية الإقليمية على المدى القريب.",
+        "direction": "Neutral",
+        "watch_next": "التحديثات الأمنية المحلية وتدفقات سيولة الشركات في تداول.",
+        "conviction": "Medium",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم صندوق KSA عند 33.00 دولاراً، والمقاومة عند 34.00 دولاراً"
+      },
+      {
+        "asset_class": "Crypto",
+        "benchmark": "بيتكوين مقابل الدولار ($47,123) | إيثريوم مقابل الدولار ($1,530.51) | سولانا مقابل الدولار ($57.66)",
+        "main_driver": "تصفية أصول المخاطرة العريضة وتقليص الرافعة المالية القسري الناجم عن الصدمة الجيوسياسية المفاجئة.",
+        "direction": "Bearish",
+        "watch_next": "بيانات تصفية المشتقات ومسار سوق الأسهم الأوسع.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "دعم بيتكوين عند 45,000 دولار؛ المقاومة عند 49,000 دولار"
+      },
+      {
+        "asset_class": "Gold",
+        "benchmark": "عقود الذهب الآجلة كومكس ($3,588.90 للأوقية)",
+        "main_driver": "شراء مكثف للملاذ الآمن وسط التصعيد العسكري الأمريكي-الإيراني وحالة عدم اليقين العالمية.",
+        "direction": "Bullish",
+        "watch_next": "التحديثات الدبلوماسية للشرق الأوسط وعوائد الخزانة الأمريكية.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "الدعم عند 3,550 دولاراً للأوقية؛ المقاومة عند 3,620 دولاراً للأوقية"
+      },
+      {
+        "asset_class": "Oil",
+        "benchmark": "خام برنت ($90.33 للبرميل) | خام غرب تكساس ($80.64 للبرميل)",
+        "main_driver": "مخاوف تعطل الإمدادات المباشرة، ومخاطر عبور الشرق الأوسط، والتهديدات الانتقامية ضد أصول الطاقة.",
+        "direction": "Bullish",
+        "watch_next": "بيانات أوبك+ وتحديثات شحن مضيق هرمز.",
+        "conviction": "High",
+        "time_horizon": "24-72h",
+        "key_levels": "مقاومة برنت عند 92.50 دولاراً للبرميل، والدعم عند 88.50 دولاراً للبرميل"
+      }
+    ],
+    "upcoming_catalysts": [
+      {
+        "timing": "خلال 24 ساعة القادمة",
+        "event": "إحاطات أمنية طارئة ومشاورات وزارية لدول مجلس التعاون الخليجي",
+        "focus": "السعودية ودول الخليج / الأمن الإقليمي",
+        "impact": "High"
+      },
+      {
+        "timing": "هذا الأسبوع",
+        "event": "تقرير الوظائف غير الزراعية وتقارير التوظيف في الولايات المتحدة",
+        "focus": "الدولار / أسعار الفائدة / الاقتصاد الكلي العالمي",
+        "impact": "High"
+      },
+      {
+        "timing": "الجلسة القادمة",
+        "event": "تعليقات اللجنة الوزارية المشتركة لمراقبة الإنتاج (JMMC) التابعة لأوبك+ بشأن الأمن الإقليمي",
+        "focus": "النفط / أسواق الطاقة",
+        "impact": "High"
+      },
+      {
+        "timing": "هذا الأسبوع",
+        "event": "أداء اليمين الدستورية للكونغرس الأمريكي الجديد ومناقشات سياسة الإدارة بشأن إيران",
+        "focus": "الجيوسياسة العالمية",
+        "impact": "High"
+      }
+    ],
+    "analyst_takeaways": [
+      {
+        "title": "انفصال أساسيات الهيدروكربون عن الأسهم الأوسع نطاقاً",
+        "analysis": "في حين تعيد الأسهم العالمية تسعير المستويات نحو الانخفاض بناءً على الصدمة الجيوسياسية وعزوف المخاطر، تشهد سلع الطاقة عروض شراء عدوانية مدفوعة بمخاوف تعطل الإمدادات المادية. وهذا يخلق تبايناً مربحاً حيث تتقوى الميزانيات العمومية السيادية الخليجية حتى مع مواجهة أصول المخاطرة العالمية لرياح عكسية.",
+        "hidden_risk": "قد يؤدي التعطيل المطول للطيران والخدمات اللوجستية الإقليمية إلى خنق أهداف التجارة غير النفطية والسياحة بموجب رؤية 2030 عن غير قصد إذا تخلفت التصورات الأمنية عن الواقع."
+      },
+      {
+        "title": "هشاشة العملات المشفرة كممتص لصدمات السيولة",
+        "analysis": "عملت الأصول الرقمية كموفر فوري للسيولة خلال عطلة نهاية الأسبوع/بداية عطلة الضربات الأمريكية-الإيرانية، حيث عانت من تراجعات حادة بنسبة 5% مع قيام الحسابات المؤسسية وتجارة التجزئة ذات الرافعة المالية بتقليص المخاطر قبل افتتاح الأسواق التقليدية.",
+        "hidden_risk": "قد يؤدي الضغط الجيوسياسي والماكرو المستمر إلى إطلاق تصيارات متتالية لهوامش الأمان في أسواق العملات المشفرة، مما ينتقل إلى مؤشرات معنويات المخاطر الأوسع نطاقاً."
+      },
+      {
+        "title": "علاوة المخاطر الجيوسياسية لفترة البُطّ العرجاء",
+        "analysis": "إن استعداد الإدارة الأمريكية الحالية لتنفيذ تدخلات عسكرية كبرى قبل فترة قصيرة من تحول السلطة في الكونغرس يشير إلى تحول هيكلي نحو التصعيد أحادي الجانب والذي تقلل نماذج المخاطر التقليدية من تسعيره.",
+        "hidden_risk": "ربما تقوم الأسواق بتسعير دورة رد فعل محتواة بشكل مبكر، متجاهلة مخاطر الهجمات السيبرانية غير المتماثلة أو بالوكالة على البنية التحتية الحيوية الإقليمية."
+      }
+    ]
+  }
+}
